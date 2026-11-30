@@ -1,12 +1,12 @@
 ---
-last-updated: 2026-11-07
+last-updated: 2026-11-30
 difficulty: intermediate
 reading-time: 12 min
 ---
 
 # Compliance Guide - SOX IT General Controls (ITGCs)
 
-> **As of 2026-11-07.** Statute text was read on Cornell LII (15 U.S.C. 7262) and the SEC's management guidance (Release No. 33-8810). The PCAOB site blocked automated fetching, so auditor-standard details below are marked where they could not be checked against the standard itself.
+> **As of 2026-11-07.** Statute text was read on Cornell LII (15 U.S.C. 7262) and the SEC's management guidance (Release No. 33-8810). The PCAOB site blocks automated fetching; AS 2201 itself was read on 2026-11-30 from the Internet Archive's 2026-11-17 copy of the PCAOB page. Inspection-finding claims below are still marked where they could not be checked.
 
 ## Overview
 
@@ -150,4 +150,4 @@ These recur in practice and in public auditor-inspection findings (the PCAOB has
 
 **[📖 SEC Release 33-8810](https://www.sec.gov/files/rules/interp/2007/33-8810.pdf)** - management guidance, including the role of ITGCs.
 
-**[📖 PCAOB AS 2201](https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201)** - the auditor standard for an audit of ICFR (not machine-readable when checked; read it directly).
+**[📖 PCAOB AS 2201](https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201)** - the auditor standard for an audit of ICFR. Paragraph .36 says identifying IT risks and controls is not a separate evaluation but part of the top-down approach; paragraph .47 lists reliance on ITGCs as a factor in a control's risk (read 2026-11-30 via the Internet Archive copy of 2026-11-17).

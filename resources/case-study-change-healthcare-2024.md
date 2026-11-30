@@ -1,5 +1,5 @@
 ---
-last-updated: 2026-11-07
+last-updated: 2026-11-30
 difficulty: intermediate
 reading-time: 13 min
 ---
@@ -31,10 +31,12 @@ Facts below are from UnitedHealth Group's SEC filings, its CEO's written testimo
 - **Ransom.** Witty testified: "As chief executive officer, the decision to pay a ransom was mine." The testimony does not state the amount.
 - **Provider support.** As of 26 April 2024, UnitedHealth said it had advanced more than $6.5 billion in accelerated payments and no-interest loans to thousands of providers. The 2024 annual report says interest-free loans exceeded **$9 billion** through 31 December 2024.
 - **Cost.** For 2024 UnitedHealth reported **$2.2 billion of direct response costs**, and about **$640 million** of medical costs from temporarily suspending some care management activities to help providers.
-- **People affected.** In its 2024 annual report UnitedHealth said it had determined that the estimated number of individuals impacted was **approximately 190 million**, with the final number to be confirmed and filed with the HHS Office for Civil Rights. Witty had testified that files contained protected health information and personally identifiable information that "could cover a substantial proportion of people in America," and that there was no evidence of exfiltration of items such as full medical histories or doctors' charts. Secondary reporting says Change later told HHS about 192.7 million, but I could not open the HHS page, so that figure is unverified.
+- **People affected.** In its 2024 annual report UnitedHealth said it had determined that the estimated number of individuals impacted was **approximately 190 million**, with the final number to be confirmed and filed with the HHS Office for Civil Rights. Witty had testified that files contained protected health information and personally identifiable information that "could cover a substantial proportion of people in America," and that there was no evidence of exfiltration of items such as full medical histories or doctors' charts. Per HHS's Change Healthcare FAQ, Change notified OCR on 24 January 2025 of about 190 million individuals impacted, and on 31 July 2025 of about **192.7 million** (read 2026-11-30 from the Internet Archive's 2026-11-26 copy; hhs.gov blocks automated fetching).
 - **Government advisory.** The FBI, CISA and HHS jointly published advisory AA23-353A on ALPHV Blackcat (first released 19 December 2023, updated 27 February 2024). The update says healthcare had been the most commonly victimized sector among nearly 70 leaked victims since mid-December 2023.
 
 **[📖 Written testimony of Andrew Witty, 1 May 2024](https://democrats-energycommerce.house.gov/sites/evo-subsites/democrats-energycommerce.house.gov/files/evo-media-document/Testimony_Witty_OI_2024.05.01.pdf)** - the CEO's statement to the House Energy and Commerce Oversight Subcommittee.
+
+**[📖 HHS OCR: Change Healthcare cybersecurity incident FAQ](https://www.hhs.gov/hipaa/for-professionals/special-topics/change-healthcare-cybersecurity-incident-frequently-asked-questions/index.html)** - the notification counts Change filed with OCR, including 192.7 million on 31 July 2025.
 
 **[📖 UnitedHealth Group Form 8-K, Item 1.05](https://www.sec.gov/Archives/edgar/data/731766/000073176624000045/unh-20240221.htm)** - the incident disclosure (event date 21 February 2024).
 
