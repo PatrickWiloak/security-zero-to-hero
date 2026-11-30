@@ -32,6 +32,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import fnmatch
 import importlib.util
 import json
 import os
@@ -85,6 +86,27 @@ EXCLUDED_ROOT_DIRS = {
     STAGE,
     REPO / "site",
 }
+
+def _load_exclude_docs() -> list[str]:
+    """Patterns from mkdocs.yml `exclude_docs` (a block scalar of root-anchored globs).
+
+    Repo-internal pages (audit notes, contributor templates) live in content
+    directories but are not site pages. They are never staged, so the nav and
+    generated index pages cannot list them, and links to them go to GitHub.
+    """
+    text = (REPO / "mkdocs.yml").read_text(encoding="utf-8")
+    m = re.search(r"^exclude_docs:\s*\|[-+]?\s*\n((?:[ \t]+\S.*\n?)+)", text, re.MULTILINE)
+    if not m:
+        return []
+    return [ln.strip().lstrip("/") for ln in m.group(1).splitlines() if ln.strip() and not ln.strip().startswith("#")]
+
+
+EXCLUDE_DOCS = _load_exclude_docs()
+
+
+def is_excluded_doc(rel_posix: str) -> bool:
+    return any(fnmatch.fnmatchcase(rel_posix, pat) for pat in EXCLUDE_DOCS)
+
 
 # Files copied as static assets rather than rendered as pages.
 STATIC_SUFFIXES = {".csv", ".json", ".png", ".jpg", ".jpeg", ".svg", ".gif", ".webp", ".pdf", ".css"}
@@ -266,6 +288,8 @@ def iter_source_files() -> list[Path]:
             )
             for fn in sorted(filenames):
                 p = Path(dirpath) / fn
+                if is_excluded_doc(p.relative_to(REPO).as_posix()):
+                    continue
                 if p.suffix.lower() in STATIC_SUFFIXES or p.suffix == ".md":
                     found.append(p)
     return found
@@ -524,6 +548,15 @@ def _rewrite_target(target: str, page_dir: Path) -> str:
     for prefix in OFF_SITE_PREFIXES:
         if normalised.startswith(prefix):
             return GITHUB_BLOB + normalised + anchor
+
+    # Pages in mkdocs.yml `exclude_docs` are not staged; send links to GitHub.
+    if EXCLUDE_DOCS and target.endswith(".md"):
+        try:
+            rel = (page_dir / target).resolve().relative_to(STAGE.resolve()).as_posix()
+        except (ValueError, OSError):
+            rel = ""
+        if rel and is_excluded_doc(rel):
+            return GITHUB_BLOB + rel + anchor
 
     # Directory links appear both with and without a trailing slash. Anything
     # that is not obviously a file gets probed against the staged tree.

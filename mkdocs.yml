@@ -31,6 +31,17 @@ copyright: >-
 docs_dir: .site-src
 site_dir: site
 
+# Repo-internal pages kept off the site: dated audit notes (content-gap plans,
+# fact-verification passes) and the blank contributor template for practice
+# banks. build-site.py reads this block too: it does not stage these files (so
+# the generated nav and index pages never list them) and points any link to
+# one at GitHub instead. Keep patterns to simple root-anchored globs, since the
+# script matches them with fnmatch, not full gitignore rules.
+exclude_docs: |
+  /docs/content-gaps-*.md
+  /docs/verification-*.md
+  /resources/practice-questions/template.md
+
 theme:
   name: material
   language: en

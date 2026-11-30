@@ -162,7 +162,10 @@ tree being restructured for MkDocs. There is no second copy of any page.
 
 1. **Stage.** Copies the content tree into `.site-src/`, mirroring the repo
    layout so relative links and `edit_uri` keep working. `.templates/` is
-   renamed to `provider-resources/` on the way in.
+   renamed to `provider-resources/` on the way in. Files matching `mkdocs.yml`
+   `exclude_docs` (dated audit notes such as `docs/content-gaps-*.md` and
+   `docs/verification-*.md`, and the blank practice-bank template) are not
+   staged: they are repo-internal, not site pages.
 2. **Render the landing page.** `.github/site/home.md` is written over the staged
    root `README.md`, which MkDocs serves as the site index. See
    [The home page is not the README](#the-home-page-is-not-the-readme).
@@ -172,8 +175,8 @@ tree being restructured for MkDocs. There is no second copy of any page.
    needs a real page at that URL.
 4. **Rewrite links.** Fence-aware pass that points directory links at the
    directory's `README.md`, redirects the renamed `.templates/` paths, and sends
-   links aimed at repo tooling (`.github/...`) to GitHub rather than dropping
-   them.
+   links aimed at repo tooling (`.github/...`) or at an `exclude_docs` page to
+   GitHub rather than dropping them.
 5. **Generate the nav.** Built from the staged tree, with section labels from
    `docs/certs.json` and page labels from each page's H1. Cert levels sort by
    exam progression (foundational, associate, professional, specialty, expert)
