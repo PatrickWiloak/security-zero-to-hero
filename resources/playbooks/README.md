@@ -18,6 +18,7 @@ They cover what to check, cut off and report. They contain no attack steps. For 
 | [Ransomware, the first hour](./ransomware-first-hour.md) | Files are being encrypted or a ransom note appears | Incident commander, SOC, IT |
 | [Lost or stolen laptop](./lost-or-stolen-laptop.md) | A device with company access is gone | Service desk, endpoint team |
 | [Publicly exposed storage bucket](./publicly-exposed-storage-bucket.md) | Storage is readable by anyone | Cloud security |
+| [Business email compromise](./business-email-compromise.md) | A payment went to the wrong account after an email asked for it, or a mailbox has hidden rules or forwarding | Finance, SOC, identity team |
 
 ## How to use them
 

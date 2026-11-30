@@ -6,6 +6,17 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ---
 
+## [2026-11-30] - Two loop drafts published, internal pages off the site
+
+### Added
+
+- [Red team vs penetration test vs purple team](./learn/concepts/red-team-vs-penetration-test-vs-purple-team.md) concept page and a [business email compromise playbook](./resources/playbooks/business-email-compromise.md), drafted by the content loop and checked against NIST SP 800-115, the FBI IC3 2024 BEC alert, Microsoft's compromised-mailbox guide, DORA and its TLPT rules (Delegated Regulation (EU) 2025/1190).
+
+### Changed
+
+- Dated audit notes (`docs/content-gaps-*`, `docs/verification-*`) and the blank practice-bank template are no longer published as site pages. They are listed in `mkdocs.yml` `exclude_docs`, and site links to them go to GitHub.
+- README: the cert line now says 14 providers, and the defensive builds list includes the three labs added on 2026-11-07. Both counts, and the playbook, roadmap and interview-guide counts, are now checked by `check-readme-counts.py`.
+
 ## [2026-11-25] - Site look brought in line with gitGood
 
 ### Changed

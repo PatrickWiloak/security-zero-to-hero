@@ -8,9 +8,9 @@ Working task list for **security-zero-to-hero** (Security Zero to Hero, <https:/
 - [x] 2026-11-24 Exam-alerts box ON in all four sites (backend live, OPTIONS 204, test signup 200). Check 2026-11-25 that the first daily run logged `z2h.alerts_run` with a baseline.
 
 ## ✍️ Content refill (loop content-refill; nobler-os docs/LOOPS.md)
-- [ ] 2026-11-15 Pat: review 2 loop-drafted guide page(s) ("Business email compromise response playbook", "Red team vs penetration test vs purple team"), then `publish per drafts/README.md: drafts/resources/playbooks/business-email-compromise.md drafts/learn/concepts/red-team-vs-penetration-test-vs-purple-team.md`
+- [x] 2026-11-30 published both loop drafts after a source check (IC3 PSA, Microsoft, DORA RTS 2025/1190, PCI DSS 11.4): `resources/playbooks/business-email-compromise.md`, `learn/concepts/red-team-vs-penetration-test-vs-purple-team.md`.
 - [ ] 2026-11-29 Pat: from 11-15 the `queue-z2h-security` loop builds content items (gaps, deepening, new certs) from [QUEUE.md](QUEUE.md) on local `loop/queue-q-NNN` branches; read and land each per QUEUE.md "Landing a built item" (expires 14 days). ✏️ 2026-11-25 not yet: no `loop/queue-q-*` branch waiting (QUEUE.md items are approved or done); re-dated to the 11-29 expiry.
-- [ ] 2026-11-15 Pat: first `content-z2h-security` run (Sundays, pilot since 2026-11-13) drafts into `drafts/`, never built; publish or delete each per [drafts/README.md](drafts/README.md).
+- [x] 2026-11-30 first `content-z2h-security` run: both drafts published (line above); `drafts/` is empty again.
 
 ## Split from cloud-data-ai-security-zero-to-hero
 

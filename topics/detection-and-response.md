@@ -27,6 +27,7 @@ flowchart LR
 - [Endpoint security: EDR and XDR](../learn/concepts/endpoint-security-edr-xdr.md) - behavioural detection, isolation and cross-source incidents
 - [MITRE ATT&CK for defenders](../learn/concepts/mitre-attack-for-defenders.md) - reading the matrix and measuring detection coverage
 - [Threat intelligence basics](../learn/concepts/threat-intelligence-basics.md) - IOCs vs TTPs, sources, TLP and SOC use
+- [Red team vs penetration test vs purple team](../learn/concepts/red-team-vs-penetration-test-vs-purple-team.md) - picking and running offensive tests that improve detection
 - [Vulnerability management](../learn/concepts/vulnerability-management.md) - CVE, CVSS, EPSS, KEV and patch SLAs
 - [Incident response basics](../learn/concepts/incident-response-basics.md) - the NIST lifecycle, runbooks, postmortems
 - [Digital forensics basics](../learn/concepts/digital-forensics-basics.md) - evidence handling, chain of custody, volatile-first order
@@ -45,6 +46,7 @@ The [playbooks](../resources/playbooks/) are short, defensive runbooks. Each fol
 - [Ransomware, the first hour](../resources/playbooks/ransomware-first-hour.md)
 - [Lost or stolen laptop](../resources/playbooks/lost-or-stolen-laptop.md)
 - [Publicly exposed storage bucket](../resources/playbooks/publicly-exposed-storage-bucket.md)
+- [Business email compromise](../resources/playbooks/business-email-compromise.md)
 
 ---
 

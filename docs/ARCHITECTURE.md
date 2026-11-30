@@ -108,7 +108,7 @@ resources/
 ├── compliance-guides/          # SOC 2, ISO 27001, NIST CSF, HIPAA, PCI DSS, GDPR, FedRAMP, NIS2, DORA, CMMC
 ├── hands-on-projects/          # Guided builds + generated labs-by-cert.md index
 ├── interview-prep/             # Interview prep: security engineer, SOC, GRC/audit, AppSec, cloud security
-├── playbooks/                  # Defensive incident response runbooks (README index + 6 playbooks)
+├── playbooks/                  # Defensive incident response runbooks (README index + 7 playbooks)
 └── practice-questions/         # Per-cert question banks (one per cert + template)
 ```
 

@@ -112,6 +112,7 @@ def gather() -> dict[str, int]:
             "resources/hands-on-projects", exclude={"labs-by-cert.md"}
         ),
         "roadmaps": count_glob("resources/certification-roadmap-*.md"),
+        "playbooks": count_pages("resources/playbooks"),
         "interview_prep": count_pages("resources/interview-prep"),
         "compliance_guides": count_pages("resources/compliance-guides"),
         "migration_guides": count_pages("resources/migration-guides"),
@@ -130,6 +131,11 @@ CLAIMS: list[tuple[str, str, str]] = [
     ("concept pages", r"\*\*\[(\d+) concept pages\]", "concept_pages"),
     ("topic indexes", r"\*\*\[(\d+) topic indexes\]", "topic_indexes"),
     ("cert study guides", r"\*\*(\d+) security certification study guides\*\*", "certifications"),
+    ("cert study guides providers", r"\*\*\d+ security certification study guides\*\* across (\d+) providers", "providers"),
+    ("defensive builds", r"\*\*\[(\d+) defensive builds\]", "hands_on_projects"),
+    ("playbooks", r"\)\*\* - (\d+) incident response playbooks", "playbooks"),
+    ("career roadmaps", r"incident response playbooks, (\d+) career roadmaps", "roadmaps"),
+    ("interview guides", r"career roadmaps and (\d+) interview guides", "interview_prep"),
     ("compliance guides", r"\*\*\[(\d+) compliance guides\]", "compliance_guides"),
     # The "Repository Statistics" block. Unchecked until 2026-08-14, by which
     # point it claimed 37 concept pages against 46 and 8 topic indexes against

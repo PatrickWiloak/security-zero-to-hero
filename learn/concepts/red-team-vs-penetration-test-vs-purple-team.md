@@ -1,5 +1,5 @@
 ---
-last-updated: 2026-11-15
+last-updated: 2026-11-30
 difficulty: intermediate
 reading-time: 10 min
 ---
@@ -59,7 +59,7 @@ Defining features:
 - **The blue team is not told.** The point is to test real detection and response, so only a small group (the white cell, often the CISO and a legal contact) knows. This needs strong rules: written authorisation, a safe-word to stop, and out-of-bounds systems such as life-safety and hospital equipment.
 - **Detection is the product.** The most valuable output is often the timeline: what the red team did, when, and what the defenders saw or missed.
 
-Red teaming is regulated in some sectors because it is seen as a maturity test. The EU's DORA requires threat-led penetration testing (TLPT) at least every three years for entities the authorities designate, following the ECB's TIBER-EU approach in practice. The Bank of England's CBEST is the UK equivalent. See the [DORA guide](../../resources/compliance-guides/dora.md).
+Red teaming is regulated in some sectors because it is seen as a maturity test. The EU's DORA requires threat-led penetration testing (TLPT) at least every three years for financial entities their competent authority identifies, under detailed rules (Delegated Regulation (EU) 2025/1190) based on the ECB's TIBER-EU framework. In the UK, which is outside DORA, the Bank of England's CBEST plays a similar role. See the [DORA guide](../../resources/compliance-guides/dora.md).
 
 **[📖 DORA, Regulation (EU) 2022/2554](https://eur-lex.europa.eu/eli/reg/2022/2554/oj)** - the primary text; threat-led penetration testing is in Chapter IV (applies from 17 January 2025)
 
@@ -116,7 +116,7 @@ Practical rules:
 1. **Pen test first.** It is cheaper, produces a fix list, and is what most customers and auditors accept as evidence.
 2. **Purple second.** Once you have logging and an analyst or two, purple exercises raise detection coverage faster than anything else.
 3. **Red team third.** Do it when you believe you can detect and respond, and you want proof. If you expect to lose, run purple instead and save the money.
-4. **Mix them over a year.** Many programmes run one or two pen tests on changed systems, a purple exercise each quarter, and a red team every one to two years.
+4. **Mix them over a year.** A reasonable pattern is a pen test whenever important systems change, a purple exercise each quarter, and a red team every year or two. Regulated firms may have a fixed cycle instead, such as DORA's three years.
 
 ## Running one well
 
@@ -161,8 +161,8 @@ Whatever you choose, these points decide whether the money was well spent.
 
 ## How exams test this
 
-- **Security+**: the definitions, and knowing that a pen test needs written authorisation and rules of engagement. Know known, partially known and unknown environment testing, and red, blue, white and purple team roles.
-- **CySA+ and SecurityX**: using ATT&CK and emulation to validate detections, and reading a pen test report.
+- **Security+**: the definitions, and knowing that a pen test needs written authorisation and rules of engagement. The objectives list known, partially known and unknown environment testing, and offensive, defensive and integrated testing (red, blue and purple in everyday terms).
+- **CySA+ and SecurityX**: using ATT&CK, adversary emulation and breach and attack simulation to check that detections fire.
 - **CISSP and CISM**: testing as part of an assessment programme, governance of third-party testers, and handling findings.
 - **OSCP**: the hands-on side of the pen test described here.
 

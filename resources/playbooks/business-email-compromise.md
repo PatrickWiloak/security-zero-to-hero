@@ -1,5 +1,5 @@
 ---
-last-updated: 2026-11-15
+last-updated: 2026-11-30
 difficulty: intermediate
 reading-time: 11 min
 ---
@@ -8,9 +8,11 @@ reading-time: 11 min
 
 > **Use when:** someone reports, or a bank or vendor tells you, that a payment went to the wrong account after an email asked for it. Also use it when a mailbox shows hidden forwarding or rules and you suspect it is being used to steer money.
 
-Business email compromise (BEC) is fraud first and a hacking incident second. The goal is a payment, and payments move fast. So this playbook has two clocks running at once: the **money clock** (can the bank still recall the transfer?) and the **access clock** (does the attacker still have a mailbox?). Work both in parallel, and start with the money.
+Business email compromise (BEC) is fraud first and a hacking incident second. The FBI counted more than $55 billion in exposed losses worldwide from October 2013 to December 2023. The goal is a payment, and payments move fast. So this playbook has two clocks running at once: the **money clock** (can the bank still recall the transfer?) and the **access clock** (does the attacker still have a mailbox?). Work both in parallel, and start with the money.
 
 Background on the attack itself: [Phishing and social engineering](../../learn/concepts/phishing-and-social-engineering.md).
+
+**[📖 FBI IC3: Business Email Compromise, the $55 Billion Scam (PSA, 2024)](https://www.ic3.gov/PSA/2024/PSA240911)** - loss figures, prevention tips and what to do if you discover a fraudulent transfer
 
 ## First: which kind of BEC is it?
 
@@ -63,8 +65,8 @@ Record at the start: the reporter, the timestamp of the first email, the amount,
 
 Do these in this order. The first two matter most in the first hour.
 
-1. **Call the sending bank and ask for a recall.** Use the fraud line, not email. Give the transfer reference, amount, date and destination account. Recall is more likely to work the sooner it is asked, so do not wait for the investigation. Your bank will tell you what it can do and by when.
-2. **Report to law enforcement.** In the US, file a complaint with the FBI Internet Crime Complaint Center. Elsewhere, use your national cybercrime reporting service. A prompt report can help banks act on frozen funds. **[📖 FBI Internet Crime Complaint Center (IC3)](https://www.ic3.gov/)** - where US victims file BEC and other internet crime complaints.
+1. **Call the sending bank and ask for a recall.** Use the fraud line, not email. Give the transfer reference, amount, date and destination account. Recall is more likely to work the sooner it is asked, so do not wait for the investigation. Banks have different policies and may ask for indemnification paperwork, so ask what they can do and by when.
+2. **Report to law enforcement.** In the US, file a complaint with the FBI Internet Crime Complaint Center as soon as possible, whatever the amount lost. The FBI says IC3 may be able to help banks and law enforcement freeze the funds, so speed matters here too. Elsewhere, use your national cybercrime reporting service. **[📖 FBI Internet Crime Complaint Center (IC3)](https://www.ic3.gov/)** - where US victims file BEC and other internet crime complaints.
 3. **Stop further payments to that account.** Put a hold on any pending payment to the changed bank details, and freeze the vendor record until it is verified.
 4. **If a mailbox is compromised, cut access.** Reset the password, revoke all sessions and refresh tokens, and remove unknown MFA methods. A password change alone is not enough if the attacker has added their own MFA method or an app grant. See [Playbook: suspicious OAuth app grant](./suspicious-oauth-app-grant.md).
 5. **Preserve evidence before cleaning up.** Export the mailbox audit log, sign-in logs, the full headers and the message bodies. Do not delete the fraudulent emails; move them to a quarantine or hold.

@@ -87,6 +87,7 @@ If you want exam coverage, head back to the [Study Hub](../../STUDY-HUB.md).
 | [MITRE ATT&CK for defenders](./mitre-attack-for-defenders.md) | You want to measure which attacker behaviours you would actually detect |
 | [Digital forensics basics](./digital-forensics-basics.md) | You must preserve evidence without ruining it |
 | [Threat intelligence basics](./threat-intelligence-basics.md) | IOCs, TTPs and feeds pile up and you need to know what to do with them |
+| [Red team vs penetration test vs purple team](./red-team-vs-penetration-test-vs-purple-team.md) | You need to pick the right kind of offensive test and get value from it |
 
 ## 📋 Governance and risk
 
