@@ -9,7 +9,7 @@ Working task list for **security-zero-to-hero** (Security Zero to Hero, <https:/
 
 ## ✍️ Content refill (loop content-refill; nobler-os docs/LOOPS.md)
 - [x] 2026-11-30 published both loop drafts after a source check (IC3 PSA, Microsoft, DORA RTS 2025/1190, PCI DSS 11.4): `resources/playbooks/business-email-compromise.md`, `learn/concepts/red-team-vs-penetration-test-vs-purple-team.md`.
-- [ ] 2026-11-29 Pat: from 11-15 the `queue-z2h-security` loop builds content items (gaps, deepening, new certs) from [QUEUE.md](QUEUE.md) on local `loop/queue-q-NNN` branches; read and land each per QUEUE.md "Landing a built item" (expires 14 days). ✏️ 2026-11-25 not yet: no `loop/queue-q-*` branch waiting (QUEUE.md items are approved or done); re-dated to the 11-29 expiry.
+- [x] 2026-11-29 Pat: from 11-15 the `queue-z2h-security` loop builds content items (gaps, deepening, new certs) from [QUEUE.md](QUEUE.md) on local `loop/queue-q-NNN` branches; read and land each per QUEUE.md "Landing a built item" (expires 14 days). ✏️ 2026-11-25 not yet: no `loop/queue-q-*` branch waiting (QUEUE.md items are approved or done); re-dated to the 11-29 expiry. ✅ 2026-11-30 expired with nothing to land: no loop/queue-q-* branch exists.
 - [x] 2026-11-30 first `content-z2h-security` run: both drafts published (line above); `drafts/` is empty again.
 
 ## Split from cloud-data-ai-security-zero-to-hero
