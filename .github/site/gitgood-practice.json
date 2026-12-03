@@ -1,0 +1,18 @@
+{
+ "aws/specialty/security-scs-c02": "https://gitgood.dev/certifications/aws/security-scs-c02",
+ "aws/specialty/security-scs-c03": "https://gitgood.dev/certifications/aws/security-scs-c03",
+ "azure/az-500": "https://gitgood.dev/certifications/azure/az-500",
+ "azure/sc-200": "https://gitgood.dev/certifications/azure/sc-200",
+ "azure/sc-900": "https://gitgood.dev/certifications/azure/sc-900",
+ "cloud-security-alliance/ccsk": "https://gitgood.dev/certifications/cloud-security-alliance/ccsk",
+ "comptia/security-plus": "https://gitgood.dev/certifications/comptia/security-plus",
+ "gcp/cloud-security-engineer": "https://gitgood.dev/certifications/gcp/cloud-security-engineer",
+ "github/advanced-security": "https://gitgood.dev/certifications/github/github-advanced-security",
+ "hashicorp/boundary-associate": "https://gitgood.dev/certifications/hashicorp/boundary-associate",
+ "hashicorp/vault-associate": "https://gitgood.dev/certifications/hashicorp/vault-associate",
+ "ibm/cloud-security-engineer": "https://gitgood.dev/certifications/ibm/ibm-cloud-security-engineer",
+ "isc2/ccsp": "https://gitgood.dev/certifications/isc2/ccsp",
+ "isc2/cissp": "https://gitgood.dev/certifications/isc2/cissp",
+ "kubernetes/cks": "https://gitgood.dev/certifications/kubernetes/cks",
+ "kubernetes/kcsa": "https://gitgood.dev/certifications/kubernetes/kcsa"
+}
