@@ -117,3 +117,7 @@ Plan: [docs/content-gaps-2026-11-07.md](docs/content-gaps-2026-11-07.md). Waves 
 - [ ] Flashcard decks still missing: `azure/az-500` skipped on purpose (retired 2026-08-31, reference only); `hashicorp/boundary-associate` skipped (exam unverified, only 6 cards). Revisit if either guide is kept or verified.
 - [x] 2026-11-07 "Check yourself" quiz (3-4 questions, collapsed `<details>` answers) at the end of all 34 concept pages; strict build verified.
 - [x] 2026-11-07 Check yourself commits pushed (`c1fa552`, `5c2bc95` on origin/main, checked 2026-11-24). Patrick or a fresh session: skim a few answers against their pages (written from the page text only; `owasp-api-security-top-10-explained.md` also has an older "Quick self-check"). ✅ 2026-11-25 12 answers on 3 pages match their sections; 2 questions/answers had lost their quotes, fixed.
+
+## 🔎 Exam watch (loop exam-watch; nobler-os docs/LOOPS.md)
+
+- [ ] 2026-12-05 CISM - Certified Information Security Manager: vendor lists CISM 2026 outline (guide covers CISM 2022 outline (2026 outline from 2026-11-03)), [source](https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-updates-cism-exam-content-outline-factoring-in-todays-technologies-security-responsibilities) "the updated CISM exam will be available on 3 November 2026" - new guide or update needed (exam-watch exams/isaca/cism -> CISM 2026 outline)
