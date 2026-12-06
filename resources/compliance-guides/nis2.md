@@ -1,5 +1,5 @@
 ---
-last-updated: 2026-10-22
+last-updated: 2026-12-05
 difficulty: intermediate
 reading-time: 15 min
 ---
@@ -20,9 +20,10 @@ Key dates:
 | 17 October 2024 | Commission Implementing Regulation (EU) 2024/2690 adopted: detailed technical measures for digital infrastructure and digital service providers |
 | 18 October 2024 | National measures apply; NIS1 repealed |
 | 17 April 2025 | Deadline for member states to establish their lists of essential and important entities |
-| 20 January 2026 | Commission proposed targeted amendments to NIS2 alongside a revised Cybersecurity Act (simplification, ransomware reporting, jurisdiction). **A proposal, not yet law at the time of writing** - check its status before relying on it |
+| 7 May 2025 | Commission sent reasoned opinions to 19 member states for failing to notify full transposition (Bulgaria, Czechia, Denmark, Germany, Estonia, Ireland, Spain, France, Cyprus, Latvia, Luxembourg, Hungary, the Netherlands, Austria, Poland, Portugal, Slovenia, Finland, Sweden) |
+| 20 January 2026 | Commission proposed targeted amendments to NIS2 (COM(2026) 13, procedure 2026/0012(COD)) alongside a revised Cybersecurity Act: simplification, ransomware reporting, jurisdiction; the Commission says it eases compliance for 28,700 companies. **Still a proposal as of 5 December 2026**: the European Parliament's ITRE committee has a draft report (24 September 2026) but no committee vote, and first-reading plenary is forecast for March 2027. Check its status before relying on it |
 
-Because NIS2 is a **directive**, it does not apply directly. Each member state writes it into its own law, so the exact obligations, registration process, authority and fines depend on the country. Many member states missed the October 2024 deadline and the Commission opened infringement procedures; most had transposed by 2026 but not all **[unconfirmed from an official source at the time of writing - check the Commission's NIS2 page for current transposition status]**. Always read the national law of each country you operate in.
+Because NIS2 is a **directive**, it does not apply directly. Each member state writes it into its own law, so the exact obligations, registration process, authority and fines depend on the country. Many member states missed the October 2024 deadline, and the Commission opened infringement procedures (reasoned opinions to 19 of them on 7 May 2025). The Commission's transposition page (last updated 23 November 2026) is a state of play based on what member states report, not a formal compliance assessment - check it, and the national law, for any country you rely on: **[📖 NIS2 transposition in EU countries](https://digital-strategy.ec.europa.eu/en/policies/nis-transposition)**. Always read the national law of each country you operate in.
 
 The key ideas that separate NIS2 from its predecessor: **far wider scope** decided mostly by sector and size rather than government designation, **management accountability** (boards must approve and oversee cyber risk measures and can be held liable), **strict incident reporting deadlines**, and **supply chain security** as an explicit duty.
 
