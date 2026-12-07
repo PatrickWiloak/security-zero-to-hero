@@ -65,3 +65,82 @@ Add one sentence to `### Alert Triage` under `## Common Pitfalls` linking to `sc
 - `grep -qF '### Where Is It Configured?' exams/github/advanced-security/strategy.md`
 - `python3 .github/scripts/check-internal-links.py`
 - `bash .github/scripts/validate-frontmatter.sh`
+
+## Q-003: Concept page - post-quantum migration (inventory, priority, hybrid TLS)
+- status: approved
+- added: 2026-12-07
+- source: docs/content-gaps-2026-11-25.md Wave 4 (`learn/concepts/post-quantum-migration.md`)
+- allow: `learn/concepts/post-quantum-migration.md`, `learn/concepts/README.md`, `learn/concepts/encryption-explained.md`, `README.md`, `learn/README.md`
+
+### Spec
+Create `learn/concepts/post-quantum-migration.md`, a how-to-migrate page. It does not re-explain why quantum computers threaten RSA and elliptic curves beyond two or three sentences with a link to the existing section in `encryption-explained.md`.
+
+Covered elsewhere: learn/concepts/encryption-explained.md (a one-paragraph note: threat, the three algorithm names, hybrid TLS rollout, crypto-agility), exams/isc2/cc/notes/05-security-operations-and-incident-response.md (threat, FIPS 203/204/205, inventory and crypto agility as first steps), exams/isc2/ccsp/scenarios.md (a short Q&A with crypto inventory, crypto agility, procurement), exams/cloud-security-alliance/ccsk/notes/08-related-technologies-devsecops.md (short bullet list), exams/comptia/securityx/notes/03-security-engineering.md (ML-KEM and crypto-agility for the exam), exams/comptia/securityx/scenarios.md (one scenario on hybrid key exchange), exams/comptia/securityx/flashcards.csv (term cards), exams/isc2/sscp/notes/05-cryptography.md (terms and FIPS 203 link), exams/isc2/sscp/flashcards.csv (crypto-agility card), exams/isc2/cissp/notes/03-security-architecture-and-engineering.md (two bullets), exams/isc2/cissp/notes/09-2027-outline-changes.md (outline change and a short section), exams/isc2/cissp/README.md (outline mention), exams/isc2/cissp/practice-plan.md (study pointer), exams/isc2/cc/README.md (mention), exams/isc2/cc/fact-sheet.md (mention), exams/isc2/cc/practice-plan.md (study pointer), exams/isc2/cc/strategy.md (mention), exams/isc2/cc/flashcards.csv (crypto agility card), resources/practice-questions/comptia-securityx.md (one question), resources/practice-questions/isc2-cissp.md (one question), resources/certification-roadmap-security-engineer.md (mention)
+
+What this page adds that those lack: one practical procedure in the learn section - what to record in a cryptographic inventory (a table), how to order the work, how to check that a real connection used hybrid key exchange, and what can break.
+
+The page must have:
+- Frontmatter like the other concept pages (`last-updated`, `difficulty`, `reading-time`) and their section shape (one-line answer, what to look at next, check yourself).
+- `## Build a cryptographic inventory`: a table with columns Where asymmetric crypto is used | What to record | Who can change it, with at least five rows (TLS endpoints, code and artifact signing, certificates and PKI, SSH or VPN, data protected by wrapped keys or long-lived archives).
+- `## Decide what moves first`: a decision rule based on how long the data must stay secret (harvest now, decrypt later) and how hard the system is to upgrade.
+- `## The standards`: ML-KEM is FIPS 203 (key encapsulation), ML-DSA is FIPS 204 (signatures), SLH-DSA is FIPS 205 (hash-based signatures), all dated August 13, 2024. Cite https://csrc.nist.gov/pubs/fips/203/final, https://csrc.nist.gov/pubs/fips/204/final and https://csrc.nist.gov/pubs/fips/205/final. Link NIST IR 8547, the transition report, final since October 2026: https://csrc.nist.gov/pubs/ir/8547/final. Do not state deprecation or disallow years unless you have fetched them from a NIST page; that landing page shows none.
+- `## A worked example: hybrid TLS to AWS KMS`, using only facts from https://docs.aws.amazon.com/kms/latest/developerguide/pqtls.html: the hybrid key exchange combines ECDH with ML-KEM; the CloudTrail `tlsDetails.keyExchange` field shows a value such as `X25519MLKEM768`; `tlsDetails` is absent when an AWS service calls KMS on your behalf; some proxies or inspecting firewalls might block the larger handshake; the hybrid suites protect data in transit only, while KMS encrypts under symmetric KMS keys with 256-bit AES-GCM.
+
+Also:
+- In `encryption-explained.md`, add one sentence at the end of the post-quantum paragraph linking the new page.
+- In `learn/concepts/README.md`, add one row for the page to the Protecting data table.
+- Run `python3 .github/scripts/check-readme-counts.py --fix` so the concept page counts in `README.md` and `learn/README.md` are right.
+
+Lines this builds on:
+> learn/concepts/encryption-explained.md:151: ## A note on post-quantum cryptography
+> learn/concepts/encryption-explained.md:153: A large enough quantum computer would break RSA and elliptic-curve cryptography (the asymmetric half), though not AES-256. NIST published its first post-quantum standards (ML-KEM for key exchange, ML-DSA and SLH-DSA for signatures) in 2024, and browsers and cloud providers are already rolling out hybrid key exchange in TLS. The practical advice today is crypto-agility: know where you use asymmetric crypto, and use libraries and services you can upgrade, rather than hardcoding algorithms.
+> learn/concepts/README.md:39: ## 🔒 Protecting data
+> README.md:144: - ✅ **[35 concept pages](./learn/concepts/)** - identity and MFA, OAuth and OIDC, encryption, hashing and DLP, network, email and application security, cloud, container and Kubernetes security, threat modeling and risk, detection, EDR, incident response, ransomware resilience and supply chain
+> README.md:291: - **Concept pages:** 35
+> README.md:306: │   ├── concepts/         # 35 bite-size concept pages
+> learn/README.md:30: - **[Concepts](./concepts/)** - 35 topic pages, 5-15 min each: identity, MFA and OAuth, least privilege and zero trust, encryption, hashing, TLS and secrets, network, email and application security, data loss prevention, cloud posture, container and Kubernetes security, threat modeling and risk management, vulnerability management, logging and detection, EDR and XDR, incident response, ransomware resilience, phishing, and supply chain security. The index also points to the cloud, data and AI concepts on the sibling sites.
+
+### Done when
+- `test -f learn/concepts/post-quantum-migration.md`
+- `grep -qF '## Build a cryptographic inventory' learn/concepts/post-quantum-migration.md`
+- `grep -qF '## A worked example: hybrid TLS to AWS KMS' learn/concepts/post-quantum-migration.md`
+- `grep -qF 'post-quantum-migration.md' learn/concepts/README.md`
+- `grep -qF 'post-quantum-migration.md' learn/concepts/encryption-explained.md`
+- `python3 .github/scripts/check-readme-counts.py --check`
+- `python3 .github/scripts/check-internal-links.py`
+- `bash .github/scripts/validate-frontmatter.sh`
+
+## Q-004: Email security page - read the Authentication-Results header on a real message
+- status: approved
+- added: 2026-12-07
+- source: docs/content-gaps-2026-11-25.md Wave 2 (`check-an-email-header`: `Authentication-Results` appears only in an exam-mapping line), done here as a section of the live page
+- allow: `learn/concepts/email-security-spf-dkim-dmarc.md`
+
+### Spec
+Edit `learn/concepts/email-security-spf-dkim-dmarc.md`. The page explains SPF, DKIM and DMARC and says CySA+ tests header reading, but never shows a header result to read. Add one section, `## Read the result on a message you received`, after the worked example and before `## Beyond the big three`.
+
+Covered elsewhere: learn/concepts/email-security-spf-dkim-dmarc.md (names Return-Path, and lists header reading in the exam line), learn/concepts/phishing-and-social-engineering.md (an exam line saying CySA+ analyses headers and authentication results), exams/comptia/cysa-plus/notes/01-security-operations.md (one table row: header analysis), exams/comptia/securityx/notes/04-security-operations.md (email headers named as metadata), resources/playbooks/business-email-compromise.md (says to record headers; lists reply-to and failed authentication as signs)
+
+What this adds that those lack: a sample header decoded field by field, and a rule for judging it.
+
+The section must have:
+- A short sample `Authentication-Results` block in a `text` fence, clearly labelled as illustrative, using only example domains.
+- A table explaining `spf=`, `smtp.mailfrom`, `dkim=`, `header.d`, `dmarc=` and `header.from`, with the result values as listed on https://learn.microsoft.com/en-us/defender-office-365/message-headers-eop-mdo (cite it). Say that this page describes Microsoft 365's format, and that `compauth` is Microsoft's own composite result.
+- A decision rule of three or four bullets: compare `header.from` with `smtp.mailfrom` and `header.d` (alignment, already explained on the page); `spf=pass` for an unrelated domain proves nothing about the visible sender; a DMARC pass does not make a look-alike domain or a compromised real account safe (link the existing `## What DMARC does not stop` section).
+- For finding the headers in Outlook, link https://support.microsoft.com/office/cd039382-dc6e-4264-ac74-c048563d212c (the link the Microsoft Learn page gives). Do not write menu steps for any mail client unless you have fetched them from the vendor.
+
+Do not change other text apart from `last-updated` and `reading-time` in the frontmatter.
+
+Lines this builds on:
+> learn/concepts/email-security-spf-dkim-dmarc.md:25: - **Envelope sender** (`MAIL FROM`, shown later as `Return-Path`): used by servers for bounces. Users never see it.
+> learn/concepts/email-security-spf-dkim-dmarc.md:97: ## A worked example: getting example.com to p=reject
+> learn/concepts/email-security-spf-dkim-dmarc.md:108: ## Beyond the big three
+> learn/concepts/email-security-spf-dkim-dmarc.md:136: - **CySA+**: reading message headers: `Received` chains, `Authentication-Results`, SPF/DKIM/DMARC pass or fail, and spotting a spoofed or look-alike sender during phishing analysis.
+
+### Done when
+- `grep -qF '## Read the result on a message you received' learn/concepts/email-security-spf-dkim-dmarc.md`
+- `grep -qF 'smtp.mailfrom' learn/concepts/email-security-spf-dkim-dmarc.md`
+- `grep -qF 'message-headers-eop-mdo' learn/concepts/email-security-spf-dkim-dmarc.md`
+- `python3 .github/scripts/check-code-fences.py`
+- `python3 .github/scripts/check-internal-links.py`
+- `bash .github/scripts/validate-frontmatter.sh`
