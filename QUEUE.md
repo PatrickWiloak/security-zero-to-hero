@@ -67,10 +67,11 @@ Add one sentence to `### Alert Triage` under `## Common Pitfalls` linking to `sc
 - `bash .github/scripts/validate-frontmatter.sh`
 
 ## Q-003: Concept page - post-quantum migration (inventory, priority, hybrid TLS)
-- status: approved
+- status: done
 - added: 2026-12-07
 - source: docs/content-gaps-2026-11-25.md Wave 4 (`learn/concepts/post-quantum-migration.md`)
 - allow: `learn/concepts/post-quantum-migration.md`, `learn/concepts/README.md`, `learn/concepts/encryption-explained.md`, `README.md`, `learn/README.md`
+- result: 2026-12-08 loop/queue-q-003 (not pushed) - done-when + gate passed, reviewer approved: Every required section is there, the NIST and AWS KMS facts match the sources, the other edits are as asked, and the lin
 
 ### Spec
 Create `learn/concepts/post-quantum-migration.md`, a how-to-migrate page. It does not re-explain why quantum computers threaten RSA and elliptic curves beyond two or three sentences with a link to the existing section in `encryption-explained.md`.
