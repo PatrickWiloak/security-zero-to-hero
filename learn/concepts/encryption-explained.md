@@ -1,5 +1,5 @@
 ---
-last-updated: 2026-11-07
+last-updated: 2026-12-08
 difficulty: beginner
 reading-time: 12 min
 ---
@@ -150,7 +150,7 @@ Same bucket, same encryption algorithm. The difference is entirely who can use t
 
 ## A note on post-quantum cryptography
 
-A large enough quantum computer would break RSA and elliptic-curve cryptography (the asymmetric half), though not AES-256. NIST published its first post-quantum standards (ML-KEM for key exchange, ML-DSA and SLH-DSA for signatures) in 2024, and browsers and cloud providers are already rolling out hybrid key exchange in TLS. The practical advice today is crypto-agility: know where you use asymmetric crypto, and use libraries and services you can upgrade, rather than hardcoding algorithms.
+A large enough quantum computer would break RSA and elliptic-curve cryptography (the asymmetric half), though not AES-256. NIST published its first post-quantum standards (ML-KEM for key exchange, ML-DSA and SLH-DSA for signatures) in 2024, and browsers and cloud providers are already rolling out hybrid key exchange in TLS. The practical advice today is crypto-agility: know where you use asymmetric crypto, and use libraries and services you can upgrade, rather than hardcoding algorithms. For the inventory, the order of work and a hybrid TLS example, see [Post-quantum migration](./post-quantum-migration.md).
 
 **[📖 NIST Post-Quantum Cryptography](https://csrc.nist.gov/projects/post-quantum-cryptography)** - the standards and migration guidance
 

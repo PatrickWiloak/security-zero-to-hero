@@ -41,6 +41,7 @@ If you want exam coverage, head back to the [Study Hub](../../STUDY-HUB.md).
 | Topic | Read when... |
 |-------|--------------|
 | [Encryption explained](./encryption-explained.md) | "Encrypted at rest" sounds safer than it is and you want to know why |
+| [Post-quantum migration](./post-quantum-migration.md) | You need to inventory your asymmetric crypto and decide what moves to ML-KEM first |
 | [Hashing and password storage](./hashing-and-password-storage.md) | You need to store passwords, or know why SHA-256 is wrong for them |
 | [Secrets management](./secrets-management.md) | You need credentials in an app without leaving copies everywhere |
 | [TLS and HTTPS](./tls-and-https.md) | You want to know what the lock icon actually means |
