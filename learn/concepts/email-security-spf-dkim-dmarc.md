@@ -1,7 +1,7 @@
 ---
-last-updated: 2026-11-07
+last-updated: 2026-12-09
 difficulty: intermediate
-reading-time: 14 min
+reading-time: 16 min
 ---
 
 # Email security: SPF, DKIM and DMARC
@@ -104,6 +104,38 @@ flowchart TB
 6. **Protect parked domains**: domains that never send mail get `v=spf1 -all`, and `v=DMARC1; p=reject;`, so attackers cannot spoof them either.
 
 The whole process typically takes one to three months, and most of it is step 3: discovering who in the business set up a SaaS tool that sends "as" the company.
+
+## Read the result on a message you received
+
+The receiving server writes what it found into an `Authentication-Results` header on each inbound message. The format below is the one Microsoft 365 uses; other providers write the same checks with small differences. This sample is illustrative, not a real message:
+
+```text
+Authentication-Results: spf=pass (sender IP is 203.0.113.25)
+ smtp.mailfrom=bounce.example.net; dkim=pass (signature was verified)
+ header.d=example.net; dmarc=fail action=oreject
+ header.from=example.com; compauth=fail reason=000
+```
+
+| Field | What it tells you |
+| --- | --- |
+| `spf=` | The SPF result for the envelope domain: `pass`, `fail` (hard fail, `-all`), `softfail` (`~all`), `neutral` (`?all`), `none` (no SPF record), `temperror` or `permerror` |
+| `smtp.mailfrom` | The envelope sender domain (`MAIL FROM`, the `Return-Path`) that SPF checked |
+| `dkim=` | The DKIM result: `pass`, `fail` with a reason, or `none` (the message was not signed) |
+| `header.d` | The domain named in the DKIM signature, which is queried for the public key |
+| `dmarc=` | The DMARC result: `pass`, `fail`, `bestguesspass` (no DMARC record, but the message would have passed if there were one) or `none` (no DMARC record) |
+| `header.from` | The domain of the visible From address, the one the user sees |
+
+`compauth` is Microsoft's own composite result. It combines SPF, DKIM, DMARC and other signals, judged against the From domain, and `reason` is a three-digit code explaining it. In the sample, SPF and DKIM both passed, but for `example.net`, while the user sees `example.com`. Nothing aligned, so DMARC failed.
+
+How to judge a header:
+
+- **Compare `header.from` with `smtp.mailfrom` and `header.d`.** DMARC needs at least one of them to align with the visible From domain (see [DMARC: alignment, policy and reports](#dmarc-alignment-policy-and-reports)).
+- **`spf=pass` for an unrelated domain proves nothing about the visible sender.** Anyone can publish SPF for a domain they own and send from it.
+- **A DMARC pass is not a verdict that the message is safe.** A look-alike domain can pass DMARC for itself, and a compromised real account passes everything (see [What DMARC does not stop](#what-dmarc-does-not-stop)).
+
+**[📖 Anti-spam message headers in Microsoft 365](https://learn.microsoft.com/en-us/defender-office-365/message-headers-eop-mdo)** - every `Authentication-Results` field and value, including `action` and the `compauth` reason codes
+
+**[📖 View internet message headers in Outlook](https://support.microsoft.com/office/cd039382-dc6e-4264-ac74-c048563d212c)** - how to find the headers on a message
 
 ## Beyond the big three
 
