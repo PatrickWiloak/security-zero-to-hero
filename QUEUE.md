@@ -112,10 +112,11 @@ Lines this builds on:
 - `bash .github/scripts/validate-frontmatter.sh`
 
 ## Q-004: Email security page - read the Authentication-Results header on a real message
-- status: approved
+- status: done
 - added: 2026-12-07
 - source: docs/content-gaps-2026-11-25.md Wave 2 (`check-an-email-header`: `Authentication-Results` appears only in an exam-mapping line), done here as a section of the live page
 - allow: `learn/concepts/email-security-spf-dkim-dmarc.md`
+- result: 2026-12-09 loop/queue-q-004 (not pushed) - done-when + gate passed, reviewer approved: Section matches the spec; every field and value checked against the Microsoft Learn page, links resolve, scope limited t
 
 ### Spec
 Edit `learn/concepts/email-security-spf-dkim-dmarc.md`. The page explains SPF, DKIM and DMARC and says CySA+ tests header reading, but never shows a header result to read. Add one section, `## Read the result on a message you received`, after the worked example and before `## Beyond the big three`.
