@@ -6,7 +6,7 @@ Working task list for **security-zero-to-hero** (Security Zero to Hero, <https:/
 
 ## llms.txt (2026-12-09)
 
-- [ ] 2026-12-10 (Claude) after the deploy, check `curl -sI https://security.noblerworks.com/llms.txt` is 200 and the key-facts numbers match the home page; then tick engineering-standards TODO (llms.txt, rule 8).
+- [x] ✅ 2026-12-09 live, 200. Was: 2026-12-10 (Claude) after the deploy, check `curl -sI https://security.noblerworks.com/llms.txt` is 200 and the key-facts numbers match the home page; then tick engineering-standards TODO (llms.txt, rule 8).
 
 ## Search pruning (2026-12-02)
 
