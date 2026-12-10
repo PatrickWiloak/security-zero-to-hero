@@ -4,6 +4,10 @@ Working task list for **security-zero-to-hero** (Security Zero to Hero, <https:/
 
 ---
 
+## llms.txt (2026-12-09)
+
+- [ ] 2026-12-10 (Claude) after the deploy, check `curl -sI https://security.noblerworks.com/llms.txt` is 200 and the key-facts numbers match the home page; then tick engineering-standards TODO (llms.txt, rule 8).
+
 ## Search pruning (2026-12-02)
 
 - [ ] 2027-01-13 Judge: Search Console `sc-domain:noblerworks.com`, pages on security.noblerworks.com with impressions in the last 14 days vs 4 (2026-11-17..30). Still mostly "Crawled - currently not indexed" (URL Inspection)? Prune deeper: zero-impression `resources/` leaves next.
@@ -34,7 +38,7 @@ Working task list for **security-zero-to-hero** (Security Zero to Hero, <https:/
 - [x] 2026-11-10 Freshness workflow on main; dispatched run 42795039513 green: 94 pages, 8 over 120 days (all `last-updated: 2026-05-03`, 191 d), 15 undated READMEs, none near the 365-day fail.
 - [ ] 2026-12-15 Re-verify the 8 fact-sheets (GCP PCSE, GHAS, Boundary, Vault, IBM, KCSA, OSCP, PCNSA) (2026-05-03) on vendor pages, bump `last-updated` (365-d fail: 2027-05-03); date or exempt the 15 undated READMEs. `python3 .github/scripts/check-freshness.py --days 120`.
 - [x] 2026-11-07 Cross-site learning paths (7 routes, `learn/learning-paths.md`, byte-identical in all four repos, linked from which-site, learn hub and home). Pushed and live (checked 2026-11-24).
-- [ ] 2026-12-07 re-verify every link in `learn/learning-paths.md` against each repo's `git ls-files` (script: loop the URLs through the four trees) and the matching certs against current exam codes.
+- [x] ✅ 2026-12-09 cloud's 12-01 check (79 URLs 200, AI-103/DVA-C03 swap) ported; file byte-identical in all four. Was: 2026-12-07 re-verify every link in `learn/learning-paths.md` against each repo's `git ls-files` (script: loop the URLs through the four trees) and the matching certs against current exam codes.
 - [ ] 🟡 `.github/scripts/site_hooks.py` has drifted from ai-zero-to-hero's port - one canonical module all sites vendor (with a sync check), or record the fork. S-M, low.
 - [ ] 🟡 `glossary-add-anchors.py`, `glossary-autolink.py`, `glossary-upgrade-existing-links.py` are the documented manual glossary pipeline; delete only if it is retired.
 - [x] 2026-11-07 `check-code-fences.py` added and heading-anchor validation folded into `check-internal-links.py` (184 anchors, 0 broken; ids match the strict build on all 529 comparable pages); both blocking in `structure-validate.yml`.
