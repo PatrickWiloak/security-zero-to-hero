@@ -17,6 +17,7 @@ Working task list for **security-zero-to-hero** (Security Zero to Hero, <https:/
 - [x] 2026-11-24 Exam-alerts box ON in all four sites (backend live, OPTIONS 204, test signup 200). Check 2026-11-25 that the first daily run logged `z2h.alerts_run` with a baseline.
 
 ## ✍️ Content refill (loop content-refill; nobler-os docs/LOOPS.md)
+- [ ] 2026-12-13 Pat: review 1 loop-drafted guide page(s) ("DNSSEC explained"), then `publish per drafts/README.md: drafts/learn/concepts/dnssec-explained.md`
 - [ ] 2026-12-06 Pat: review 1 loop-drafted guide page(s) ("Active Directory and Kerberos basics for defenders"), then `publish per drafts/README.md: drafts/learn/concepts/active-directory-and-kerberos-basics.md` ✏️ 2026-12-09 (todo-sweep): still open - draft still only in drafts/learn/concepts/ (added in 4da6e4d), no learn/concepts/ copy or publish commit
 - [x] 2026-11-30 published both loop drafts after a source check (IC3 PSA, Microsoft, DORA RTS 2025/1190, PCI DSS 11.4): `resources/playbooks/business-email-compromise.md`, `learn/concepts/red-team-vs-penetration-test-vs-purple-team.md`.
 - [x] 2026-11-29 Pat: from 11-15 the `queue-z2h-security` loop builds content items (gaps, deepening, new certs) from [QUEUE.md](QUEUE.md) on local `loop/queue-q-NNN` branches; read and land each per QUEUE.md "Landing a built item" (expires 14 days). ✏️ 2026-11-25 not yet: no `loop/queue-q-*` branch waiting (QUEUE.md items are approved or done); re-dated to the 11-29 expiry. ✅ 2026-11-30 expired with nothing to land: no loop/queue-q-* branch exists.
