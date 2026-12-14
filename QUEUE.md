@@ -144,3 +144,37 @@ Lines this builds on:
 - `python3 .github/scripts/check-code-fences.py`
 - `python3 .github/scripts/check-internal-links.py`
 - `bash .github/scripts/validate-frontmatter.sh`
+
+## Q-005: Vulnerability management page - decode a CVSS vector string field by field
+- status: approved
+- added: 2026-12-14
+- source: docs/content-gaps-2026-11-25.md Wave 2 (`read-a-cve-record`: `CVSS:3`/`CVSS:4`/`AV:N` 0 hits in learn/), done here as a section of the live page
+- allow: `learn/concepts/vulnerability-management.md`
+
+### Spec
+Edit `learn/concepts/vulnerability-management.md`. The `### CVSS: how bad could it be?` section lists the base metrics in prose but never shows a vector string, so a reader cannot read the string a scanner or NVD prints. Add one subsection, `### Reading a CVSS vector string`, after the `**[📖 FIRST: CVSS v4.0](https://www.first.org/cvss/v4.0/)**` line and before `### EPSS: how likely is it to be exploited?`.
+
+Covered elsewhere: exams/comptia/cysa-plus/fact-sheet.md (exam cheat sheet: base metric abbreviations list and one example string with its score, no worked reading), exams/comptia/cysa-plus/notes/02-vulnerability-management.md (a Scope table row and a CVSS notes section, exam-oriented), learn/concepts/vulnerability-management.md (prose list of base metrics, no string), resources/case-study-log4shell-2021.md (links the CVE-2021-44228 NVD entry only), resources/case-study-moveit-2023.md (links the CVE-2023-34362 NVD entry only)
+
+What this adds that those lack: on the learn page, a vector string decoded field by field, and a rule for what to do with it.
+
+The subsection must have:
+- A `text` fenced example vector, labelled as an illustration, in the CVSS v3.1 form already used in the CySA+ fact sheet: `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H`.
+- A table with columns Field | Meaning | Value in the example, one row per metric (AV, AC, PR, UI, S, C, I, A) plus the leading version prefix. Metric names and allowed values must match the FIRST CVSS v3.1 specification, https://www.first.org/cvss/v3-1/specification-document, which the builder must fetch and cite with a link. State a numeric score for the example only if that page or the FIRST calculator page shows it; otherwise omit the score.
+- One short paragraph saying a v4.0 vector starts `CVSS:4.0/` and carries different metrics than v3.1 (cite https://www.first.org/cvss/v4.0/specification-document; list only metrics the builder read there).
+- A decision rule of three bullets: AV:N with PR:N and UI:N means reachable and exploitable without a user or an account, so check exposure first; a high score with AV:L or UI:R needs an attacker already on the host or a victim action, so context can lower the urgency; the vector says nothing about exploitation, so still check EPSS and KEV (link the following `### EPSS` and `### KEV` headings within the page).
+Do not change other text apart from `last-updated` in the frontmatter.
+
+Lines this builds on:
+> learn/concepts/vulnerability-management.md:25: ### CVSS: how bad could it be?
+> learn/concepts/vulnerability-management.md:29: - **Attack vector**: network, adjacent, local or physical. Network-reachable is worse.
+> learn/concepts/vulnerability-management.md:39: **[📖 FIRST: CVSS v4.0](https://www.first.org/cvss/v4.0/)** - the specification and calculator
+> learn/concepts/vulnerability-management.md:41: ### EPSS: how likely is it to be exploited?
+
+### Done when
+- `grep -qF '### Reading a CVSS vector string' learn/concepts/vulnerability-management.md`
+- `grep -qF 'AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H' learn/concepts/vulnerability-management.md`
+- `grep -qF 'specification-document' learn/concepts/vulnerability-management.md`
+- `python3 .github/scripts/check-code-fences.py`
+- `python3 .github/scripts/check-internal-links.py`
+- `bash .github/scripts/validate-frontmatter.sh`
