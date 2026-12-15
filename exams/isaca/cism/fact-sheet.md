@@ -1,7 +1,6 @@
 ---
-last-updated: 2026-10-22
-exam-version: CISM 2022 outline (2026 outline from 2026-11-03)
-exam-retires: 2026-11-03
+last-updated: 2026-12-14
+exam-version: CISM 2026 outline (live 2026-11-03)
 ---
 
 # CISM Fact Sheet
@@ -23,16 +22,16 @@ exam-retires: 2026-11-03
 | Maintenance | 120 CPE / 3 years (20 CPE/yr min) + annual maintenance fee |
 | Experience Requirement | 5 years infosec, 3 years specifically in security management, in 3+ domains, within 10-year window |
 
-## Domain Weights (2022 Refresh)
+## Domain Weights (2026 outline)
 
 | Domain | Weight |
 |--------|--------|
-| 1. Information Security Governance | 18% (17% before 2026-11-03) |
+| 1. Information Security Governance | 18% (17% under the 2022 outline) |
 | 2. Information Security Risk Management | 20% |
 | 3. Information Security Program | 33% |
-| 4. Incident Management | 29% (30% before 2026-11-03) |
+| 4. Incident Management | 29% (30% under the 2022 outline) |
 
-Weights are from the 2026 exam content outline, effective November 3, 2026, which also adds enterprise architecture and information security architecture ([notes 05](notes/05-architecture-for-security-managers-2026.md)). Domains 3 and 4 together account for 62% of the exam (63% under the 2022 outline). Programs and incidents are where the most points are.
+Weights are from the 2026 exam content outline, live since November 3, 2026, which also adds enterprise architecture and information security architecture ([notes 05](notes/05-architecture-for-security-managers-2026.md)). Domains 3 and 4 together account for 62% of the exam (63% under the 2022 outline). Programs and incidents are where the most points are.
 
 ## Eligibility and Application
 

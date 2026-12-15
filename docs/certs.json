@@ -824,9 +824,9 @@
         "scenarios.md": true,
         "strategy.md": true
       },
-      "last_updated": "2026-10-22",
-      "exam_version": "CISM 2022 outline (2026 outline from 2026-11-03)",
-      "exam_retires": "2026-11-03"
+      "last_updated": "2026-12-14",
+      "exam_version": "CISM 2026 outline (live 2026-11-03)",
+      "exam_retires": null
     },
     {
       "id": "isc2/cc",
