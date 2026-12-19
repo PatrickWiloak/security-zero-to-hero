@@ -51,6 +51,7 @@ flowchart TB
 
 **Network, application and supply chain**
 - [Network security basics](../learn/concepts/network-security-basics.md) - firewalls, segmentation, security groups vs NACLs, WAF
+- [DNSSEC explained](../learn/concepts/dnssec-explained.md) - signed zones, the chain of trust, and how a broken DS record takes a domain offline
 - [OWASP Top 10 explained](../learn/concepts/owasp-top-10-explained.md) - web application risks and their defences
 - [Software supply chain security](../learn/concepts/software-supply-chain-security.md) - SBOMs, signing, SLSA, dependency risk
 - [OWASP API Security Top 10 explained](../learn/concepts/owasp-api-security-top-10-explained.md) - the ten API-specific risks and their defences

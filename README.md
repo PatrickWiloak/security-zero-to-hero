@@ -141,7 +141,7 @@ See the **[CHANGELOG](./CHANGELOG.md)** for the rolling history. Recent batches:
 ## 🎯 What's Inside
 
 - ✅ **[Security from Scratch](./learn/security-from-scratch.md)** - seven phases from zero to security engineer
-- ✅ **[36 concept pages](./learn/concepts/)** - identity and MFA, OAuth and OIDC, encryption, hashing and DLP, network, email and application security, cloud, container and Kubernetes security, threat modeling and risk, detection, EDR, incident response, ransomware resilience and supply chain
+- ✅ **[38 concept pages](./learn/concepts/)** - identity and MFA, OAuth and OIDC, encryption, hashing and DLP, network, email and application security, cloud, container and Kubernetes security, threat modeling and risk, detection, EDR, incident response, ransomware resilience and supply chain
 - ✅ **32 security certification study guides** across 14 providers, 1,500+ embedded vendor doc links
 - ✅ **[16 compliance guides](./resources/compliance-guides/)** - SOC 2, ISO 27001, NIST CSF, HIPAA, PCI DSS, GDPR, FedRAMP, NIS2, DORA, CMMC
 - ✅ **[5 topic indexes](./topics/)** - security, identity and IAM, detection and response, governance and compliance, application security
@@ -288,7 +288,7 @@ AI frameworks (NIST AI RMF, EU AI Act, ISO 42001) are on the AI site: [AI safety
 
 - **Certifications:** 32
 - **Providers:** 14
-- **Concept pages:** 36
+- **Concept pages:** 38
 - **Service comparisons:** 2
 - **Topic indexes:** 5
 - **Compliance guides:** 16
@@ -303,7 +303,7 @@ security-zero-to-hero/
 ├── STUDY-HUB.md (full per-provider navigation)
 ├── CHANGELOG.md
 ├── learn/                # plain-English learning content
-│   ├── concepts/         # 36 bite-size concept pages
+│   ├── concepts/         # 38 bite-size concept pages
 │   ├── security-from-scratch.md
 │   └── glossary.md
 ├── exams/                # 32 certs across 14 providers

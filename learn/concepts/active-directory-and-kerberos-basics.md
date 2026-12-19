@@ -1,5 +1,5 @@
 ---
-last-updated: 2026-12-06
+last-updated: 2026-12-19
 difficulty: intermediate
 reading-time: 12 min
 ---
@@ -69,7 +69,7 @@ Each Kerberos step writes a Windows Security event on the domain controller. Log
 | Group membership changed | 4728, 4732, 4756 | Someone was added to a security group |
 | Directory replication access | 4662 | An object access that includes replication rights |
 
-Most of these are not enabled by default in the detail you need. Turn on advanced audit policy for account logon, account management and directory service changes, and send the DC logs to your [SIEM](../../resources/architecture-patterns/centralized-security-logging-siem.md). If you only forward one machine type's logs first, make it the domain controllers, then add servers and workstations for the logon events.
+Windows Server's defaults do not give you all of these: Microsoft's audit policy recommendations list Kerberos, group management and directory service auditing as settings to turn on, and failure events such as 4771 need failure auditing. Event 4662 also needs an audit entry (SACL) on the domain root before replication access is logged. Turn on advanced audit policy for account logon (Kerberos success and failure), account management, directory service access and directory service changes, and send the DC logs to your [SIEM](../../resources/architecture-patterns/centralized-security-logging-siem.md). If you only forward one machine type's logs first, make it the domain controllers, then add servers and workstations for the logon events.
 
 ## The attacks defenders meet most, and how to spot them
 
@@ -80,7 +80,7 @@ Each of these is a technique in [MITRE ATT&CK](./mitre-attack-for-defenders.md).
 Any authenticated user can ask for a service ticket for any service. That ticket is encrypted with the service account's key, which comes from its password. An attacker who collects tickets can try to guess weak service-account passwords offline, where you cannot see or throttle it.
 
 - **Detect**: one account requesting service tickets (4769) for many different SPNs in a short time, especially tickets using the older RC4 encryption type (0x17) when your environment otherwise uses AES. A decoy service account with an attractive name and an SPN that no real user should ever request is a cheap, high-signal tripwire.
-- **Prevent**: use **group Managed Service Accounts (gMSA)**, whose passwords are long, random and rotated automatically. Where a normal service account is unavoidable, give it a 25-plus character random password and set the account to AES only. Microsoft is moving the platform away from RC4, so check current guidance for your domain functional level.
+- **Prevent**: use **group Managed Service Accounts (gMSA)**, whose passwords are long, random and rotated automatically. Where a normal service account is unavoidable, give it a 25-plus character random password and set the account to AES only. Microsoft is moving the platform away from RC4: Windows updates from 14 April 2026 change the domain controller default to AES only for accounts with no explicit encryption type set (KB5073381, checked 2026-12-19), so audit which services still need RC4 before your DCs take that update.
 
 ### AS-REP roasting (ATT&CK T1558.004)
 
@@ -101,7 +101,7 @@ Domain controllers replicate with each other using a directory replication servi
 If an attacker holds the `krbtgt` key, they can forge TGTs for any user. A forged service ticket needs only a service account's key. A forged TGT skips the AS exchange. A forged service ticket skips the DC altogether.
 
 - **Detect (golden)**: a service ticket request (4769) with no matching TGT request (4768) before it; tickets with unusual lifetimes; accounts that do not exist or have impossible group memberships.
-- **Detect (silver)**: the DC is never contacted, so it logs nothing. Look on the target server instead: a logon (4624) for an account with no matching 4768 or 4769 on the DCs, or with an unusual lifetime or group membership.
+- **Detect (silver)**: the DC is usually never contacted, so it usually logs nothing. Look on the target server instead: a logon (4624) for an account with no matching 4768 or 4769 on the DCs, or with an unusual lifetime or group membership.
 - **Respond**: reset the `krbtgt` password **twice**, with a gap long enough for replication and for the longest ticket lifetime. One reset is not enough because AD keeps the previous password. Do this as part of a clean [identity rebuild](./backup-and-ransomware-resilience.md) after a domain compromise.
 
 ### Credential theft and lateral movement
@@ -151,8 +151,10 @@ In rough order of payoff:
 
 **[📖 Microsoft Learn: Enterprise access model](https://learn.microsoft.com/en-us/security/privileged-access-workstations/privileged-access-access-model)** - the modern replacement for the tier model
 **[📖 Microsoft Learn: Protected Users security group](https://learn.microsoft.com/en-us/windows-server/security/credentials-protection-and-management/protected-users-security-group)** - what it restricts and its limits
-**[📖 Microsoft Learn: Group managed service accounts overview](https://learn.microsoft.com/en-us/windows-server/security/group-managed-service-accounts/group-managed-service-accounts-overview)** - automatic password management for services
+**[📖 Microsoft Learn: Group managed service accounts overview](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/group-managed-service-accounts-overview)** - automatic password management for services
 **[📖 MITRE ATT&CK: Steal or Forge Kerberos Tickets (T1558)](https://attack.mitre.org/techniques/T1558/)** - the technique family with detection guidance
+**[📖 Microsoft Learn: Audit policy recommendations](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/audit-policy-recommendations)** - Windows defaults versus recommended audit settings
+**[📖 Microsoft Support: KB5073381, Kerberos KDC usage of RC4](https://support.microsoft.com/kb/5073381)** - the 2026 RC4 default change and how to audit for it
 
 ## Common misunderstandings
 

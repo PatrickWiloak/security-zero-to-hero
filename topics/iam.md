@@ -26,6 +26,7 @@ flowchart LR
 - [IAM explained](../learn/concepts/iam-explained.md) - authentication vs authorization, roles vs policies, federation, RBAC vs ABAC
 - [MFA and passkeys](../learn/concepts/mfa-and-passkeys.md) - factor types, why SMS and push get phished, FIDO2 and passkeys
 - [OAuth and OIDC explained](../learn/concepts/oauth-and-oidc-explained.md) - authorization code + PKCE, access vs ID tokens, SAML, token validation
+- [Active Directory and Kerberos basics](../learn/concepts/active-directory-and-kerberos-basics.md) - tickets, Kerberoasting, golden tickets and the events that show them
 - [Least privilege explained](../learn/concepts/least-privilege-explained.md) - blast radius, just-in-time access, separation of duties, right-sizing policies
 - [Zero trust explained](../learn/concepts/zero-trust-explained.md) - identity as the perimeter, verified on every request
 

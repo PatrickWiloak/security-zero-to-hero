@@ -33,6 +33,7 @@ If you want exam coverage, head back to the [Study Hub](../../STUDY-HUB.md).
 | [IAM explained](./iam-explained.md) | "Roles vs policies vs federation" is fuzzy |
 | [MFA and passkeys](./mfa-and-passkeys.md) | You want to know why SMS codes get phished and passkeys don't |
 | [OAuth and OIDC explained](./oauth-and-oidc-explained.md) | "Log in with..." and access tokens feel like magic |
+| [Active Directory and Kerberos basics](./active-directory-and-kerberos-basics.md) | You defend a Windows domain and want to know what Kerberoasting and golden tickets look like in the logs |
 | [Least privilege explained](./least-privilege-explained.md) | You need to shrink what a stolen credential can do |
 | [Zero trust explained](./zero-trust-explained.md) | Someone said "never trust, always verify" and you want specifics |
 
@@ -54,6 +55,7 @@ If you want exam coverage, head back to the [Study Hub](../../STUDY-HUB.md).
 |-------|--------------|
 | [Network security basics](./network-security-basics.md) | Security groups vs NACLs vs WAFs keeps tripping you up |
 | [DNS explained](https://cloud.noblerworks.com/learn/concepts/dns-explained/) | You want to understand how the internet finds things |
+| [DNSSEC explained](./dnssec-explained.md) | You want to know what signing a zone protects, and how it breaks a domain |
 
 ## 🛡️ Application and supply chain security
 

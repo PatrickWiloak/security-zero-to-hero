@@ -1,5 +1,5 @@
 ---
-last-updated: 2026-12-13
+last-updated: 2026-12-19
 difficulty: intermediate
 reading-time: 11 min
 ---
@@ -102,7 +102,7 @@ The pattern (works for some, fails for others) is the classic sign: **validating
 |---|---|---|
 | SERVFAIL, tools show "no DS matching DNSKEY" | DS at the registrar does not match the KSK now in the zone (provider rotated keys, or DS was copied wrongly) | Update the DS at the registrar to match the active KSK, or remove the DS if you are abandoning DNSSEC |
 | SERVFAIL, "signature expired" | Signing stopped (signer broke, or a static signed zone file was not re-signed) so RRSIGs ran past their expiry | Restart or repair signing and re-sign the zone; check the monitoring that should have caught it |
-| SERVFAIL after moving DNS provider | New provider has different keys, old DS still at the parent | Remove the old DS before moving, wait out the DS TTL, then add the new DS once the new zone is signed |
+| SERVFAIL after moving DNS provider | New provider has different keys, old DS still at the parent | Plan the move: either remove the old DS before moving and wait out the DS TTL, then add the new DS once the new zone is signed, or have both providers publish each other's keys during the move (RFC 8901) so the domain stays signed |
 | Names resolve but a non-existent name gives SERVFAIL | Broken NSEC or NSEC3 chain | Re-sign the zone; check provider support for the NSEC3 setup |
 | Works at a public validating resolver, fails at one internal resolver | Internal resolver has a stale trust anchor, or a middlebox strips DNSSEC records | Update trust anchors; check firewalls and DNS "helpers" passing large UDP and EDNS0 responses |
 
@@ -125,7 +125,7 @@ The lesson for defenders: **the failure was an operations failure, not an attack
 - **Monitor signature expiry.** Alert well before RRSIGs expire, not after. An alert on "SERVFAIL from a validating resolver for our own names" is a cheap external check that fits into [logging and detection](./logging-and-detection.md).
 - **Treat key rollover as a planned change** with a calendar entry, a rollback plan and a check that the DS matches. RFC 7583 explains the timing rules for safe rollover.
 - **Protect the signing key.** An attacker with a zone's signing key can issue valid forged answers. Treat it like any other high-value secret, as in [secrets management](./secrets-management.md). Managed signing and hardware-backed keys reduce the risk.
-- **Pick current algorithms.** Prefer ECDSA P-256 (algorithm 13) or Ed25519 (algorithm 15) as per RFC 8624, which also retires old choices such as RSA/SHA-1.
+- **Pick current algorithms.** Prefer ECDSA P-256 (algorithm 13) or Ed25519 (algorithm 15). Both are RECOMMENDED for signing in the IANA DNSSEC algorithm registry (checked 2026-12-19), which since RFC 9904 (November 2025, replacing RFC 8624) is the official source for these recommendations. RSA/SHA-1 algorithms (5 and 7) are now MUST NOT for signing under RFC 9905. If your zone still uses one, plan an algorithm rollover.
 - **Follow NSEC3 guidance.** RFC 9276 recommends simple parameters (zero extra iterations) because heavy settings add cost without adding protection.
 
 **On the resolver side**
@@ -135,7 +135,9 @@ The lesson for defenders: **the failure was an operations failure, not an attack
 
 **[📖 RFC 9364: DNS Security Extensions (DNSSEC)](https://www.rfc-editor.org/rfc/rfc9364)** - the current consolidated best-practice pointer to the DNSSEC specifications
 
-**[📖 NIST SP 800-81-2: Secure Domain Name System (DNS) Deployment Guide](https://csrc.nist.gov/pubs/sp/800/81/2/final)** - deployment guidance for signing and validating
+**[📖 IANA: DNS Security Algorithm Numbers](https://www.iana.org/assignments/dns-sec-alg-numbers/dns-sec-alg-numbers.xhtml)** - which algorithms to sign and validate with (the source of truth since RFC 9904)
+
+**[📖 NIST SP 800-81r3: Secure Domain Name System (DNS) Deployment Guide](https://csrc.nist.gov/pubs/sp/800/81/r3/final)** - deployment guidance for signing and validating (final March 2026, supersedes SP 800-81-2)
 
 ## Should you deploy it? A decision rule
 
