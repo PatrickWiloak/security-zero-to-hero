@@ -17,8 +17,8 @@ Working task list for **security-zero-to-hero** (Security Zero to Hero, <https:/
 - [x] 2026-11-24 Exam-alerts box ON in all four sites (backend live, OPTIONS 204, test signup 200). Check 2026-11-25 that the first daily run logged `z2h.alerts_run` with a baseline.
 
 ## ✍️ Content refill (loop content-refill; nobler-os docs/LOOPS.md)
-- [ ] 2026-12-13 Pat: review 1 loop-drafted guide page(s) ("DNSSEC explained"), then `publish per drafts/README.md: drafts/learn/concepts/dnssec-explained.md`
-- [ ] 2026-12-06 Pat: review 1 loop-drafted guide page(s) ("Active Directory and Kerberos basics for defenders"), then `publish per drafts/README.md: drafts/learn/concepts/active-directory-and-kerberos-basics.md` ✏️ 2026-12-09 (todo-sweep): still open - draft still only in drafts/learn/concepts/ (added in 4da6e4d), no learn/concepts/ copy or publish commit
+- [x] 2026-12-13 Pat: review 1 loop-drafted guide page(s) ("DNSSEC explained"), then `publish per drafts/README.md: drafts/learn/concepts/dnssec-explained.md` ✅ 2026-12-19 published after an RFC/IANA check (6d3d706; RFC 9904/9905, SP 800-81r3)
+- [x] 2026-12-06 Pat: review 1 loop-drafted guide page(s) ("Active Directory and Kerberos basics for defenders"), then `publish per drafts/README.md: drafts/learn/concepts/active-directory-and-kerberos-basics.md` ✏️ 2026-12-09 (todo-sweep): still open - draft still only in drafts/learn/concepts/ (added in 4da6e4d), no learn/concepts/ copy or publish commit ✅ 2026-12-19 published after a Microsoft Learn / ATT&CK check (6d3d706)
 - [x] 2026-11-30 published both loop drafts after a source check (IC3 PSA, Microsoft, DORA RTS 2025/1190, PCI DSS 11.4): `resources/playbooks/business-email-compromise.md`, `learn/concepts/red-team-vs-penetration-test-vs-purple-team.md`.
 - [x] 2026-11-29 Pat: from 11-15 the `queue-z2h-security` loop builds content items (gaps, deepening, new certs) from [QUEUE.md](QUEUE.md) on local `loop/queue-q-NNN` branches; read and land each per QUEUE.md "Landing a built item" (expires 14 days). ✏️ 2026-11-25 not yet: no `loop/queue-q-*` branch waiting (QUEUE.md items are approved or done); re-dated to the 11-29 expiry. ✅ 2026-11-30 expired with nothing to land: no loop/queue-q-* branch exists.
 - [x] 2026-11-30 first `content-z2h-security` run: both drafts published (line above); `drafts/` is empty again.
@@ -86,7 +86,7 @@ Working task list for **security-zero-to-hero** (Security Zero to Hero, <https:/
 ## 2026-10-22 content round follow-ups
 
 - [x] 2026-11-10 CMMC Phase 2 did not start: DoW suspended it 13 July 2026 (Phases 3-4 on hold, Reform Task Force). `cmmc.md` "as of" line, phase table and status updated.
-- [ ] 2026-12-15 CMMC: check the DoW CIO page (bot-blocked, by hand) for the task force outcome or a Phase 2 restart/rulemaking; update the phase table in `resources/compliance-guides/cmmc.md`.
+- [ ] 2027-01-15 CMMC: check the DoW CIO page (bot-blocked, by hand) for the task force outcome or a Phase 2 restart/rulemaking; update the phase table in `resources/compliance-guides/cmmc.md`. ✏️ 2026-12-19 not yet: dodcio page 403s to fetch; Hunton (Nov 2026) says the 07-13 pause stands, no restart or rulemaking; cmmc.md already says this. Recheck 2027-01-15.
 - [x] 2026-12-01 NIS2: by hand (bot-blocked), check transposition status and the 2026-01-20 amendment proposal on the Commission page; update `nis2.md`. ✅ 2026-12-05 pages fetched fine: 19 reasoned opinions (2025-05-07), transposition page updated 2026-11-23; amendment 2026/0012(COD) still a proposal (ITRE draft, plenary fc. 2027-03); `nis2.md` updated
 - [ ] 2027-03-15 NIS2: check whether the amendment (2026/0012(COD)) passed its March 2027 first reading; update the table in `resources/compliance-guides/nis2.md`.
 - [x] 2026-12-01 DORA: check the ESAs' CTPP list and TLPT RTS for updates; update `dora.md`. ✅ 2026-11-25 no revised CTPP list (2025-11-18 list of 19 stands); added 2026-01-14 EU-UK MoU, 2026 oversight cycle, TLPT RTS = DR (EU) 2025/1190.
