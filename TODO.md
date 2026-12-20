@@ -17,6 +17,7 @@ Working task list for **security-zero-to-hero** (Security Zero to Hero, <https:/
 - [x] 2026-11-24 Exam-alerts box ON in all four sites (backend live, OPTIONS 204, test signup 200). Check 2026-11-25 that the first daily run logged `z2h.alerts_run` with a baseline.
 
 ## ✍️ Content refill (loop content-refill; nobler-os docs/LOOPS.md)
+- [ ] 2026-12-20 Pat: review 1 loop-drafted guide page(s) ("Detection engineering and Sigma rules"), then `publish per drafts/README.md: drafts/learn/concepts/detection-engineering-and-sigma-rules.md`
 - [x] 2026-12-13 Pat: review 1 loop-drafted guide page(s) ("DNSSEC explained"), then `publish per drafts/README.md: drafts/learn/concepts/dnssec-explained.md` ✅ 2026-12-19 published after an RFC/IANA check (6d3d706; RFC 9904/9905, SP 800-81r3)
 - [x] 2026-12-06 Pat: review 1 loop-drafted guide page(s) ("Active Directory and Kerberos basics for defenders"), then `publish per drafts/README.md: drafts/learn/concepts/active-directory-and-kerberos-basics.md` ✏️ 2026-12-09 (todo-sweep): still open - draft still only in drafts/learn/concepts/ (added in 4da6e4d), no learn/concepts/ copy or publish commit ✅ 2026-12-19 published after a Microsoft Learn / ATT&CK check (6d3d706)
 - [x] 2026-11-30 published both loop drafts after a source check (IC3 PSA, Microsoft, DORA RTS 2025/1190, PCI DSS 11.4): `resources/playbooks/business-email-compromise.md`, `learn/concepts/red-team-vs-penetration-test-vs-purple-team.md`.
