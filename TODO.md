@@ -54,7 +54,8 @@ Working task list for **security-zero-to-hero** (Security Zero to Hero, <https:/
 - [ ] Successors: AZ-500 -> SC-500 (third-party only; confirm on learn.microsoft.com before writing); AWS SCS-C03 guide written 2026-11-07 (SCS-C02 kept as reference, marked superseded). Decide whether the retired SCS-C02 and AZ-500 guides stay as reference or are pruned.
 - [ ] 2026-11-14 CISM: when ISACA's outline page shows the 2026 task and knowledge statements, reconcile notes 01-05 and drop the 2022 weights and `exam-retires` (exams/isaca/cism). ✏️ 2026-11-07 re-dated 2026-11-14: ISACA outline page fetched 11-07 but no 2026 task/knowledge statements confirmed read-only; recheck
 - [ ] 2027-01-31 Security+: rebuild the guide on SY0-801 in place (notes 06 covers it until then), keep a SY0-701 note until 2027-06-11. ✏️ 2026-11-22 launch confirmed: CompTIA V8 page says launched 2026-11-17, max 90 Qs, 90 min, 750; README/fact-sheet banners updated. [L]
-- [ ] 2026-12-23 CySA+: CS0-003 retired in English; trim the CS0-003 notices in README and fact sheet (translations retire 2027-03-23).
+- [x] 2026-12-23 CySA+: CS0-003 retired in English; trim the CS0-003 notices in README and fact sheet. ✅ 2026-12-20 trimmed to one line each (date-neutral wording, safe before and after 12-22)
+- [ ] 2027-03-24 CySA+: CS0-003 translations end 2027-03-23; drop the remaining CS0-003 line from README and fact sheet.
 - [ ] 2027-04-15 CISSP: 2027 outline live; move weights and Domain 1 name into README/fact sheet, fold notes 09 into notes 01-08, drop `exam-retires`.
 - [x] 2026-11-06 GitHub Advanced Security guide says 2 years, matching GitHub certs (vendor page read, cloud TODO [H]).
 - [ ] PCNSA: Palo Alto's page no longer lists PCNSA and promotes Network Security Analyst; check retired vs renamed [M].

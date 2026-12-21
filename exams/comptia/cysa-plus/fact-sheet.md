@@ -1,11 +1,11 @@
 ---
-last-updated: 2026-10-22
+last-updated: 2026-12-20
 exam-version: CS0-004
 ---
 
 # CompTIA CySA+ (CS0-004) Fact Sheet
 
-> **CS0-004 (V4) launched June 23, 2026.** The previous exam, CS0-003, retires in English on December 22, 2026 (translations on March 23, 2027). This fact sheet follows CS0-004; what changed is in [notes 05](notes/05-whats-new-in-cs0-004.md).
+> **This fact sheet follows CS0-004 (V4, launched June 23, 2026).** CS0-003: last English exam date December 22, 2026, translations March 23, 2027; what changed is in [notes 05](notes/05-whats-new-in-cs0-004.md).
 
 ## Quick Reference
 

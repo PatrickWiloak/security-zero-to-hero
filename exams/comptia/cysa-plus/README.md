@@ -2,7 +2,7 @@
 
 ## Important Notice
 
-**This guide follows CySA+ V4, exam code CS0-004, launched June 23, 2026.** The previous exam, CS0-003, retires in English on December 22, 2026 (Japanese, Portuguese, and Spanish on March 23, 2027). If you are booked on CS0-003 before then, notes 01 to 04 still apply and [notes 05](notes/05-whats-new-in-cs0-004.md) is optional; objective 1.6 (AI in security operations) has no CS0-003 counterpart at all.
+**This guide follows CySA+ V4, exam code CS0-004, launched June 23, 2026.** Previous exam CS0-003: last English exam date December 22, 2026; Japanese, Portuguese, and Spanish to March 23, 2027 (for those, notes 01 to 04 apply and [notes 05](notes/05-whats-new-in-cs0-004.md) is optional).
 
 What changed from CS0-003: a new objective on AI in security operations (1.6), new named tools (OpenCTI, YARA, Nuclei, Prowler, Trivy, Checkov, Atomic Red Team, Caldera and others), EPSS in prioritization, a rewritten objective 2.4 on control types, risk, application security, and third-party risk, attack methodology frameworks moved into incident response, and new SOC metrics. Weights shifted toward incident response. All of it is taught in [notes 05](notes/05-whats-new-in-cs0-004.md).
 
