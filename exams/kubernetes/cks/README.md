@@ -13,17 +13,17 @@ The Certified Kubernetes Security Specialist (CKS) exam validates a candidate's 
 - **Duration:** 2 hours (120 minutes)
 - **Format:** Performance-based (hands-on tasks in a live environment)
 - **Passing Score:** 67%
-- **Cost:** $395 USD (includes one free retake)
+- **Cost:** $445 USD exam only (includes one free retake; checked 2026-12-22)
 - **Delivery:** Online proctored via PSI
 - **Validity:** 2 years
 - **Prerequisites:** Must hold an active CKA (Certified Kubernetes Administrator) certification
-- **Kubernetes Version:** Based on a recent stable release (check CNCF site for current version)
+- **Kubernetes Version:** v1.37 (Linux Foundation exam page, checked 2026-12-22)
 
 **Important:** This exam is entirely hands-on. You will work with real Kubernetes clusters to solve security-related tasks. There are no multiple choice questions.
 
 ## Exam Domains
 
-Domains, weights, and competencies below follow the current Linux Foundation CKS curriculum (Kubernetes v1.35 exam environment, checked 2026-10-22). Against the older curriculum, Cluster Setup rose from 10% to 15% and System Hardening fell from 15% to 10%. The GUI-elements competency is gone, Ingress now explicitly means Ingress with TLS, and Supply Chain Security names SBOMs and artifact signing.
+Domains, weights, and competencies below follow the current Linux Foundation CKS curriculum (Kubernetes v1.37 exam environment, checked 2026-12-22; weights unchanged since 2026-10-22). Against the older curriculum, Cluster Setup rose from 10% to 15% and System Hardening fell from 15% to 10%. The GUI-elements competency is gone, Ingress now explicitly means Ingress with TLS, and Supply Chain Security names SBOMs and artifact signing.
 
 **[📖 Linux Foundation CKS page](https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/)** - the current domains and competencies, and the Kubernetes version the exam runs
 

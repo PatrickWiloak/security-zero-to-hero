@@ -11,7 +11,8 @@ last-updated: 2026-10-22
 **Duration:** 120 minutes (2 hours)
 **Format:** Performance-based (hands-on in live cluster)
 **Passing Score:** 67%
-**Cost:** $395 USD (includes one free retake)
+**Cost:** $445 USD exam only (includes one free retake; checked 2026-12-22)
+**Kubernetes Version:** v1.37
 **Valid For:** 2 years
 **Delivery:** Online proctored via PSI
 **Prerequisites:** Active CKA certification required
@@ -34,7 +35,7 @@ This certification is designed for:
 
 ## Exam Domains
 
-Weights follow the current Linux Foundation CKS curriculum (checked 2026-10-22): Cluster Setup 15%, Cluster Hardening 15%, System Hardening 10%, and 20% each for Minimize Microservice Vulnerabilities, Supply Chain Security, and Monitoring, Logging and Runtime Security. The exact competency wording for each domain is in the [README](./README.md#exam-domains).
+Weights follow the current Linux Foundation CKS curriculum (checked 2026-10-22, unchanged 2026-12-22): Cluster Setup 15%, Cluster Hardening 15%, System Hardening 10%, and 20% each for Minimize Microservice Vulnerabilities, Supply Chain Security, and Monitoring, Logging and Runtime Security. The exact competency wording for each domain is in the [README](./README.md#exam-domains).
 
 ### Domain 1: Cluster Setup (15%)
 

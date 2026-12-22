@@ -1,7 +1,7 @@
 Question,Answer,Tags
 How long is the Certified Kubernetes Security Specialist (CKS) exam?,120 minutes (2 hours),exam-logistics
 What is the passing score for Certified Kubernetes Security Specialist (CKS)?,67%,exam-logistics
-What does the Certified Kubernetes Security Specialist (CKS) exam cost?,$395 USD (includes one free retake),exam-logistics
+What does the Certified Kubernetes Security Specialist (CKS) exam cost?,$445 USD exam only (includes one free retake; checked 2026-12-22),exam-logistics
 How long is Certified Kubernetes Security Specialist (CKS) valid for?,2 years,exam-logistics
 How is the Certified Kubernetes Security Specialist (CKS) exam delivered?,Online proctored via PSI,exam-logistics
 RequestReceived (audit logging),Event generated as soon as the audit handler receives the request,"notes,audit-logging"
