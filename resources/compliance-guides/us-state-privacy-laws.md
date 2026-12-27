@@ -1,12 +1,12 @@
 ---
-last-updated: 2026-11-25
+last-updated: 2026-12-27
 difficulty: intermediate
 reading-time: 12 min
 ---
 
 # Compliance Guide - US State Privacy Laws (CCPA/CPRA and Others)
 
-> **As of 2026-11-07.** The California material was read on the California Attorney General's CCPA page and the California Privacy Protection Agency (CPPA) site. The overview of other states comes from **secondary sources** (a law firm's effective-date timeline last updated August 2024 and a compliance vendor's roundup last reviewed 13 October 2026), because I could not open each state's statute. Verify any state against its own statute before relying on it. This is education, not legal advice.
+> **As of 2026-11-07; California re-checked 2026-12-27.** The California material was read on the California Attorney General's CCPA page and the California Privacy Protection Agency (CPPA) site. The overview of other states comes from **secondary sources** (a law firm's effective-date timeline last updated August 2024 and a compliance vendor's roundup last reviewed 13 October 2026), because I could not open each state's statute. Verify any state against its own statute before relying on it. This is education, not legal advice.
 
 ## Overview
 
@@ -28,11 +28,11 @@ If you have read the [GDPR guide](./gdpr.md), expect familiar ideas with a diffe
 
 A for-profit business doing business in California that meets **any one** of these thresholds, per the Attorney General's page:
 
-- Gross annual revenue **over $26,625,000** (the statute's $25 million, CPI-adjusted from 1 January 2025)
+- Gross annual revenue **over $28,488,750** from 1 January 2027 ($26,625,000 in 2025-2026; the statute's $25 million, CPI-adjusted)
 - Buys, sells or shares personal information of **100,000 or more** California residents or households
 - Derives **50 percent or more** of annual revenue from selling California residents' personal information
 
-(Civil Code 1798.199.95(d) adjusts the CCPA's dollar amounts for inflation every odd-numbered year. The AG page still states $25 million; the CPPA's [updated monetary thresholds](https://cppa.ca.gov/regulations/cpi_adjustment.html) page gives $26,625,000 from 1 January 2025, and the next adjustment is due in 2027.) Nonprofits and government agencies are generally not covered.
+(Civil Code 1798.199.95(d) adjusts the CCPA's dollar amounts for inflation every odd-numbered year. The AG page still states $25 million; the CPPA's [updated monetary thresholds](https://cppa.ca.gov/regulations/cpi_adjustment.html) page, posted 8 December 2026, gives $28,488,750 effective 1 January 2027, up from $26,625,000 for 2025-2026. Administrative fines and civil penalties rise to $2,849 per violation and $8,547 per intentional violation.) Nonprofits and government agencies are generally not covered.
 
 ### Consumer rights
 
@@ -54,8 +54,8 @@ Selling a child's data needs opt-in consent: from a parent or guardian under 13,
 ### Enforcement and liability
 
 - The **Attorney General** and the **CPPA** enforce. The CPPA accepted complaints for violations on or after 1 July 2023.
-- For certain **data breaches** consumers have a **private right of action** for actual damages or statutory damages of **$107 to $799 per consumer per incident** or actual damages, whichever is greater (Civil Code 1798.150(a)(1)(A), CPI-adjusted from $100 to $750 on 1 January 2025 per the [CPPA](https://cppa.ca.gov/regulations/cpi_adjustment.html)). This is the one place security failures create direct civil exposure.
-- Enforcement is active. The CPPA announcements page lists, for 2025, a settlement with **Honda** (12 March 2025), a fine on clothing retailer **Todd Snyder** (6 May 2025, described as six-figure), a **$1.35 million** settlement with a rural lifestyle retailer (30 September 2025), and a series of data broker actions. The CPPA site shows the **Delete Request and Opt-out Platform (DROP)** under the Delete Act as live (no launch date read), and notes that announcements moved to privacy.ca.gov on 26 January 2026.
+- For certain **data breaches** consumers have a **private right of action** for actual damages or statutory damages of **$114 to $855 per consumer per incident** from 1 January 2027 (was $107 to $799 in 2025-2026; the statute says $100 to $750) or actual damages, whichever is greater (Civil Code 1798.150(a)(1)(A), CPI-adjusted per the [CPPA](https://cppa.ca.gov/regulations/cpi_adjustment.html)). This is the one place security failures create direct civil exposure.
+- Enforcement is active. The CPPA announcements page lists, for 2025, a settlement with **Honda** (12 March 2025), a fine on clothing retailer **Todd Snyder** (6 May 2025, described as six-figure), a **$1.35 million** settlement with a rural lifestyle retailer (30 September 2025), and a series of data broker actions. The CPPA site shows the **Delete Request and Opt-out Platform (DROP)** under the Delete Act as live (no launch date read), and notes that announcements moved to privacy.ca.gov on 26 January 2026. The agency now calls itself **CalPrivacy**; its [newsroom](https://privacy.ca.gov/about-us/newsroom/) lists, for late 2026, a fine of close to **$3 million** on FedEx (10 November), a **$1.55 million** fine on Hertz (17 November), a joint action with the Minnesota AG (19 November), more data broker actions (15 December) and a multistate sweep on opt-out preference signals (10 December). Open rulemakings at the end of 2026: opt-out preference signals (comments to 20 January 2027) and data broker / DROP audits (comments to 6 January 2027).
 
 ### New regulations: risk assessments, ADMT and cybersecurity audits
 
@@ -68,6 +68,8 @@ California's updated CCPA regulations were approved by the Office of Administrat
 | **Cybersecurity audits** (certification to the CPPA) | **1 April 2028** (revenue over $100 million), **1 April 2029** ($50 million to $100 million), **1 April 2030** (under $50 million) |
 
 **[📖 CPPA: California finalizes regulations to strengthen consumers' privacy](https://cppa.ca.gov/announcements/2025/20250923.html)** - the approval announcement with these dates.
+
+Re-checked 2026-12-27, days before the ADMT date: the CPPA's [CCPA updates page](https://cppa.ca.gov/regulations/ccpa_updates.html) and regulations index list no delay, amendment or new rulemaking for ADMT, risk assessments or audits, and the CalPrivacy newsroom has no announcement changing them. The updates page itself gives only the package date (effective 1 January 2026); the phased dates above come from the approval announcement and the regulation text.
 
 The cybersecurity audit is the first state requirement that asks a broad set of businesses for an independent audit of their security program. Expect auditors to map to recognized frameworks. See [NIST CSF 2.0](./nist-csf.md), [CIS Controls](./cis-controls-v8.md) and [NIST SP 800-53](./nist-sp-800-53.md). I did not read the audit rule text itself; read the regulation for the required components.
 
@@ -100,7 +102,7 @@ Other notes from the sources, all unverified against statute:
 
 - RadarFirst reports that IAPP counted 23 states with enacted comprehensive laws by June 2026. Counts differ between trackers depending on whether narrow laws such as Florida's are included.
 - Oregon's universal opt-out recognition requirement applies from 1 January 2026, and its statutory cure period expired at the start of 2026.
-- Colorado and Connecticut have amended their laws since passage (Sidley lists Colorado amendments effective 1 July 2025; trackers give Connecticut amendment dates of 1 July 2026 and, for a 2026 amendment, 1 October 2026; unverified).
+- Colorado and Connecticut have amended their laws since passage (Sidley lists Colorado amendments effective 1 July 2025; trackers give Connecticut amendment dates of 1 July 2026 and, for a 2026 amendment, 1 October 2026; unverified). Connecticut's 2025 amendment is Public Act 25-113 (SB 1295, signed 24 June 2025, per the [bill status page](https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2025&bill_num=1295)); the bill summary adds duties for online services offered to minors. The [AG's CTDPA page](https://portal.ct.gov/ag/sections/privacy/the-connecticut-data-privacy-act) now gives a 35,000-consumer applicability threshold but does not name the amendment or its date.
 - Several states also have narrower laws for biometric, health or children's data that are not in this table.
 
 For a current count, the IAPP maintains a state legislation tracker (the page shows an update date of 8 September 2026): **[📖 IAPP US State Privacy Legislation Tracker](https://iapp.org/resources/article/us-state-privacy-legislation-tracker/)**.
