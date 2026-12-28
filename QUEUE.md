@@ -180,3 +180,84 @@ Lines this builds on:
 - `python3 .github/scripts/check-code-fences.py`
 - `python3 .github/scripts/check-internal-links.py`
 - `bash .github/scripts/validate-frontmatter.sh`
+
+## Q-006: Concept page - non-human identity as a governance job (owner, inventory, expiry)
+- status: approved
+- added: 2026-12-28
+- source: docs/content-gaps-2026-11-25.md Wave 4 (`learn/concepts/non-human-identity.md`, lowest priority there)
+- allow: `learn/concepts/non-human-identity.md`, `learn/concepts/README.md`, `learn/concepts/least-privilege-explained.md`, `README.md`, `learn/README.md`
+
+### Spec
+Create `learn/concepts/non-human-identity.md`, a how-to-govern page for service accounts, CI tokens and API keys. It must not re-explain workload identity or federation: link the `## Workload identity: the level worth reaching` section of `secrets-management.md` for that. Use no vendor-specific defaults, limits or product facts; keep it to the generic procedure.
+
+Covered elsewhere: learn/concepts/least-privilege-explained.md (one mistakes bullet: non-human identities outnumber humans and are less reviewed), learn/concepts/iam-explained.md (a bullet defining service accounts and machine identities, and a short best-practice line), learn/concepts/secrets-management.md (the ladder of secret handling and the workload identity section: removing stored credentials), learn/concepts/mfa-and-passkeys.md (a short section: service accounts cannot do MFA, use federation and short-lived tokens), learn/concepts/zero-trust-explained.md (one table row: static keys vs workload identity), resources/service-comparison-identity-iam.md (per-cloud workload identity and service identity tables), resources/architecture-patterns/secrets-and-pki-platform.md (platform design: workload identity, an "inventory first" bullet for rotation), resources/playbooks/leaked-cloud-access-key.md (incident response for one leaked key), exams/gcp/cloud-security-engineer/notes/identity-and-access-management.md (GCP service account exam notes), exams/azure/sc-300/notes/03-workload-identities-and-apps.md (Entra workload identity exam notes), exams/cloud-security-alliance/ccsk/notes/04-identity-and-access-management.md (exam notes)
+
+What this adds that those lack: the governance loop on the learn side. They say which credential type to prefer or how to respond to one leak; none shows how to find every non-human identity you already have, give each an owner, and retire the ones nobody owns.
+
+The page must have:
+- Frontmatter like the other concept pages (`last-updated`, `difficulty`, `reading-time`) and their section shape (one-line answer, what to look at next, check yourself).
+- `## What counts as a non-human identity`: a table with columns Kind | Example | Usual credential, at least five rows (cloud service account or role, CI/CD pipeline token, API key for a third-party service, OAuth app or bot, database or service-to-service credential).
+- `## Build the inventory`: a table with columns Field | Why you need it, listing at least: owner (a named person or team), purpose, where the credential is stored, what it can reach, created date, last used, expiry or rotation date.
+- `## Give every identity an owner and an expiry`: a short rule set (no owner means disable after a notice period; expiry or review date set at creation; owner leaves means re-assign before off-boarding completes).
+- `## Find the ones nobody owns`: a decision rule with three or four bullets on what to do with an identity that is unused, has no owner, or is over-privileged (disable first, watch for breakage, delete after a quiet period; do not delete first).
+- `## What to look at next` linking secrets-management.md, least-privilege-explained.md, iam-explained.md and resources/playbooks/leaked-cloud-access-key.md.
+
+Also:
+- In `learn/concepts/least-privilege-explained.md`, add one clause to the `Ignoring non-human identities` bullet linking the new page. Change nothing else there.
+- In `learn/concepts/README.md`, add one row for the page to the `## 🔐 Identity and access` table.
+- Run `python3 .github/scripts/check-readme-counts.py --fix` so the concept page counts in `README.md` and `learn/README.md` are right.
+
+Lines this builds on:
+> learn/concepts/least-privilege-explained.md:128: - **Ignoring non-human identities.** Service accounts, CI tokens and API keys usually outnumber humans and are less reviewed.
+> learn/concepts/iam-explained.md:39: - **Service accounts / machine identities** - workloads (a Lambda, a VM, a pod) acting on their own. Authenticate via short-lived tokens, instance roles, or service-account JSON keys.
+> learn/concepts/secrets-management.md:54: ## Workload identity: the level worth reaching
+> learn/concepts/README.md:29: ## 🔐 Identity and access
+> learn/concepts/README.md:38: | [Zero trust explained](./zero-trust-explained.md) | Someone said "never trust, always verify" and you want specifics |
+> README.md:144: - ✅ **[38 concept pages](./learn/concepts/)** - identity and MFA, OAuth and OIDC, encryption, hashing and DLP, network, email and application security, cloud, container and Kubernetes security, threat modeling and risk, detection, EDR, incident response, ransomware resilience and supply chain
+> README.md:291: - **Concept pages:** 38
+
+### Done when
+- `test -f learn/concepts/non-human-identity.md`
+- `grep -qF '## Build the inventory' learn/concepts/non-human-identity.md`
+- `grep -qF '## Find the ones nobody owns' learn/concepts/non-human-identity.md`
+- `grep -qF 'non-human-identity.md' learn/concepts/README.md`
+- `grep -qF 'non-human-identity.md' learn/concepts/least-privilege-explained.md`
+- `python3 .github/scripts/check-readme-counts.py --check`
+- `python3 .github/scripts/check-internal-links.py`
+- `bash .github/scripts/validate-frontmatter.sh`
+
+## Q-007: TLS page - inspect a certificate yourself (openssl s_client, SANs, dates, crt.sh)
+- status: approved
+- added: 2026-12-28
+- source: docs/content-gaps-2026-11-25.md Wave 2 (`inspect-a-tls-certificate`: `openssl s_client` 0 hits in learn/ and resources/), done here as a section of the live page
+- allow: `learn/concepts/tls-and-https.md`
+
+### Spec
+Edit `learn/concepts/tls-and-https.md`. The page describes the certificate fields and says crt.sh can list issued certificates, but never shows a reader how to look at a real certificate and read the output. Add one section, `## Inspect a certificate yourself`, after `## A small concrete example` and before `## Key concepts to know`.
+
+Covered elsewhere: learn/concepts/tls-and-https.md (a field list including Subject and SANs, a one-sentence crt.sh mention under Certificate transparency, an expired-certs pitfall and a wrong-hostname pitfall, no commands to inspect a live certificate), learn/concepts/security-headers-and-csp.md (response headers, not the certificate)
+What this adds that those lack: a copy-and-run way to check a certificate's issuer, validity dates and SAN list on a host you own or a public site, and a rule for what to look at.
+
+The section must have:
+- A `bash` fenced command using `openssl s_client` with `-connect host:443` and `-servername host` against `example.com`, piped to `openssl x509` to print subject, issuer, dates and the subjectAltName extension. Before writing it, the builder must fetch and cite the OpenSSL manual pages https://docs.openssl.org/master/man1/openssl-s_client/ and https://docs.openssl.org/master/man1/openssl-x509/, and use only options those pages list. Say it is an illustration run against a site the reader may test.
+- A short table, Field in the output | What to check, covering issuer, notBefore/notAfter (is it near expiry), and the SAN list (does it cover the exact hostname you use, linking the existing `### Wrong hostname` pitfall).
+- Two sentences on the browser route (the lock icon, view certificate), without menu steps for any browser unless fetched from the vendor.
+- A sentence on searching your own domain at https://crt.sh/ and linking the existing `### Certificate transparency` section: certificates you do not recognise are a finding to report.
+- A line that a pass here proves the certificate matches the name, not that the server's TLS configuration is good (link the existing `## What "the lock icon" actually means` section).
+Update `last-updated` in the frontmatter; do not change other text.
+
+Lines this builds on:
+> learn/concepts/tls-and-https.md:62: - **Subject** - the domain (or SAN list of domains)
+> learn/concepts/tls-and-https.md:102: ## A small concrete example
+> learn/concepts/tls-and-https.md:123: ## Key concepts to know
+> learn/concepts/tls-and-https.md:139: ### Certificate transparency
+> learn/concepts/tls-and-https.md:140: All public certs are logged to public CT logs. You can query them (e.g., crt.sh) to see all certs ever issued for your domain - useful for catching unauthorized issuance.
+> learn/concepts/tls-and-https.md:150: ### Wrong hostname
+
+### Done when
+- `grep -qF '## Inspect a certificate yourself' learn/concepts/tls-and-https.md`
+- `grep -qF 'openssl s_client' learn/concepts/tls-and-https.md`
+- `grep -qF 'docs.openssl.org' learn/concepts/tls-and-https.md`
+- `python3 .github/scripts/check-code-fences.py`
+- `python3 .github/scripts/check-internal-links.py`
+- `bash .github/scripts/validate-frontmatter.sh`
