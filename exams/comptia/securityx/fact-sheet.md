@@ -1,5 +1,5 @@
 ---
-last-updated: 2026-11-07
+last-updated: 2026-12-30
 exam-version: CAS-005
 difficulty: advanced
 reading-time: 8 min
@@ -32,7 +32,7 @@ SecurityX is the renamed CASP+, announced December 18, 2024 together with the V5
 
 ## Exam Domains
 
-Four domains. The SecurityX page publishes the weights and an inline objectives summary; it links no CAS-005 objectives PDF, so the numbered objectives and acronym list are not reproduced here (CompTIA says V5 has 23 objectives).
+Four domains. The SecurityX page publishes the weights and an inline objectives summary; it links no CAS-005 objectives PDF. CompTIA's own [CAS-005 V5 objectives PDF](https://lecbyo.files.cmp.optimizely.com/download/35cf5f02b73211efa0ca8e42e80f1a8f) (document version 7.0, read 2026-12-30) lists the 23 numbered objectives below.
 
 | Domain | Weight | Notes |
 |---|---:|---|
@@ -40,6 +40,32 @@ Four domains. The SecurityX page publishes the weights and an inline objectives 
 | 2. Security Architecture | 27% | [02](./notes/02-security-architecture.md) |
 | 3. Security Engineering | 31% | [03](./notes/03-security-engineering.md) |
 | 4. Security Operations | 22% | [04](./notes/04-security-operations.md) |
+
+### Numbered objectives (CAS-005 V5)
+
+- **1.1** Given a set of organizational security requirements, implement the appropriate governance components.
+- **1.2** Given a set of organizational security requirements, perform risk management activities.
+- **1.3** Explain how compliance affects information security strategies.
+- **1.4** Given a scenario, perform threat-modeling activities.
+- **1.5** Summarize the information security challenges associated with artificial intelligence (AI) adoption.
+- **2.1** Given a scenario, analyze requirements to design resilient systems.
+- **2.2** Given a scenario, implement security in the early stages of the systems life cycle and throughout subsequent stages.
+- **2.3** Given a scenario, integrate appropriate controls in the design of a secure architecture.
+- **2.4** Given a scenario, apply security concepts to the design of access, authentication, and authorization systems.
+- **2.5** Given a scenario, securely implement cloud capabilities in an enterprise environment.
+- **2.6** Given a scenario, integrate Zero Trust concepts into system architecture design.
+- **3.1** Given a scenario, troubleshoot common issues with identity and access management (IAM) components in an enterprise environment.
+- **3.2** Given a scenario, analyze requirements to enhance the security of endpoints and servers.
+- **3.3** Given a scenario, troubleshoot complex network infrastructure security issues.
+- **3.4** Given a scenario, implement hardware security technologies and techniques.
+- **3.5** Given a set of requirements, secure specialized and legacy systems against threats.
+- **3.6** Given a scenario, use automation to secure the enterprise.
+- **3.7** Explain the importance of advanced cryptographic concepts.
+- **3.8** Given a scenario, apply the appropriate cryptographic use case and/or technique.
+- **4.1** Given a scenario, analyze data to enable monitoring and response activities.
+- **4.2** Given a scenario, analyze vulnerabilities and attacks, and recommend solutions to reduce the attack surface.
+- **4.3** Given a scenario, apply threat-hunting and threat intelligence concepts.
+- **4.4** Given a scenario, analyze data and artifacts in support of incident response activities.
 
 The CompTIA blog gives V4 (CASP+) weights for comparison: 15%, 29%, 26% (called "Security Engineering and Cryptography" in V4) and 30%. Security Operations shrank most; Governance, Risk, and Compliance grew.
 

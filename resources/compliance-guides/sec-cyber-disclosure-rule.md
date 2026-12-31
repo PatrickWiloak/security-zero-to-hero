@@ -6,7 +6,7 @@ reading-time: 12 min
 
 # Compliance Guide - SEC Cybersecurity Disclosure Rule
 
-> **As of 2026-11-07.** The rule text below was read from the SEC's adopting release (Release No. 33-11216). Section "Status" lists what has been proposed since. Check the SEC site before relying on it for a filing decision.
+> **As of 2026-12-30.** The rule text below was read from the SEC's adopting release (Release No. 33-11216). Section "Status" lists what has been proposed since. Check the SEC site before relying on it for a filing decision.
 
 ## Overview
 
@@ -100,9 +100,9 @@ For a worked public example of the clock in practice, see the Item 1.05 filing i
 
 ---
 
-## Status (as of 2026-11-07)
+## Status (as of 2026-12-30)
 
-The rule remains as adopted. Industry groups, including a May 2025 petition and an April 2026 joint trades letter, have asked the SEC to rescind Item 1.05 and/or Item 106 as part of a broader review of Regulation S-K. **I did not find a formal SEC proposal or final rule that amends or rescinds either item** (the evidence is trade-group letters and commentary, so treat this as unverified and check the SEC site).
+The rule remains as adopted. Industry groups, including a May 2025 petition and an April 2026 joint trades letter, have asked the SEC to rescind Item 1.05 and/or Item 106 as part of a broader review of Regulation S-K. **I did not find a formal SEC proposal or final rule that amends or rescinds either item** (the evidence is trade-group letters and commentary, so treat this as unverified and check the SEC site). Rechecked 2026-12-30: none of the SEC's 2026 proposed rules (through December 11) names Item 1.05, Item 106 or cybersecurity disclosure; the nearest disclosure proposals are executive compensation (November 13), semiannual reporting and registered offering reform (May).
 
 **[📖 Joint trades letter on reforming Regulation S-K cybersecurity disclosures (April 2026)](https://www.sifma.org/advocacy/letters/reforming-regulation-s-ks-cybersecurity-disclosures-joint-trades)** - shows the industry request; it is advocacy, not SEC action.
 

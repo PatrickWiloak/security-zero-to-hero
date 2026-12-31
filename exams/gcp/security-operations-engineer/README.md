@@ -17,7 +17,7 @@ The Google Cloud credential for people who run a security operations centre on G
 - **Recommended experience:** 3+ years in security including 1+ year with Google Cloud security tooling
 - **Renewal:** see Google's Renewal FAQs; base validity not stated on the exam page
 
-This guide follows **Exam Guide 2.0**, which assesses SecOps, SCC and Google Threat Intelligence and adds AI-assisted workflows, data tables, composite detections and a new threat intelligence ingestion task. The certification page's own text still links the original guide and does not say which guide the live exam follows; the [fact sheet](./fact-sheet.md) explains. Weights were read from the 2.0 PDF on 2026-11-07.
+This guide follows **Exam Guide 2.0**, which assesses SecOps, SCC and Google Threat Intelligence and adds AI-assisted workflows, data tables, composite detections and a new threat intelligence ingestion task. Since at least 2026-12-30 the certification page's exam guide link serves the same 2.0 PDF, so 2.0 is the live outline; the [fact sheet](./fact-sheet.md) has the detail. Weights were read from the 2.0 PDF on 2026-11-07.
 
 Full detail and sources in the [fact sheet](./fact-sheet.md).
 
