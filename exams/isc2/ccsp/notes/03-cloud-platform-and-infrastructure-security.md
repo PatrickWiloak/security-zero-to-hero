@@ -168,7 +168,7 @@ OWASP Serverless Top 10 covers these in detail.
 ### Service Mesh (for microservices)
 - Sidecars handle communication
 - Features: mTLS between services, identity, traffic policies, observability
-- Examples: Istio, Linkerd, Consul, AWS App Mesh, Azure Service Fabric mesh
+- Examples: Istio, Linkerd, Consul, Azure Service Fabric mesh. AWS App Mesh was another until its support ended on 2026-09-30
 
 ## Cloud Storage Security
 

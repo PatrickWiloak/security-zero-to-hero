@@ -165,7 +165,7 @@ flowchart LR
 | **Microsegmentation** | Security Groups + NACLs | Per-instance firewall rules |
 | **Private Connectivity** | AWS PrivateLink | Private access to services |
 | **Application Proxy** | AWS Verified Access | Identity-aware application proxy |
-| **Service Mesh** | AWS App Mesh | mTLS between services |
+| **Service Mesh** | Istio or Linkerd on EKS (AWS App Mesh retired 2026-09-30) | mTLS between services |
 | **DNS Security** | Route 53 Resolver DNS Firewall | DNS-level filtering |
 | [**WAF**](../../learn/glossary.md#term-waf-web-application-firewall) | AWS WAF | Application layer protection |
 

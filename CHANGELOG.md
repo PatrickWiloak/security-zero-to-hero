@@ -12,6 +12,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 - Question 31, the notes and a flashcard no longer recommend shredding drives that held sensitive data (NIST SP 800-88 Rev. 2, section 3.1.3).
 - Clearer wording in eight other questions, and two questions that also apply to SY0-701 no longer say "801 only".
+## [2027-01-02] - AWS App Mesh is no longer taught as current
+
+### Changed
+
+- AWS ended support for App Mesh on September 30, 2026 ([AWS notice](https://docs.aws.amazon.com/app-mesh/latest/userguide/what-is-app-mesh.html)). The ECS, EKS and Fargate pages now say so and point to ECS Service Connect, or Istio or Linkerd on EKS; the App Mesh controller examples are gone. Same wording as the Cloud site. Also fixed: the CCSK and CCSP service-mesh lists and the zero-trust pattern's AWS table.
 
 ## [2027-01-01] - Security+ guide rebuilt for SY0-801
 

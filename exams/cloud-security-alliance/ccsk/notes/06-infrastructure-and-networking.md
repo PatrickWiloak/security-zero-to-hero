@@ -167,7 +167,7 @@ Implementations:
 - Istio
 - Linkerd
 - Consul
-- AWS App Mesh
+- AWS App Mesh (retired 2026-09-30; AWS points ECS users to ECS Service Connect)
 - Azure Service Fabric Mesh
 - GCP Anthos Service Mesh
 
