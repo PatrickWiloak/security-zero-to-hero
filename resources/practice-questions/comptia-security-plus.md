@@ -390,7 +390,7 @@ D. Scan the developer's laptop for malware
 ### Question 14
 **Objective 2.5**
 
-**Scenario:** Overnight, 400 accounts each record a single failed sign-in from the same address range, all with the same password. No account is locked. Which attack is this?
+**Scenario:** Overnight, 400 accounts each record a single failed sign-in from the same address range. The captured requests all carry the same password. No account is locked. Which attack is this?
 
 A. Password spraying
 B. Brute force
@@ -418,10 +418,10 @@ D. User enumeration
 ### Question 15
 **Objective 2.5**
 
-**Scenario:** A web server log contains this request, answered with status 200: GET /view?doc=../../../etc/shadow. What does it MOST likely show?
+**Scenario:** A web server log contains this request, answered with status 200: GET /view?doc=../../../etc/shadow. The saved response contains password hashes. What does this show?
 
 A. A SQL injection against the login page
-B. A directory traversal that probably succeeded
+B. A directory traversal that succeeded
 C. A directory traversal that the server blocked
 D. A buffer overflow in the document viewer
 
@@ -433,11 +433,11 @@ D. A buffer overflow in the document viewer
 **Why:**
 
 - A. Wrong: there is no database syntax in the request.
-- B. Correct: the ../ sequence climbs out of the web folder, and 200 means the server returned content.
-- C. Wrong: a blocked request would normally return 403 or 404.
+- B. Correct: the ../ sequence climbs out of the web folder, and the hashes prove the file came back.
+- C. Wrong: a blocked request would not return the contents of the file.
 - D. Wrong: overflows use overly long or malformed input, not a path.
 
-**Remember:** Read the status code as well as the attack. Whether it worked decides what you do next.
+**Remember:** Read the response as well as the attack. Status 200 alone is weak proof, because many sites return it with an error page.
 
 [Read objective 2.5](../../exams/comptia/security-plus/notes/02-threats-vulnerabilities.md)
 </details>
@@ -616,7 +616,7 @@ D. An inline firewall set to fail-closed
 
 
 ### Question 22
-**Objective 3.2 (801 only)**
+**Objective 3.2**
 
 **Scenario:** A contractor working from home needs one internal web application. Company policy says the contractor's device must be checked and that nothing else on the network may be reachable. Which solution fits BEST?
 
@@ -649,7 +649,7 @@ D. Zero Trust access to that application
 **Scenario:** A service runs on six Windows servers under one account. The password was set in 2019, and several former employees know it. Which change BEST solves the problem?
 
 A. Add the account to the domain administrators group
-B. Change the password once and store it in a spreadsheet
+B. Change the password every 90 days and keep it in a vault
 C. Replace it with a group managed service account
 D. Give each administrator the password only in person
 
@@ -661,7 +661,7 @@ D. Give each administrator the password only in person
 **Why:**
 
 - A. Wrong: this makes the theft of the password much worse.
-- B. Wrong: the new password would be shared and grow old in the same way.
+- B. Wrong: this is better than today, but administrators can still read the password, and each change must reach all six servers.
 - C. Correct: Active Directory generates and changes the password, and several servers can use the account.
 - D. Wrong: people still know it, and it still never changes.
 
@@ -730,7 +730,7 @@ D. Masking the first twelve digits
 ### Question 26
 **Objective 3.4**
 
-**Scenario:** A plan says the order system may be unavailable for at most two hours and may lose at most ten minutes of orders. Backups run once a night. What must change to meet the plan?
+**Scenario:** A plan says the order system may be unavailable for at most two hours and may lose at most ten minutes of orders. Backups run once a night. What must change to meet the data-loss target?
 
 A. Copy data at least every ten minutes, to meet the RPO
 B. Build a hot site and keep the nightly backups
@@ -818,7 +818,7 @@ D. Change the web server rule to TCP 80
 ### Question 29
 **Objective 4.1**
 
-**Scenario:** Customers receive invoices that show the company's exact domain in the "From" address but were sent by criminals. The messages pass SPF for the criminals' own domain. Which control tells receivers to reject them?
+**Scenario:** Customers receive invoices that show the company's exact domain in the "From" address but were sent by criminals. The messages pass SPF for the criminals' own domain. Which control would BEST stop these messages from reaching customers?
 
 A. A BIMI record with the company logo
 B. A longer DKIM key for the company's mail
@@ -846,7 +846,7 @@ D. A DMARC policy of reject
 ### Question 30
 **Objective 4.1 (801 only)**
 
-**Scenario:** A team wants an early, reliable sign that an intruder is trying stolen credentials inside the network. They want almost no false alarms. What should they create?
+**Scenario:** A team wants an early, reliable sign that an intruder is trying out credentials found inside the network. They want almost no false alarms. What should they create?
 
 A. A canary account that no one uses
 B. A guest account with read-only access
@@ -876,7 +876,7 @@ D. An emergency access account
 
 **Scenario:** A company is retiring solid-state drives that held unencrypted patient data. The drives will leave the company's control. Which method is appropriate?
 
-A. Shred them and get a certificate
+A. Have them incinerated and get a certificate
 B. Delete the files and empty the recycle bin
 C. Degauss the drives with a strong magnet
 D. Quick-format the drives before sale
@@ -893,7 +893,7 @@ D. Quick-format the drives before sale
 - C. Wrong: solid-state drives do not store data magnetically.
 - D. Wrong: a quick format leaves most of the data in place.
 
-**Remember:** Degaussing is the trap for SSDs. Purging with the drive's own sanitize command would also be acceptable if it were offered.
+**Remember:** Degaussing is the trap for SSDs. Purging with the drive's own sanitize command would also be acceptable if it were offered. NIST SP 800-88 Rev. 2 now advises against shredding for all but the least sensitive data, because small fragments of modern drives can still hold data.
 
 [Read objective 4.2](../../exams/comptia/security-plus/notes/04-security-operations.md)
 </details>
@@ -961,7 +961,7 @@ D. Cloud security posture management
 **Scenario:** Every night at 02:00 a backup server copies large amounts of data and triggers a "possible data theft" alert. Analysts have begun to ignore that alert type. What is the BEST action?
 
 A. Exclude the backup server from all monitoring
-B. Tune the rule to exclude that server's backup job at that time
+B. Tune the rule to ignore that one nightly job
 C. Hire analysts to review the alert each night
 D. Turn off the data theft alert
 
@@ -1012,7 +1012,7 @@ D. SNMP traps
 
 
 ### Question 36
-**Objective 4.5 (801 only)**
+**Objective 4.5**
 
 **Scenario:** A company's staff use authenticator app codes, but a fake login page captured both passwords and codes and passed them to the real site. Which replacement would have stopped this?
 
@@ -1244,7 +1244,7 @@ D. A master services agreement, with a statement of work per project
 
 **Scenario:** A company automatically deletes email after 90 days. Its lawyers say a lawsuit about a former supplier is likely. What should happen FIRST?
 
-A. Apply a legal hold that stops deletion for the relevant mailboxes
+A. Place a legal hold on the relevant mailboxes
 B. Shorten the retention period to 30 days
 C. Ask the supplier which messages they want
 D. Wait for a court order before changing anything

@@ -6,6 +6,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ---
 
+## [2027-01-02] - Security+ practice questions reviewed
+
+### Fixed
+
+- Question 31, the notes and a flashcard no longer recommend shredding drives that held sensitive data (NIST SP 800-88 Rev. 2, section 3.1.3).
+- Clearer wording in eight other questions, and two questions that also apply to SY0-701 no longer say "801 only".
+
 ## [2027-01-01] - Security+ guide rebuilt for SY0-801
 
 ### Changed

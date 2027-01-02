@@ -184,7 +184,7 @@ Group Policy (security operations),"central settings for Windows machines in a d
 Security-Enhanced Linux (SELinux) (security operations),"mandatory access control on Linux. Even if a web server is compromised, it can touch only what the policy allows. *Enforcing* blocks and logs; *permissive* only logs, which helps when troubleshooting.","notes,security-operations"
 Clear (security operations),overwrite using normal commands. Stops simple recovery. Fine for reuse inside the same organization.,"notes,security-operations"
 Purge (security operations),"makes recovery infeasible even in a laboratory, but the media may be reusable. Includes cryptographic erase, which destroys the key so that encrypted data is useless.","notes,security-operations"
-Destroy (security operations),"shred, melt or incinerate. The media can never be used again.","notes,security-operations"
+Destroy (security operations),"melt or incinerate. The media can never be used again. Older guides also list shredding, but NIST SP 800-88 Rev. 2 now advises against it for all but the least sensitive data.","notes,security-operations"
 Scanning (security operations),tools compare systems with known flaws. A *credentialed* scan logs in and sees missing patches accurately. A *non-credentialed* scan sees what an outsider sees.,"notes,security-operations"
 IP address management (IPAM) (security operations),tracks which addresses are used and by what. An address in use that is missing from the records is an unmanaged device.,"notes,security-operations"
 Cloud security posture management (CSPM) (security operations),"checks cloud settings all the time, such as public storage or logging turned off. A normal scanner looks for missing patches and will not notice these.","notes,security-operations"

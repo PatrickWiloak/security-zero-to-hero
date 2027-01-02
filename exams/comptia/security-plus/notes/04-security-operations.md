@@ -180,7 +180,7 @@ NIST describes three levels, and the choice depends on how sensitive the data is
 
 - **Clear** - overwrite using normal commands. Stops simple recovery. Fine for reuse inside the same organization.
 - **Purge** - makes recovery infeasible even in a laboratory, but the media may be reusable. Includes **cryptographic erase**, which destroys the key so that encrypted data is useless.
-- **Destroy** - shred, melt or incinerate. The media can never be used again.
+- **Destroy** - melt or incinerate. The media can never be used again. Older guides also list shredding, but NIST SP 800-88 Rev. 2 now advises against it for all but the least sensitive data.
 
 Two facts that decide questions. **Degaussing** uses a strong magnetic field, so it does nothing to solid-state drives, which are not magnetic. And for SSDs, simple overwriting may miss hidden areas, so use the drive's own sanitize command, cryptographic erase or destruction. If an outside company does it, get a *certificate of destruction*.
 
