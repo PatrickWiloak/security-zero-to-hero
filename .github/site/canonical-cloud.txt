@@ -1,0 +1,70 @@
+# Pages whose text is the same on cloud.noblerworks.com, one URL path per line. The build points
+# each page's rel=canonical at the cloud copy and leaves it out of this site's sitemap, so Google
+# files one copy instead of calling all three duplicates (site_hooks.py canonical_override).
+# Compared as rendered on 2027-01-01: same text, or 97%+ the same. Pages that share a path but not
+# their content (home, hubs, glossary, exam indexes) are left out on purpose, and so are
+# learn/which-site/ and learn/learning-paths/, which are the same on every site by design.
+# Rewrite one of these pages for this site? Delete its line in the same change.
+assets/
+assets/diagrams/
+exams/aws/shared/
+exams/aws/shared/services/
+exams/aws/shared/services/compute/
+exams/aws/shared/services/compute/app-runner/
+exams/aws/shared/services/compute/batch/
+exams/aws/shared/services/compute/ec2/
+exams/aws/shared/services/compute/ecs/
+exams/aws/shared/services/compute/eks/
+exams/aws/shared/services/compute/elastic-beanstalk/
+exams/aws/shared/services/compute/fargate/
+exams/aws/shared/services/compute/lambda/
+exams/aws/shared/services/compute/lightsail/
+exams/aws/shared/services/compute/outposts/
+exams/aws/shared/services/database/
+exams/aws/shared/services/database/aurora/
+exams/aws/shared/services/database/documentdb/
+exams/aws/shared/services/database/dynamodb/
+exams/aws/shared/services/database/elasticache/
+exams/aws/shared/services/database/neptune/
+exams/aws/shared/services/database/qldb/
+exams/aws/shared/services/database/rds/
+exams/aws/shared/services/database/redshift/
+exams/aws/shared/services/database/timestream/
+exams/aws/shared/services/networking/
+exams/aws/shared/services/networking/api-gateway/
+exams/aws/shared/services/networking/cloudfront/
+exams/aws/shared/services/networking/direct-connect/
+exams/aws/shared/services/networking/elb/
+exams/aws/shared/services/networking/global-accelerator/
+exams/aws/shared/services/networking/route53/
+exams/aws/shared/services/networking/transit-gateway/
+exams/aws/shared/services/networking/vpc/
+exams/aws/shared/services/security-identity/
+exams/aws/shared/services/security-identity/cognito/
+exams/aws/shared/services/security-identity/guardduty/
+exams/aws/shared/services/security-identity/iam/
+exams/aws/shared/services/security-identity/inspector/
+exams/aws/shared/services/security-identity/kms/
+exams/aws/shared/services/security-identity/macie/
+exams/aws/shared/services/security-identity/secrets-manager/
+exams/aws/shared/services/security-identity/shield/
+exams/aws/shared/services/security-identity/waf/
+exams/aws/shared/services/storage/
+exams/aws/shared/services/storage/backup/
+exams/aws/shared/services/storage/datasync/
+exams/aws/shared/services/storage/ebs/
+exams/aws/shared/services/storage/efs/
+exams/aws/shared/services/storage/fsx/
+exams/aws/shared/services/storage/s3/
+exams/aws/shared/services/storage/storage-gateway/
+learn/youtube/
+provider-resources/
+provider-resources/resources-aws/
+provider-resources/resources-azure/
+provider-resources/resources-gcp/
+resources/budget-study-plan/
+resources/community-resources/
+resources/exam-day-checklist/
+resources/practice-resources/
+resources/recommended-courses/
+resources/study-strategies/

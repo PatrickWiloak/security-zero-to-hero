@@ -14,6 +14,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - The old "SY0-801 changes" page is now [Still sitting SY0-701?](./exams/comptia/security-plus/notes/06-sy0-801-changes.md) at the same address, with the SY0-701 topics that SY0-801 no longer names. SY0-701 retires June 11, 2027 in English.
 - Corrected along the way: voucher price ($439), NIST SP 800-61 Rev. 3, the DMARC and TLS 1.3 RFC numbers, and the claim that 5.6 was a new objective (SY0-701 has it too).
 - The gitGood practice link moved from the Security+ landing page to the SY0-701 page, because gitGood's question bank is still SY0-701.
+## [2027-01-01] - Pages shared with the Cloud site point Google at one copy
+
+### Changed
+
+- 63 pages whose text is the same on cloud.noblerworks.com (mostly the AWS service notes) now name the cloud copy as canonical and are out of this site's sitemap. The pages stay here and still work; the change is for search engines, which were indexing few or none of the copies. List: `.github/site/canonical-cloud.txt`.
 
 ## [2026-12-02] - Search index pruned; exam pages link to gitGood practice
 

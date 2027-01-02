@@ -61,6 +61,27 @@ def _earned() -> set[str]:
     return _EARNED
 
 
+# Same-text pages whose canonical is the cloud site's copy (2027-01-01): of the paths data.,
+# security. and cloud. share, most were indexed on no site. .github/site/canonical-cloud.txt;
+# data and security only - a site without the file is unaffected.
+CANONICAL_SITE = "https://cloud.noblerworks.com/"
+_CANONICAL: set[str] | None = None
+
+
+def _canonical_paths() -> set[str]:
+    global _CANONICAL
+    if _CANONICAL is None:
+        f = _SITE_DIR / "canonical-cloud.txt"
+        lines = f.read_text(encoding="utf-8").splitlines() if f.is_file() else []
+        _CANONICAL = {ln.strip() for ln in lines if ln.strip() and not ln.startswith("#")}
+    return _CANONICAL
+
+
+def canonical_override(url: str) -> str:
+    """The cloud URL a page's canonical points at, or "" when the page is its own canonical."""
+    return CANONICAL_SITE + url if url in _canonical_paths() else ""
+
+
 def _gitgood_url(cert_id: str) -> str:
     global _GITGOOD
     links = _GITGOOD
@@ -334,6 +355,27 @@ def on_config(config, **kwargs):
     return config
 
 
+def on_nav(nav, config, files, **kwargs):
+    # A listed page that was moved or deleted must fail the build, not silently stop matching.
+    gone = _canonical_paths() - {f.url for f in files.documentation_pages()}
+    if gone:
+        raise RuntimeError(f"canonical-cloud.txt lists pages this site does not build: {sorted(gone)}")
+    return nav
+
+
+def on_post_template(output_content, template_name, config, **kwargs):
+    """Leave pages canonical to the cloud site out of this site's sitemap."""
+    if template_name != "sitemap.xml" or not _canonical_paths():
+        return output_content
+    site = config.site_url
+
+    def keep(m: re.Match) -> str:
+        loc = re.search(r"<loc>(.*?)</loc>", m.group(0))
+        return "" if loc and loc.group(1).removeprefix(site) in _canonical_paths() else m.group(0)
+
+    return re.sub(r"\s*<url>.*?</url>", keep, output_content, flags=re.DOTALL)
+
+
 def on_page_markdown(markdown, page, config, files, **kwargs):
     meta = page.meta
     src = page.file.src_uri
@@ -424,4 +466,8 @@ def on_page_context(context, page, config, nav, **kwargs):
         doc = {"@context": "https://schema.org", "@graph": graph}
         # "</" inside a <script> would end it early.
         page.meta["jsonld"] = json.dumps(doc, ensure_ascii=False).replace("</", "<\\/")
+    # Last, so the breadcrumbs above keep this site's own URLs. The theme's canonical link and
+    # main.html's og:url both read page.canonical_url.
+    if canonical := canonical_override(page.file.url):
+        page.canonical_url = canonical
     return context
