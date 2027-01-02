@@ -124,6 +124,7 @@ The **[topic indexes](./topics/)** tie all four together by subject (security, i
 
 See the **[CHANGELOG](./CHANGELOG.md)** for the rolling history. Recent batches:
 
+- **2027-01-01** - The [Security+ guide](./exams/comptia/security-plus/) is rebuilt for SY0-801, the current exam: all 27 objectives, scenarios, and 46 original practice questions. Booked on SY0-701? See [what differs](./exams/comptia/security-plus/notes/06-sy0-801-changes.md) (last English exam date June 11, 2027).
 - **2026-11-30** - New concept page [Red team vs penetration test vs purple team](./learn/concepts/red-team-vs-penetration-test-vs-purple-team.md) and a [business email compromise playbook](./resources/playbooks/business-email-compromise.md), both checked against NIST, the FBI IC3, Microsoft and the DORA texts.
 - **2026-11-07** - Three [topic indexes](./topics/) (detection and response, governance and compliance, application security) and three defensive labs: [container image scan with an SBOM](./resources/hands-on-projects/container-image-scan-with-sbom.md), [least-privilege IAM review](./resources/hands-on-projects/least-privilege-iam-review.md) and a [cloud incident response tabletop](./resources/hands-on-projects/cloud-incident-response-tabletop.md).
 - **2026-11-07** - Six compliance guides ([SOX ITGC](./resources/compliance-guides/sox-itgc.md), [US state privacy laws](./resources/compliance-guides/us-state-privacy-laws.md), [CIS Controls v8](./resources/compliance-guides/cis-controls-v8.md), [NIST SP 800-53](./resources/compliance-guides/nist-sp-800-53.md), [EU Cyber Resilience Act](./resources/compliance-guides/eu-cyber-resilience-act.md), [SEC cyber disclosure rule](./resources/compliance-guides/sec-cyber-disclosure-rule.md)) and three breach case studies ([Change Healthcare 2024](./resources/case-study-change-healthcare-2024.md), [MGM Resorts 2023](./resources/case-study-mgm-resorts-2023.md), [Colonial Pipeline 2021](./resources/case-study-colonial-pipeline-2021.md)).
@@ -164,7 +165,7 @@ Full per-provider breakdown lives in **[STUDY-HUB.md](./STUDY-HUB.md)**. Quick l
 
 | Provider | Certs | Highlights |
 |----------|------:|------------|
-| 🔒 [CompTIA](./exams/comptia/) | 3 | Security+ (SY0-701), CySA+ (CS0-004) |
+| 🔒 [CompTIA](./exams/comptia/) | 3 | Security+ (SY0-801), CySA+ (CS0-004) |
 | 🛡️ [ISC2](./exams/isc2/) | 4 | CC (entry level), CISSP, CCSP |
 | 🛡️ [ISACA](./exams/isaca/) | 4 | CISA (audit), CISM (management), AAISM (AI security), AAIA (AI audit) |
 | 🛡️ [IAPP](./exams/iapp/) | 1 | AIGP (AI governance) |

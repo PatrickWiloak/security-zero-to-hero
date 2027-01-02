@@ -137,7 +137,7 @@ AWS Security Specialty (SCS-C02) and Azure AZ-500 are retired; their guides stay
 
 | Provider | Certs | Highlights | Browse |
 |----------|------:|------------|--------|
-| **CompTIA** | 3 | Security+ (SY0-701), CySA+ (CS0-004) | [exams/comptia/](./exams/comptia/) |
+| **CompTIA** | 3 | Security+ (SY0-801), CySA+ (CS0-004) | [exams/comptia/](./exams/comptia/) |
 | **ISC2** | 4 | CC (entry level), CISSP, CCSP | [exams/isc2/](./exams/isc2/) |
 | **ISACA** | 4 | CISA (audit), CISM (management), AAISM (AI security), AAIA (AI audit) | [exams/isaca/](./exams/isaca/) |
 | **IAPP** | 1 | AIGP (AI governance) | [exams/iapp/](./exams/iapp/) |
@@ -163,7 +163,7 @@ The Certs column counts real exams.
 
 Common picks in security job listings:
 
-1. [CompTIA Security+ (SY0-701)](./exams/comptia/security-plus/) - the common first security cert
+1. [CompTIA Security+ (SY0-801)](./exams/comptia/security-plus/) - the common first security cert
 2. [CISSP](./exams/isc2/cissp/) - the senior security standard
 3. [ISC2 CC](./exams/isc2/cc/) - entry level, no prerequisites
 4. [CompTIA CySA+](./exams/comptia/cysa-plus/) - security operations

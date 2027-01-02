@@ -133,7 +133,7 @@ The CompTIA Cybersecurity Analyst (CySA+) CS0-004 certification validates the ab
 
 | Cert | Why It Pairs |
 |------|--------------|
-| **CompTIA Security+ (SY0-701)** | Foundational layer; CySA+ assumes Security+ knowledge |
+| **CompTIA Security+ (SY0-801)** | Foundational layer; CySA+ assumes Security+ knowledge |
 | **AWS Security Specialty (SCS-C02)** | Cloud-native detection, GuardDuty, Security Hub, CloudTrail |
 | **Microsoft SC-200** | Sentinel KQL, Defender XDR, mirrors CySA+ analyst role for Azure |
 | **(ISC)2 CISSP** | Strategic and managerial layer above CySA+ tactical work |

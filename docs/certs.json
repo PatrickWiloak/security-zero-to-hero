@@ -443,18 +443,18 @@
       "provider": "comptia",
       "provider_name": "CompTIA",
       "slug": "security-plus",
-      "name": "CompTIA Security+ (SY0-701)",
-      "exam_code": "SY0-701",
+      "name": "CompTIA Security+ (SY0-801)",
+      "exam_code": "SY0-801",
       "level": "unspecified",
       "status": "active",
       "duration": "90 minutes",
       "questions": "Up to 90 (MCQ + performance-based)",
       "passing_score": "750/900",
-      "cost": "$404 USD",
+      "cost": "$439 USD",
       "validity": "3 years",
       "delivery": "Pearson VUE (testing center or online proctored)",
       "format": null,
-      "languages": null,
+      "languages": "English",
       "path": "exams/comptia/security-plus",
       "notes_count": 6,
       "files": {
@@ -464,9 +464,9 @@
         "scenarios.md": true,
         "strategy.md": true
       },
-      "last_updated": "2026-10-22",
-      "exam_version": "SY0-701",
-      "exam_retires": "2027-06-11"
+      "last_updated": "2027-01-01",
+      "exam_version": "SY0-801",
+      "exam_retires": null
     },
     {
       "id": "comptia/securityx",

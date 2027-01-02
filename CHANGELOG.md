@@ -6,6 +6,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ---
 
+## [2027-01-01] - Security+ guide rebuilt for SY0-801
+
+### Changed
+
+- The [Security+ guide](./exams/comptia/security-plus/) now follows SY0-801 (V8), written from CompTIA's objectives document version 2.0: notes for all 27 objectives with a coverage table, fact sheet, six-week plan, scenarios with performance-based style tasks, strategy, flashcards, and 46 new [practice questions](./resources/practice-questions/comptia-security-plus.md) that explain every choice.
+- The old "SY0-801 changes" page is now [Still sitting SY0-701?](./exams/comptia/security-plus/notes/06-sy0-801-changes.md) at the same address, with the SY0-701 topics that SY0-801 no longer names. SY0-701 retires June 11, 2027 in English.
+- Corrected along the way: voucher price ($439), NIST SP 800-61 Rev. 3, the DMARC and TLS 1.3 RFC numbers, and the claim that 5.6 was a new objective (SY0-701 has it too).
+- The gitGood practice link moved from the Security+ landing page to the SY0-701 page, because gitGood's question bank is still SY0-701.
+
 ## [2026-12-02] - Search index pruned; exam pages link to gitGood practice
 
 ### Changed

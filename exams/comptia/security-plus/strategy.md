@@ -1,225 +1,131 @@
-# CompTIA Security+ (SY0-701) Study Strategy
+# CompTIA Security+ (SY0-801) Strategy
 
-## Study Approach
+How to read the questions, use the 90 minutes and decide when you are ready.
 
-### Phase 1: Foundation (2 weeks)
-1. **Security Fundamentals**
-   - CIA triad and AAA framework
-   - Zero trust and defense in depth
-   - Basic cryptography concepts
-   - Threat actor types and motivations
+## What kind of exam this is
 
-2. **Threats and Attacks**
-   - Malware types and characteristics
-   - Social engineering techniques
-   - Network and application attacks
-   - Indicators of compromise
+Broad, not deep. A typical question gives two or three sentences about a situation and four answers that all sound like security. Knowing definitions gets you to two possible answers. Knowing *why one fits better* gets you the mark.
 
-### Phase 2: Technical Depth (2-3 weeks)
-1. **Security Architecture**
-   - Network security devices and their functions
-   - Cryptographic protocols and implementations
-   - PKI and certificate management
-   - Cloud security models
+The verbs in the objectives tell you how deep to study:
 
-2. **Security Operations**
-   - SIEM and monitoring concepts
-   - Incident response lifecycle
-   - Digital forensics procedures
-   - Vulnerability management and penetration testing
-   - Identity and access management
+| Verb | Objectives | What you must do |
+|------|-----------|------------------|
+| Describe, summarize | 2.2, 2.3, 2.6, 3.3, 4.7, 5.4 | Match a description to a term |
+| Explain, compare and contrast | 1.1, 1.3, 2.1, 2.4, 3.1, 3.4, 4.2, 4.4, 5.1, 5.2, 5.3, 5.5 | Know what it is for and how it differs from its neighbor |
+| Given a scenario | 1.2, 2.5, 3.2, 4.1, 4.3, 4.5, 4.6, 4.8, 5.6 | Choose or do the right thing |
 
-### Phase 3: Exam Preparation (1-2 weeks)
-1. **Governance and Compliance**
-   - Risk management processes
-   - Security frameworks (NIST, ISO, CIS)
-   - Regulations (GDPR, HIPAA, PCI-DSS)
-   - Audit and assessment types
+Study the last group by *doing*: read logs, order firewall rules, rank findings.
 
-2. **Final Review**
-   - Full-length practice exams
-   - Performance-based question practice
-   - Weak area remediation
-   - Quick reference review
+## Reading a question
 
-## Study Resources
+1. **Read the last sentence first.** It tells you what is being asked, so you know what to look for.
+2. **Find the deciding word:** *best*, *first*, *next*, *most likely*, *least*.
+3. **Find the constraint:** "without affecting production", "cannot be patched", "at the lowest cost". The constraint is usually what separates the last two answers.
+4. **Predict the answer** before you look at the choices.
+5. **Cross out** anything that solves a different problem, even if it is good practice.
 
-### Free Resources (Highly Recommended)
-- **[📖 Professor Messer SY0-701 Course](https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/sy0-701-comptia-security-plus-course/)** - Complete free video course
-- **[📖 MITRE ATT&CK Framework](https://attack.mitre.org/)** - Adversary tactics and techniques
-- **[📖 OWASP Top 10](https://owasp.org/www-project-top-ten/)** - Web application security risks
-- **[📖 NIST SP 800-53](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)** - Security controls reference
-- **[📖 NIST SP 800-61](https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final)** - Incident handling guide
-- **[📖 CIS Controls](https://www.cisecurity.org/controls)** - Prioritized security actions
+### Worked example
 
-### Official CompTIA Resources
-- **[📖 CompTIA Security+ Certification](https://www.comptia.org/certifications/security)** - Official certification page
-- **[📖 SY0-701 Exam Objectives](https://www.comptia.org/certifications/security#examdetails)** - Download exam objectives PDF
-- **[📖 CertMaster Learn](https://www.comptia.org/training/certmaster-learn/security)** - Official interactive training
-- **[📖 CertMaster Practice](https://www.comptia.org/training/certmaster-practice/security)** - Official practice questions
+> A factory controller runs software that the vendor no longer updates. It cannot be replaced until next year. Which is the BEST way to reduce the risk now?
+>
+> A. Install the latest patch. B. Accept the risk. C. Put the controller on an isolated network segment. D. Send operators on awareness training.
 
-### Paid Courses and Practice Exams
-1. **Jason Dion Security+ SY0-701** (Udemy) - Video course + practice exams
-2. **CompTIA CertMaster Learn** - Official self-paced training
-3. **Professor Messer Practice Exams** - Quality questions with explanations
-4. **Kaplan IT Training** - Practice exams with detailed explanations
-5. **CompTIA Security+ Get Certified Get Ahead** by Darril Gibson - Comprehensive book
+*Deciding words:* best, now. *Constraint:* no updates, no replacement. A is impossible. B reduces nothing. D is fine but does not address the controller. C limits who can reach it, which makes it a compensating control. Notice that the question never uses the word "compensating".
 
-## Exam Tactics
+### First, next, best
 
-### Question Strategy
-1. **Read the entire question carefully** - Look for specific keywords and constraints
-2. **Identify what is being asked** - "Best" answer, "first" action, "most" effective
-3. **Eliminate wrong answers** - Usually 2 answers can be quickly eliminated
-4. **Consider context** - The scenario provides important clues
-5. **Choose the most correct answer** - There may be multiple "right" answers, pick the best
+| Word | Think |
+|------|-------|
+| **First** | What must happen before the others? Often: verify, or contain if harm is happening now |
+| **Next** | Which phase are you in, and what follows it? |
+| **Best** | Which answer deals with the cause and meets the constraint? |
+| **Most likely** | Which explains *all* the evidence, not just some? |
 
-### Time Management
-- **90 questions in 90 minutes** = approximately 1 minute per question
-- **PBQs take longer** - Budget 3-5 minutes each, skip if stuck
-- **Flag and move** - Do not spend more than 2 minutes on any MCQ
-- **Review time** - Reserve 10-15 minutes for flagged questions
-- **PBQ strategy** - Consider skipping PBQs initially, return after MCQs
+"Contain first" is not always right. One uncertain alert should be verified. Files being encrypted in front of you should be contained.
 
-### Performance-Based Questions (PBQs)
-- Typically 3-5 PBQs per exam
-- Appear at the beginning of the exam
-- Types: drag-and-drop, matching, simulations, fill-in-the-blank
-- May involve firewall rules, network diagrams, log analysis
-- Partial credit may be available
-- Skip complex ones and return after completing MCQs
+## Pairs the exam likes to put side by side
 
-### Keyword Decision Matrix
+If you can separate these, you will save many marks.
 
-| Keyword | Points To |
-|---------|-----------|
-| "First step" in incident | Contain/isolate the threat |
-| "Best prevents" | Technical control (firewall, encryption, MFA) |
-| "Policy-based" | Administrative control (training, procedures) |
-| "Compliance" | Match regulation to data type and industry |
-| "Encrypt data at rest" | AES-256, disk encryption, database TDE |
-| "Encrypt data in transit" | TLS 1.2+, VPN, IPsec, SSH |
-| "Verify integrity" | Hashing (SHA-256), digital signatures |
-| "Non-repudiation" | Digital signatures, audit logging |
-| "Least privilege" | RBAC, just-in-time access, minimal permissions |
-| "Defense in depth" | Multiple layered controls |
-| "Zero trust" | Never trust, always verify, micro-segmentation |
-| "Anomalous behavior" | UEBA, behavioral analytics, SIEM |
-| "Evidence preservation" | Order of volatility, forensic imaging, chain of custody |
+| Pair | The difference |
+|------|----------------|
+| Authentication / authorization | Who you are / what you may do |
+| Hashing / encryption | One way / reversible with a key |
+| IDS / IPS | Alerts / blocks |
+| CVE / CVSS | Name / score |
+| Spraying / brute force | Many accounts / one account |
+| Poisoning / evasion | Training time / use time |
+| Prompt injection / jailbreaking | Follow my instructions / ignore your safety rules |
+| RTO / RPO | Time down / data lost |
+| Owner / custodian | Decides / implements |
+| Controller / processor | Decides why / acts on instructions |
+| Role-based / rule-based | By job / same for everyone |
+| Policy / standard | Intent / measurable requirement |
+| SIEM / SOAR | Notices / acts |
+| NetFlow / packet capture | Who and how much / content |
+| Backout / fail forward | Go back / fix onward |
+| Mitigate / avoid | Continue more safely / stop |
+| SLA / SLO | Contract / target |
+| MSA / SOW | General terms / one project |
+| Targeted / corrective training | A group at risk / after a mistake |
 
-## Common Pitfalls
+## Using the 90 minutes
 
-### Conceptual Pitfalls
-- Confusing authentication (who are you?) with authorization (what can you do?)
-- Mixing up symmetric (same key) and asymmetric (key pair) encryption
-- Confusing IDS (detect and alert) with IPS (detect and block)
-- Not understanding the difference between hashing (one-way) and encryption (two-way)
-- Confusing risk transfer (insurance) with risk mitigation (controls)
-- Mixing up vulnerability (weakness) with threat (potential danger)
+Up to 90 questions in 90 minutes is one minute each, and performance-based questions take longer. So multiple choice must go faster than a minute.
 
-### Technical Pitfalls
-- Not knowing which ports belong to which protocols
-- Confusing SAML (federation) with OAuth (authorization) with OIDC (authentication)
-- Not understanding certificate chain of trust
-- Mixing up security groups (stateful) with ACLs (stateless)
-- Confusing qualitative (subjective) with quantitative (numerical) risk analysis
+| Time | Do |
+|------|----|
+| 0 to 2 min | Look at the performance-based questions. Do any that are obvious; mark the rest |
+| 2 to 60 min | Multiple choice, about 40 seconds each. If you are stuck after a minute, pick your best guess, mark it and go |
+| 60 to 82 min | The performance-based questions you left |
+| 82 to 90 min | Marked questions |
 
-### Exam Pitfalls
-- Spending too much time on PBQs at the beginning
-- Choosing the most complex answer when a simpler one suffices
-- Not reading all four answer choices before selecting
-- Overthinking straightforward questions
-- Selecting the "technically correct" answer instead of the "best practice" answer
+Adjust it to what you see. Candidates often report a few performance-based questions near the start, but CompTIA does not publish the number or the position.
 
-## Domain-Specific Tips
+**Answer everything.** CompTIA does not describe any penalty for a wrong answer, so a guess is better than a blank.
 
-### General Security Concepts (12%)
-- Memorize the CIA triad and how each principle is protected
-- Understand zero trust principles - "never trust, always verify"
-- Know the difference between threat actors and their motivations
-- Understand basic cryptography: symmetric vs asymmetric vs hashing
+**Change an answer only for a reason**, such as a word you missed. Not because you feel nervous.
 
-### Threats, Vulnerabilities, Mitigations (22%)
-- Know all social engineering techniques and their characteristics
-- Memorize malware types and how they spread
-- Understand common attack types and their defenses
-- Know MITRE ATT&CK framework at a high level
-- Be able to match attacks to appropriate mitigations
+### Performance-based questions
 
-### Security Architecture (18%)
-- Know network security devices and which OSI layer they operate at
-- Understand PKI components and certificate lifecycle
-- Know secure vs insecure protocols (HTTPS vs HTTP, SSH vs Telnet)
-- Understand cloud security shared responsibility model
-- Know encryption algorithms and their appropriate use cases
+These ask you to do something: put firewall rules in order, match attacks to evidence, place devices on a diagram, read a log.
 
-### Security Operations (28%)
-- This is the heaviest domain - allocate extra study time
-- Know the incident response lifecycle (NIST SP 800-61)
-- Understand SIEM functionality and alert investigation
-- Know evidence handling procedures and order of volatility
-- Understand vulnerability management lifecycle
-- Know authentication protocols (SAML, OAuth, OIDC, Kerberos)
+- Read the whole task before you touch anything.
+- Do the parts you are sure of first.
+- Check that nothing is left empty. CompTIA says partial credit may be given on some of these questions, without saying which, and an empty box cannot earn any.
+- You can move on and come back. CompTIA lists Security+ among the exams that use *simulation* questions, and your work on those is saved when you leave.
+- The reset button wipes your work on that question only. Use it only if you mean it.
 
-### Security Program Management (20%)
-- Know risk management concepts and calculations (ALE = SLE x ARO)
-- Understand compliance frameworks and their applicability
-- Know the difference between policies, standards, procedures, guidelines
-- Understand audit types and assessment methodologies
-- Know data governance and classification schemes
+Practice with the tasks in [Scenarios](scenarios.md#performance-based-style-tasks).
 
-## Important Acronyms to Memorize
+**[📖 CompTIA on performance-based questions](https://www.comptia.org/en-us/resources/test-policies/exam-development/performance-based-questions-explained/)** - how each kind works, with one to try
 
-### Security Concepts
-- **CIA** - Confidentiality, Integrity, Availability
-- **AAA** - Authentication, Authorization, Accounting
-- **MFA** - Multi-Factor Authentication
-- **SSO** - Single Sign-On
-- **PAM** - Privileged Access Management
+## Traps
 
-### Risk and Compliance
-- **ALE** - Annualized Loss Expectancy
-- **SLE** - Single Loss Expectancy
-- **ARO** - Annual Rate of Occurrence
-- **BIA** - Business Impact Analysis
-- **RTO/RPO** - Recovery Time/Point Objective
+- **The strongest-sounding answer.** Full isolation or maximum encryption is often too much for the problem described.
+- **True but beside the point.** Training is good; it does not fix an unpatched server.
+- **Skipping the process.** "Patch production immediately" without testing or approval is usually wrong, except as an emergency change.
+- **Destroying evidence.** Be careful with "reboot" or "reimage" early in an incident.
+- **Acting alone.** Paying a ransom, confronting an employee or talking to the press is for management, HR, legal or communications.
+- **Blaming the cloud provider** for your own settings.
 
-### Security Tools
-- **SIEM** - Security Information and Event Management
-- **SOAR** - Security Orchestration, Automation, and Response
-- **IDS/IPS** - Intrusion Detection/Prevention System
-- **DLP** - Data Loss Prevention
-- **WAF** - Web Application Firewall
-- **NAC** - Network Access Control
-- **CASB** - Cloud Access Security Broker
+## Are you ready?
 
-### Frameworks
-- **NIST CSF** - National Institute of Standards and Technology Cybersecurity Framework
-- **NIST RMF** - Risk Management Framework
-- **MITRE ATT&CK** - Adversarial Tactics, Techniques, and Common Knowledge
-- **CIS** - Center for Internet Security
-- **OWASP** - Open Worldwide Application Security Project
+These are our thresholds, not CompTIA's:
 
-## Pre-Exam Checklist
+- At least 80% on full-length SY0-801 practice exams you have **not seen before**, twice.
+- No domain below 70%.
+- You can explain why each wrong answer is wrong. If you cannot, you recognized the question and did not learn the idea.
 
-### One Week Before
-- [ ] Scoring 80%+ consistently on practice exams
-- [ ] All domain notes reviewed at least twice
-- [ ] Port numbers memorized for common protocols
-- [ ] Key acronyms memorized
-- [ ] PBQ format familiar and practiced
+A practice percentage does not convert to CompTIA's 100 to 900 scale.
 
-### Day Before
-- [ ] Light review of fact sheet only
-- [ ] Review common exam scenarios
-- [ ] Verify exam appointment details
-- [ ] Prepare valid ID and testing environment
-- [ ] Get a good night's rest
+## The last week and the day
 
-### Exam Day
-- [ ] Arrive 15 minutes early
-- [ ] Read each question fully before answering
-- [ ] Consider skipping PBQs initially, return after MCQs
-- [ ] Flag uncertain questions and move on
-- [ ] Review flagged questions at the end
-- [ ] Trust your preparation
+**Last week:** one full practice exam early in the week, then work only on weak areas. Read the [fact sheet](fact-sheet.md) daily. The day before, do a light review and stop early.
+
+**On the day:** bring the identification your confirmation email asks for. At home, run the system test the day before, clear the desk, and sign in early. At a test center, arrive early.
+
+**If you do not pass:** the score report lists the objectives you missed. Study those, not everything. CompTIA requires no wait before a second attempt, and 14 days before a third or later one. You pay again each time unless you bought retake assurance.
+
+**[📖 CompTIA test policies](https://www.comptia.org/en-us/resources/test-policies/)** - identification and the candidate agreement
+**[📖 CompTIA retake policy](https://www.comptia.org/en-us/resources/test-policies/comptia-certification-retake-policy/)** - waiting times

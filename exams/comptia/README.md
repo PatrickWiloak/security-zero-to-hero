@@ -9,7 +9,7 @@ Study guides for CompTIA in this repo. For the full picture across every provide
 | Cert | Code | Level | Status | Notes |
 |------|------|-------|--------|------:|
 | [CompTIA CySA+ (CS0-004)](cysa-plus/) | CS0-004 | - | Ready | 5 |
-| [CompTIA Security+ (SY0-701)](security-plus/) | SY0-701 | - | Ready | 6 |
+| [CompTIA Security+ (SY0-801)](security-plus/) | SY0-801 | - | Ready | 6 |
 | [CompTIA SecurityX (CAS-005)](securityx/) | CAS-005 (V5) | - | Ready | 4 |
 
 <!-- END GENERATED: provider-certs -->

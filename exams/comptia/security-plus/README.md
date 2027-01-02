@@ -1,158 +1,108 @@
-# CompTIA Security+ (SY0-701)
+# CompTIA Security+ (SY0-801)
 
-> **Security+ V8 (SY0-801) launched on November 17, 2026** (CompTIA V8 page, read 2026-11-22: maximum 90 questions, 90 minutes, passing score 750 on 100-900, English). SY0-701 remains bookable until it retires in English on June 11, 2027 (Japanese, Portuguese, Spanish, and Thai on August 13, 2027). Both versions earn the same certification. SY0-801 reweights the domains (16 / 24 / 19 / 27 / 14%), renames domain 2 to "Threats, Vulnerabilities, and Attacks", and adds AI threats (2.6), AI in automation (4.6), and a security awareness scenario objective (5.6). This guide follows SY0-701; every SY0-801 change is taught in [notes 06](notes/06-sy0-801-changes.md). Sources: **[📖 Security+ V8](https://www.comptia.org/en/certifications/security/v8/)**, **[📖 SY0-801 objectives (PDF)](https://lecbyo.files.cmp.optimizely.com/download/77f3bd3223ac11f180820e495f189928)**, **[📖 Security+ V7 retirement dates](https://www.comptia.org/en/certifications/security/v7/)**.
+> **This guide follows SY0-801 (Security+ V8), launched November 17, 2026.** SY0-701 (V7) can still be taken until June 11, 2027 in English, and August 13, 2027 in Japanese, Portuguese, Spanish and Thai. Both earn the same certification. **Booked on SY0-701?** Read [Still sitting SY0-701?](notes/06-sy0-801-changes.md) first.
+
+Security+ is the usual first security certification, and the one that entry-level job ads name most. It covers a lot of ground without going deep: you need to recognize the right idea in a situation, not configure a product.
 
 ## Exam Overview
 
-The CompTIA Security+ (SY0-701) certification validates baseline cybersecurity skills required to perform core security functions. It is widely recognized as the first security certification IT professionals should earn and is approved by the US Department of Defense to meet directive 8570.01-M requirements.
-
-**Exam Details:**
-- **Exam Code:** SY0-701
+- **Exam Code:** SY0-801 (V8)
+- **Launched:** November 17, 2026
 - **Duration:** 90 minutes
-- **Number of Questions:** Up to 90 questions
-- **Question Types:** Multiple choice and performance-based questions
-- **Passing Score:** 750 out of 900
-- **Cost:** $404 USD
-- **Language:** English, Japanese, Portuguese, Spanish
-- **Delivery:** Pearson VUE testing center or online proctoring
-- **Validity:** 3 years (renewable via CE program)
-- **Prerequisites:** None required (CompTIA Network+ and 2+ years IT security experience recommended)
+- **Number of Questions:** Maximum of 90, multiple choice and performance-based
+- **Passing Score:** 750 on a scale of 100 to 900
+- **Cost:** $439 USD, or $579 USD with one retake (CompTIA US voucher page, read 2027-01-01; other countries differ)
+- **Language:** English
+- **Delivery:** Pearson VUE, at a test center or online
+- **Validity:** 3 years, renewable through CompTIA's continuing education program
+- **Prerequisites:** None. CompTIA recommends two years of hands-on experience as a security administrator
+- **Retirement:** CompTIA estimates three years after launch
+
+**[📖 CompTIA Security+ V8](https://www.comptia.org/en/certifications/security/v8/)** - exam details, read 2027-01-01
+**[📖 SY0-801 exam objectives (PDF)](https://lecbyo.files.cmp.optimizely.com/download/77f3bd3223ac11f180820e495f189928)** - objectives document version 2.0, the source for this whole guide
+**[📖 CompTIA exam vouchers](https://www.comptia.org/en-us/certifications/exam-vouchers/)** - current prices
+
+### What CompTIA does not publish
+
+The number of performance-based questions, how much each question is worth, which questions offer partial credit, and the pass rate. Any site that states these as fact is guessing. Domain weights are published; weights for single objectives are not. CompTIA also says its lists of examples are not complete, so a question may use a term that is not listed.
 
 ## Exam Domains
 
-### Domain 1: General Security Concepts (12%)
-- Compare and contrast security concepts
-- Summarize fundamental security principles
-- Explain the importance of change management and its impact on security
-- Explain the importance of using appropriate cryptographic solutions
+| Domain | Weight | Objectives | Notes |
+|--------|-------:|-----------:|-------|
+| 1. General Security Concepts | 16% | 3 | [Notes 01](notes/01-security-concepts.md) |
+| 2. Threats, Vulnerabilities, and Attacks | 24% | 6 | [Notes 02](notes/02-threats-vulnerabilities.md) |
+| 3. Security Architecture | 19% | 4 | [Notes 03](notes/03-security-architecture.md) |
+| 4. Security Operations | 27% | 8 | [Notes 04](notes/04-security-operations.md) |
+| 5. Security Program Management and Oversight | 14% | 6 | [Notes 05](notes/05-governance-compliance.md) |
 
-**Key Topics:**
-- CIA triad - confidentiality, integrity, availability
-- AAA framework - authentication, authorization, accounting
-- Zero trust architecture and principles
-- Defense in depth and layered security
-- Threat actors and their motivations
-- Social engineering techniques
+Domains 2 and 4 together are 51% of the exam.
 
-### Domain 2: Threats, Vulnerabilities, and Mitigations (22%)
-- Compare and contrast common threat actors and motivations
-- Explain common threat vectors and attack surfaces
-- Explain various types of vulnerabilities
-- Analyze indicators of malicious activity
-- Explain the purpose of mitigation techniques
+## Where to start: easy points first
 
-**Key Topics:**
-- Malware types - ransomware, trojans, worms, rootkits, spyware
-- Attack vectors - phishing, watering hole, supply chain, insider threats
-- Vulnerability types - software, hardware, configuration, zero-day
-- Indicators of compromise (IoCs) and indicators of attack (IoAs)
-- MITRE ATT&CK framework
+Do not read straight through. Collect the quick marks first, because they build vocabulary and confidence, then spend your real effort on the scenario objectives.
 
-### Domain 3: Security Architecture (18%)
-- Compare and contrast security implications of architecture models
-- Apply security principles to secure enterprise infrastructure
-- Compare and contrast concepts and strategies to protect data
-- Explain resilience and recovery in security architecture
+1. **Quick marks (week 1):** control types (1.1), change management (1.2), threat actors (2.2), policy or standard or procedure (5.1), risk formula (5.2), awareness (5.6), and RTO and RPO (3.4).
+2. **Vocabulary with many neighbors (weeks 2 and 3):** cryptography (1.3), AI threats (2.6), vectors (2.3), vulnerabilities (2.4), data roles and methods (3.3), vendor agreements (5.3).
+3. **Scenarios (weeks 4 and 5):** indicators (2.5), mitigating controls (4.1), identity (4.5), incident response (4.7), investigation data (4.8).
 
-**Key Topics:**
-- Network security - firewalls, IDS/IPS, NAC, proxy servers
-- Cryptography - symmetric, asymmetric, hashing, PKI
-- Secure protocols - TLS, SSH, IPsec, DNSSEC
-- Cloud security models - shared responsibility, CASB, SASE
-- Secure network design - segmentation, micro-segmentation, zero trust
+**Skim:** cipher internals, RAID arithmetic, product names, the text of laws, control numbers in frameworks. **Skip:** long port lists. The objectives contain none, and the [short table](notes/03-security-architecture.md#insecure-protocols-and-what-replaces-them) is enough.
 
-### Domain 4: Security Operations (28%)
-- Apply common security techniques to computing resources
-- Explain the importance of security implications of proper hardware, software, and data asset management
-- Explain security alerting and monitoring concepts
-- Modify enterprise capabilities to enhance security
-- Implement and maintain identity and access management
+## Objective coverage
 
-**Key Topics:**
-- Security monitoring and SIEM
-- Incident response lifecycle
-- Digital forensics concepts
-- Log analysis and correlation
-- Vulnerability management and penetration testing
-- Identity and access management
+Every SY0-801 objective and the section that teaches it: 27 of 27. *Scenario* marks objectives that begin "Given a scenario".
 
-### Domain 5: Security Program Management and Oversight (20%)
-- Summarize elements of effective security governance
-- Explain risk management processes
-- Explain processes associated with third-party risk assessment
-- Summarize elements of effective security compliance
-- Explain types and purposes of audits and assessments
+| Objective | Topic | Scenario | Section |
+|-----------|-------|:--------:|---------|
+| 1.1 | Security concepts and controls | | [Notes 01](notes/01-security-concepts.md#11-security-concepts-and-controls) |
+| 1.2 | Impact of change management | Yes | [Notes 01](notes/01-security-concepts.md#12-change-management-and-its-effect-on-security) |
+| 1.3 | Appropriate cryptographic solutions | | [Notes 01](notes/01-security-concepts.md#13-choosing-the-right-cryptography) |
+| 2.1 | Characteristics of threats and vulnerabilities | | [Notes 02](notes/02-threats-vulnerabilities.md#21-threats-and-vulnerabilities) |
+| 2.2 | Threat actors and motivations | | [Notes 02](notes/02-threats-vulnerabilities.md#22-threat-actors-and-motivations) |
+| 2.3 | Threat vectors and sources | | [Notes 02](notes/02-threats-vulnerabilities.md#23-threat-vectors-and-sources) |
+| 2.4 | Vulnerabilities and attack surfaces | | [Notes 02](notes/02-threats-vulnerabilities.md#24-types-of-vulnerabilities-and-attack-surfaces) |
+| 2.5 | Indicators of malicious activity | Yes | [Notes 02](notes/02-threats-vulnerabilities.md#25-indicators-of-malicious-activity) |
+| 2.6 | Threats and vulnerabilities from AI | | [Notes 02](notes/02-threats-vulnerabilities.md#26-threats-and-vulnerabilities-from-ai) |
+| 3.1 | Architecture models | | [Notes 03](notes/03-security-architecture.md#31-architecture-models-and-their-trade-offs) |
+| 3.2 | Managing the architecture | Yes | [Notes 03](notes/03-security-architecture.md#32-managing-the-security-architecture) |
+| 3.3 | Protecting data | | [Notes 03](notes/03-security-architecture.md#33-protecting-data) |
+| 3.4 | Resilience and recovery | | [Notes 03](notes/03-security-architecture.md#34-resilience-and-recovery) |
+| 4.1 | Mitigating controls | Yes | [Notes 04](notes/04-security-operations.md#41-mitigating-controls) |
+| 4.2 | Asset management | | [Notes 04](notes/04-security-operations.md#42-asset-management) |
+| 4.3 | Vulnerability management | Yes | [Notes 04](notes/04-security-operations.md#43-vulnerability-management) |
+| 4.4 | Alerting and monitoring | | [Notes 04](notes/04-security-operations.md#44-alerting-and-monitoring) |
+| 4.5 | Identity and access management | Yes | [Notes 04](notes/04-security-operations.md#45-identity-and-access-management) |
+| 4.6 | Automation, orchestration and AI | Yes | [Notes 04](notes/04-security-operations.md#46-automation-orchestration-and-ai) |
+| 4.7 | Incident response | | [Notes 04](notes/04-security-operations.md#47-incident-response) |
+| 4.8 | Data and artifacts for investigations | Yes | [Notes 04](notes/04-security-operations.md#48-data-and-artifacts-for-investigations) |
+| 5.1 | Governance, risk and compliance artifacts | | [Notes 05](notes/05-governance-compliance.md#51-governance-risk-and-compliance-artifacts) |
+| 5.2 | Risk management | | [Notes 05](notes/05-governance-compliance.md#52-risk-management) |
+| 5.3 | Third-party risk | | [Notes 05](notes/05-governance-compliance.md#53-third-party-risk) |
+| 5.4 | Compliance | | [Notes 05](notes/05-governance-compliance.md#54-compliance) |
+| 5.5 | Audit and assessment | | [Notes 05](notes/05-governance-compliance.md#55-audit-and-assessment) |
+| 5.6 | Security awareness | Yes | [Notes 05](notes/05-governance-compliance.md#56-security-awareness) |
 
-**Key Topics:**
-- Risk management - identification, assessment, mitigation, acceptance
-- Security policies, standards, procedures, and guidelines
-- Frameworks - NIST CSF, NIST RMF, ISO 27001, CIS Controls
-- Regulations - GDPR, HIPAA, PCI-DSS, SOX
-- Security awareness training
+Nine of the 27 are scenario objectives. They are where performance-based questions fit most naturally, though CompTIA does not say which objectives those come from.
 
 ## Study Materials
 
-### Notes
-- [01 - Security Concepts](notes/01-security-concepts.md) - CIA triad, AAA, zero trust, defense in depth
-- [02 - Threats and Vulnerabilities](notes/02-threats-vulnerabilities.md) - Malware, attacks, vulnerability types
-- [03 - Security Architecture](notes/03-security-architecture.md) - Network security, cryptography, PKI
-- [04 - Security Operations](notes/04-security-operations.md) - Monitoring, incident response, forensics
-- [05 - Governance and Compliance](notes/05-governance-compliance.md) - Risk management, frameworks, regulations
-- [06 - SY0-801 (V8) changes](notes/06-sy0-801-changes.md) - What V8 adds, merges, and moves, including AI threats, for candidates sitting SY0-801
+- [Fact sheet](fact-sheet.md) - the whole exam on a few pages, for the last week
+- [Practice plan](practice-plan.md) - six weeks, about an hour and a half a day
+- [Scenarios](scenarios.md) - worked situations, including performance-based style tasks
+- [Strategy](strategy.md) - how to read questions and use your 90 minutes
+- [Practice questions](../../../resources/practice-questions/comptia-security-plus.md) - 46 original questions with every choice explained
+- [Flashcards (CSV)](flashcards.csv) - import into Anki or similar
+- [Still sitting SY0-701?](notes/06-sy0-801-changes.md) - what differs, until June 11, 2027
 
-### Study Resources
-- [Fact Sheet](fact-sheet.md) - Quick reference with key facts and doc links
-- [Practice Plan](practice-plan.md) - Structured study schedule
-- [Scenarios](scenarios.md) - Real-world scenario-based practice
-- [Strategy](strategy.md) - Exam day strategy and tips
+**Hands-on practice:** [harden a Linux server](../../../resources/hands-on-projects/harden-a-linux-server.md), [least-privilege IAM review](../../../resources/hands-on-projects/least-privilege-iam-review.md), [centralized logging and alerting](../../../resources/hands-on-projects/centralized-logging-and-alerting.md)
 
-## Official Resources
+## Choosing other material
 
-- **[📖 CompTIA Security+ Certification Page](https://www.comptia.org/certifications/security)** - Official certification details
-- **[📖 SY0-701 Exam Objectives](https://lecbyo.files.cmp.optimizely.com/download/cf25ec24b8a511ef9ecbb69c0f9687be)** - Complete exam objectives document (PDF)
-- **[📖 SY0-801 Exam Objectives](https://lecbyo.files.cmp.optimizely.com/download/77f3bd3223ac11f180820e495f189928)** - The V8 objectives, live from November 17, 2026 (PDF)
-- **[📖 CompTIA CertMaster Learn](https://www.comptia.org/training/certmaster-learn/security)** - Official interactive learning
-- **[📖 CompTIA CertMaster Practice](https://www.comptia.org/training/certmaster-practice/security)** - Official practice questions
-- **[📖 CompTIA CertMaster Labs](https://www.comptia.org/training/certmaster-labs/security)** - Official hands-on labs
+Check that a course, book or practice test says **SY0-801**. SY0-701 material teaches most of the same ideas but has nothing on AI threats and little on several newer topics, and its governance share is too large. Newer editions appear over time, so check the publisher's page before you buy. Avoid "real exam questions": using them breaks CompTIA's candidate agreement and can cost you the certification.
 
-## Recommended Training
+## After Security+
 
-### Video Courses
-1. **Professor Messer Security+ SY0-701** - Free video course on YouTube
-2. **CompTIA CertMaster Learn** - Official self-paced training
-3. **Jason Dion Security+ SY0-701** (Udemy) - Popular video course with practice exams
-4. **ITProTV/ACI Learning Security+** - Video course with labs
-
-### Practice Exams
-1. **CompTIA CertMaster Practice** - Official practice questions
-2. **Jason Dion Practice Exams** (Udemy) - Highly rated practice tests
-3. **Professor Messer Practice Exams** - Quality questions with explanations
-4. **Kaplan IT Training** - Practice exams with detailed explanations
-
-### Books
-1. **CompTIA Security+ Get Certified Get Ahead (SY0-701)** by Darril Gibson
-2. **CompTIA Security+ Study Guide (SY0-701)** - Sybex/Wiley
-3. **CompTIA Security+ All-in-One Exam Guide (SY0-701)** - McGraw Hill
-
-## Next Steps After Certification
-
-### Career Paths
-- Security Analyst
-- Security Engineer
-- SOC Analyst
-- Systems Administrator (Security Focus)
-- Network Security Specialist
-- IT Auditor
-- Penetration Tester (entry-level)
-
-### Advanced Certifications
-- **CompTIA CySA+** - Cybersecurity Analyst (defensive security)
-- **CompTIA PenTest+** - Penetration Testing
-- **CompTIA CASP+** - Advanced Security Practitioner
-- **(ISC)2 SSCP** - Systems Security Certified Practitioner
-- **(ISC)2 CISSP** - Certified Information Systems Security Professional
-- **AWS Security - Specialty** - Cloud security focus
-
----
-
-**Good luck with your CompTIA Security+ certification!** This is a foundational certification that opens doors to many cybersecurity career paths.
+- [CySA+](../cysa-plus/) - the next step for defensive work in a security operations center
+- [SecurityX](../securityx/) - CompTIA's advanced exam, for experienced engineers and architects
+- [ISC2 SSCP](../../isc2/sscp/) - similar ground, from ISC2
+- [Certification roadmap for SOC analysts](../../../resources/certification-roadmap-soc-analyst.md) - how the pieces fit a career

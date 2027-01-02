@@ -174,7 +174,7 @@ Scenario-based practice question banks, one per certification. Every bank follow
 - [CompTIA Cloud+ (CV0-004)](https://cloud.noblerworks.com/resources/practice-questions/comptia-cloud-plus/)
 - [CompTIA CySA+ (CS0-004)](./comptia-cysa-plus.md)
 - [CompTIA Network+ (N10-009)](https://cloud.noblerworks.com/resources/practice-questions/comptia-network-plus/)
-- [CompTIA Security+ (SY0-701)](./comptia-security-plus.md)
+- [CompTIA Security+ (SY0-801)](./comptia-security-plus.md)
 - [CompTIA SecurityX (CAS-005)](./comptia-securityx.md)
 
 ### FinOps (4)

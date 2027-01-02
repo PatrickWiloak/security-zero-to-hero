@@ -40,7 +40,7 @@ Read: [Network security basics](../learn/concepts/network-security-basics.md), [
 Pick one:
 
 - **[ISC2 Certified in Cybersecurity (CC)](../exams/isc2/cc/)** - entry level, a gentle start.
-- **[CompTIA Security+ (SY0-701)](../exams/comptia/security-plus/)** - the one most job ads name. Check the guide's note about the SY0-701 and SY0-801 transition before booking.
+- **[CompTIA Security+ (SY0-801)](../exams/comptia/security-plus/)** - the one most job ads name. SY0-701 can still be taken in English until June 11, 2027.
 
 ## Stage 3 - analyst skills
 

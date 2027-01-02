@@ -143,7 +143,7 @@ OffSec PEN-200 is the primary resource. Most successful candidates supplement it
 ### Companion Certifications (foundational)
 - **CompTIA PenTest+** - foundational pentest theory, multiple-choice. Good warm-up.
 - **CEH (Certified Ethical Hacker)** - heavy on terminology and breadth, light on hands-on. Useful vocabulary.
-- **CompTIA Security+ (SY0-701)** - baseline cybersecurity knowledge expected before OSCP.
+- **CompTIA Security+ (SY0-801)** - baseline cybersecurity knowledge expected before OSCP.
 
 ### Hands-On Practice Platforms
 - **[HackTheBox](https://www.hackthebox.com/)** - Closest practice environment to OSCP. Use the **TJ Null OSCP-like list** and the **Lainkusanagi list**.

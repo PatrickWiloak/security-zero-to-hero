@@ -1,230 +1,110 @@
-# CompTIA Security+ (SY0-701) Study Plan
+# CompTIA Security+ (SY0-801) Practice Plan
 
-> **Sitting SY0-801 (V8, from November 17, 2026)?** Use this plan and add the sessions listed under "Study plan adjustment" in [notes 06](notes/06-sy0-801-changes.md).
+Six weeks, five study days a week, about 90 minutes a day: roughly 45 hours. That suits someone with some IT experience. If you are new to networking, add two weeks at the start for [network security basics](../../../learn/concepts/network-security-basics.md) and [Security from Scratch](../../../learn/security-from-scratch.md). These hours are our estimate, not CompTIA's.
 
-## 6-Week Comprehensive Study Schedule
+> **Sitting SY0-701 (until June 11, 2027)?** Use this plan with the changes listed in [Still sitting SY0-701?](notes/06-sy0-801-changes.md#study-plan-for-sy0-701)
 
-### Week 1: General Security Concepts
+**How the plan is ordered:** easy points first, then vocabulary, then scenarios. You will move between domains on purpose. Coming back to a topic days later is what makes it stick.
 
-#### Day 1-2: Core Security Principles
-- [ ] CIA triad - confidentiality, integrity, availability
-- [ ] AAA framework - authentication, authorization, accounting
-- [ ] Non-repudiation and accountability
-- [ ] Gap analysis and security assessments
-- [ ] Review Notes: `01-security-concepts.md`
+## Each session
 
-#### Day 3-4: Security Frameworks and Models
-- [ ] Zero trust architecture and principles
-- [ ] Defense in depth and layered security
-- [ ] Threat actors - nation-state, organized crime, insiders, hacktivists
-- [ ] Attack surface management
-- [ ] Review Notes: `01-security-concepts.md`
+| Minutes | Do |
+|---------|----|
+| 10 | Yesterday's flashcards, and one thing you got wrong |
+| 45 | Read today's section. Close it and say the main points out loud |
+| 25 | Questions or a hands-on task on that topic |
+| 10 | Write down what you missed and *why* |
 
-#### Day 5-6: Cryptography Fundamentals
-- [ ] Symmetric encryption - AES, 3DES
-- [ ] Asymmetric encryption - RSA, ECC, Diffie-Hellman
-- [ ] Hashing - SHA-256, MD5, bcrypt
-- [ ] PKI components - CA, RA, certificates, CRL, OCSP
-- [ ] Digital signatures and certificates
-- [ ] Review Notes: `01-security-concepts.md`
+Keep a **mistake log** with three columns: what I chose, why it was wrong, what clue I missed. In week 6 it is worth more than any book.
 
-#### Day 7: Week 1 Review
-- [ ] Practice questions on security concepts (target: 65%+)
-- [ ] Review CIA triad applications
-- [ ] Create cryptography comparison chart
+## Week 1: quick marks
 
-### Week 2: Threats, Vulnerabilities, and Mitigations
+| Day | Objectives | Task |
+|-----|-----------|------|
+| 1 | Setup, 1.1 | Read the [objectives PDF](https://lecbyo.files.cmp.optimizely.com/download/77f3bd3223ac11f180820e495f189928) once and mark what you already know. Sort 20 controls around you by category and type |
+| 2 | 1.2 | Think of a change that went wrong at work. Which step was missing? |
+| 3 | 2.1, 2.2 | Cover the actor table and rebuild it from memory |
+| 4 | 5.1, 5.2 | Work out three ALE problems by hand |
+| 5 | 5.6, 3.4 | Explain RTO and RPO to someone who does not work in IT. Then practice questions for 1.1, 1.2, 2.1 and 2.2 |
 
-#### Day 8-9: Malware and Attack Types
-- [ ] Malware types - ransomware, trojans, worms, rootkits, fileless
-- [ ] Social engineering - phishing, vishing, smishing, pretexting
-- [ ] Network attacks - MITM, DDoS, DNS poisoning, replay
-- [ ] Application attacks - SQL injection, XSS, CSRF, buffer overflow
-- [ ] Review Notes: `02-threats-vulnerabilities.md`
+**Checkpoint:** you can tell policy from standard, RTO from RPO, and CVE from CVSS without thinking.
 
-#### Day 10-11: Vulnerability Types and Indicators
-- [ ] Software vulnerabilities - zero-day, unpatched, misconfigurations
-- [ ] Hardware vulnerabilities - firmware, side-channel attacks
-- [ ] Supply chain vulnerabilities
-- [ ] Indicators of compromise (IoCs) and indicators of attack (IoAs)
-- [ ] Review Notes: `02-threats-vulnerabilities.md`
+## Week 2: cryptography and AI
 
-#### Day 12-13: MITRE ATT&CK and Mitigation Techniques
-- [ ] MITRE ATT&CK framework tactics and techniques
-- [ ] Cyber kill chain stages
-- [ ] Mitigation strategies for common attacks
-- [ ] Hardening techniques and security baselines
-- [ ] Review Notes: `02-threats-vulnerabilities.md`
+| Day | Objectives | Task |
+|-----|-----------|------|
+| 1 | 1.3, tools for each job | Learn the "you need / use / not" table |
+| 2 | 1.3, PKI and certificates | Open a website's certificate in your browser. Find the issuer, the dates and the names it covers |
+| 3 | 1.3, hashing and signatures | Hash a text file with `sha256sum` (or `Get-FileHash` in PowerShell), change one letter, hash it again |
+| 4 | 2.6 | One example of your own for each of the 13 AI terms |
+| 5 | Review | Practice questions for 1.3 and 2.6. Update the mistake log |
 
-#### Day 14: Week 2 Review
-- [ ] Practice questions on threats and vulnerabilities (target: 65%+)
-- [ ] Review malware comparison chart
-- [ ] Practice matching attacks to defenses
+**Checkpoint:** you can say which key signs, which key verifies, and how poisoning differs from evasion.
 
-### Week 3: Security Architecture
+## Week 3: threats, data and vendors
 
-#### Day 15-16: Network Security
-- [ ] Firewalls - packet filtering, stateful, NGFW, WAF
-- [ ] IDS/IPS - signature-based, anomaly-based, inline vs passive
-- [ ] Network access control (NAC)
-- [ ] Proxy servers and reverse proxies
-- [ ] Network segmentation and micro-segmentation
-- [ ] Review Notes: `03-security-architecture.md`
+| Day | Objectives | Task |
+|-----|-----------|------|
+| 1 | 2.3 | Take one category a minute: name an example and a defense |
+| 2 | 2.4 | For each weakness, say cause and fix in one sentence |
+| 3 | 3.3 | Match roles to people in your own organization |
+| 4 | 5.3, 5.4 | Match the seven agreement types to one-line stories |
+| 5 | 5.5, review | Practice questions for 2.3, 2.4, 3.3 and Domain 5 |
 
-#### Day 17-18: Cryptographic Implementation
-- [ ] TLS/SSL protocol details and versions
-- [ ] IPsec - transport mode, tunnel mode
-- [ ] SSH, SFTP, FTPS
-- [ ] Certificate management and lifecycle
-- [ ] Key management and key escrow
-- [ ] Review Notes: `03-security-architecture.md`
+**Checkpoint:** 70% or more on those questions.
 
-#### Day 19-20: Cloud and Infrastructure Security
-- [ ] Cloud security models - shared responsibility
-- [ ] CASB, SASE, ZTNA
-- [ ] Secure network design patterns
-- [ ] Resilience and recovery - HA, DR, backups
-- [ ] Secure protocols vs insecure counterparts
-- [ ] Review Notes: `03-security-architecture.md`
+## Week 4: architecture and indicators
 
-#### Day 21: Week 3 Review
-- [ ] Practice questions on security architecture (target: 70%+)
-- [ ] Review secure vs insecure protocol pairs
-- [ ] Practice network security device selection
+| Day | Objectives | Task |
+|-----|-----------|------|
+| 1 | 3.1 | For each model, one strength and one weakness |
+| 2 | 3.2 | Draw a small network: internet, screened subnet, users, servers, management. Place a WAF, an IPS and a jump server |
+| 3 | 2.5, malware and network attacks | Cover the right-hand column and recall the clue |
+| 4 | 2.5, application, credential and social attacks | Do the log-reading tasks in [Scenarios](scenarios.md) |
+| 5 | Review | Practice questions for 2.5, 3.1 and 3.2 |
 
-### Week 4: Security Operations
+**Checkpoint:** you can read the directory traversal log line and say whether it worked.
 
-#### Day 22-23: Monitoring and Detection
-- [ ] SIEM concepts and log management
-- [ ] Security monitoring tools and techniques
-- [ ] Alert triage and investigation
-- [ ] Threat intelligence and threat hunting
-- [ ] Vulnerability scanning and assessment
-- [ ] Review Notes: `04-security-operations.md`
+## Week 5: security operations
 
-#### Day 24-25: Incident Response and Forensics
-- [ ] IR lifecycle - preparation, detection, containment, recovery, post-incident
-- [ ] Digital forensics - evidence handling, chain of custody
-- [ ] Order of volatility and forensic imaging
-- [ ] Legal hold and e-discovery
-- [ ] Tabletop exercises and incident simulations
-- [ ] Review Notes: `04-security-operations.md`
+The heaviest week. Move a day into week 6 if you need to.
 
-#### Day 26-27: Identity and Access Management
-- [ ] Authentication methods - passwords, MFA, biometrics, certificates
-- [ ] SSO and federation - SAML, OAuth, OIDC
-- [ ] Access control models - RBAC, ABAC, MAC, DAC
-- [ ] Privileged access management
-- [ ] Account lifecycle management
-- [ ] Penetration testing concepts and methodologies
-- [ ] Review Notes: `04-security-operations.md`
+| Day | Objectives | Task |
+|-----|-----------|------|
+| 1 | 4.1, first half: deception, endpoint, NAC, IDS and IPS | Explain when you would choose each |
+| 2 | 4.1, second half: firewalls, DLP, email, application | Fix the rule-order exercise. Look up a company's SPF and DMARC records with `dig TXT example.com` and `dig TXT _dmarc.example.com` |
+| 3 | 4.2, 4.3, 4.4 | Rank five findings by real risk, not by score |
+| 4 | 4.5, 4.6 | Turn on a passkey for one of your own accounts and notice what you never type |
+| 5 | 4.7, 4.8 | Walk through the ransomware scenario. At each step, say what comes next and why |
 
-#### Day 28: Week 4 Review
-- [ ] Practice questions on security operations (target: 70%+)
-- [ ] Review IR lifecycle steps
-- [ ] Practice evidence handling scenarios
+**Checkpoint:** you can list the incident phases, and what belongs in each.
 
-### Week 5: Security Program Management
+## Week 6: practice and repair
 
-#### Day 29-30: Risk Management
-- [ ] Risk identification, assessment, and analysis
-- [ ] Qualitative vs quantitative risk analysis
-- [ ] Risk response strategies - mitigate, accept, transfer, avoid
-- [ ] Risk register and risk appetite
-- [ ] Business impact analysis (BIA)
-- [ ] Review Notes: `05-governance-compliance.md`
+| Day | Task |
+|-----|------|
+| 1 | Full SY0-801 practice exam, timed, no notes |
+| 2 | Review *every* answer, including the right ones. Update the mistake log |
+| 3 | Reread only the sections behind your mistakes. Do the performance-based style tasks |
+| 4 | Second full practice exam, with different questions |
+| 5 | Read the [fact sheet](fact-sheet.md) and the mistake log. Stop early |
 
-#### Day 31-32: Governance and Policies
-- [ ] Security policies, standards, procedures, guidelines
-- [ ] Acceptable use, data handling, incident response policies
-- [ ] Change management and its security impact
-- [ ] Data governance and classification
-- [ ] Third-party risk management and vendor assessment
-- [ ] Review Notes: `05-governance-compliance.md`
+**Book the exam** when you have scored 80% twice on exams you had not seen, with no domain under 70%. If you are at 70 to 79%, take one more week on your two weakest domains. Below that, go back to the notes and not to more practice tests.
 
-#### Day 33-34: Compliance and Frameworks
-- [ ] NIST CSF and RMF
-- [ ] ISO 27001 and CIS Controls
-- [ ] Regulations - GDPR, HIPAA, PCI-DSS, SOX
-- [ ] Audits and assessments - internal, external, regulatory
-- [ ] Security awareness training programs
-- [ ] Review Notes: `05-governance-compliance.md`
+## Shorter and longer versions
 
-#### Day 35: Week 5 Review
-- [ ] Practice questions on governance (target: 75%+)
-- [ ] Review framework comparisons
-- [ ] Practice risk calculation scenarios
+- **Two or three weeks, with experience:** start with a practice exam. Study only the domains where you score under 75%, plus 2.6, 4.6 and 5.3, which experienced people most often have gaps in.
+- **Twelve weeks, a few hours a week:** give each week above two weeks, and do flashcards daily so that early topics do not fade.
 
-### Week 6: Review and Exam Preparation
+## If you fall behind
 
-#### Day 36-37: Full Practice Exams
-- [ ] Complete full-length practice exam 1
-- [ ] Review all incorrect answers thoroughly
-- [ ] Identify weak areas and knowledge gaps
-- [ ] Target score: 80%+
+Keep these: 1.1, 1.3, 2.5, 4.1, 4.5, 4.7, 5.2. Shorten these: 3.1, 4.2, 5.4, 5.5. Every objective can appear, so shorten and do not skip.
 
-#### Day 38-39: Weak Area Deep Dive
-- [ ] Review notes for identified weak domains
-- [ ] Additional practice questions on weak areas
-- [ ] Re-study key concepts and acronyms
-- [ ] Complete full-length practice exam 2
+## Free practice material
 
-#### Day 40-41: Performance-Based Question Practice
-- [ ] Practice scenario-based questions
-- [ ] Practice log analysis and network diagram questions
-- [ ] Review common PBQ formats and techniques
-- [ ] Time management under test pressure
-
-#### Day 42: Final Review and Exam Day Prep
-- [ ] Review fact sheet and quick reference
-- [ ] Skim through all study notes
-- [ ] Review acronym list
-- [ ] Prepare exam logistics and get rest
-
-## Daily Study Routine (2-3 hours/day)
-
-### Recommended Schedule
-1. **30 minutes**: Read study notes and review concepts
-2. **45 minutes**: Deep dive into specific topics with documentation
-3. **45 minutes**: Practice questions and scenario analysis
-4. **15 minutes**: Review incorrect answers and note weak areas
-
-## Practice Exam Strategy
-
-### Target Scores by Week
-- [ ] Week 2: 60%+ on domain-specific practice
-- [ ] Week 3: 65%+ on domain-specific practice
-- [ ] Week 4: 70%+ on mixed practice exams
-- [ ] Week 5: 75%+ on mixed practice exams
-- [ ] Week 6: 80%+ consistently on full practice exams
-
-## Study Resources
-
-### Free Resources
-- **[📖 Professor Messer Security+ SY0-701](https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/sy0-701-comptia-security-plus-course/)** - Free video course
-- **[📖 MITRE ATT&CK Framework](https://attack.mitre.org/)** - Adversary tactics reference
-- **[📖 NIST Publications](https://csrc.nist.gov/publications)** - Security guidelines and standards
-- **[📖 OWASP Top 10](https://owasp.org/www-project-top-ten/)** - Web application security risks
-
-### Paid Resources
-- **[📖 CertMaster Learn for Security+](https://www.comptia.org/training/certmaster-learn/security)** - Official training
-- **[📖 CertMaster Practice for Security+](https://www.comptia.org/training/certmaster-practice/security)** - Official practice
-- **Jason Dion Security+ SY0-701** (Udemy) - Video course and practice exams; V8 candidates need the SY0-801 edition
-- **CompTIA Security+ Study Guide (SY0-701)** - Sybex book
-
-## Final Exam Checklist
-
-### Content Preparation
-- [ ] All five domain notes reviewed (sitting SY0-801? add [notes 06](notes/06-sy0-801-changes.md) and its study plan adjustment)
-- [ ] Fact sheet key facts memorized
-- [ ] Port numbers for common services memorized
-- [ ] Acronyms reviewed
-- [ ] Common scenarios practiced
-
-### Exam Day Strategy
-- [ ] Time management: ~1 minute per question
-- [ ] Skip PBQs initially, return after MCQs
-- [ ] Read questions carefully for keywords
-- [ ] Eliminate wrong answers first
-- [ ] Flag uncertain questions and return later
-- [ ] Reserve 15 minutes for review
+- [Practice questions](../../../resources/practice-questions/comptia-security-plus.md) - 46 original questions
+- [Flashcards](flashcards.csv) - generated from these notes
+- [Harden a Linux server](../../../resources/hands-on-projects/harden-a-linux-server.md) - objectives 4.1 and 3.2
+- [Centralized logging and alerting](../../../resources/hands-on-projects/centralized-logging-and-alerting.md) - objectives 4.4 and 4.8
+- [Ransomware, the first hour](../../../resources/playbooks/ransomware-first-hour.md) - objective 4.7
+- [Phishing report triage](../../../resources/playbooks/phishing-report-triage.md) - objectives 2.5 and 4.7

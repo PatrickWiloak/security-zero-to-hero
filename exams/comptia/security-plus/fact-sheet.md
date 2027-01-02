@@ -1,303 +1,244 @@
 ---
-last-updated: 2026-10-22
-exam-version: SY0-701
-exam-retires: 2027-06-11
+last-updated: 2027-01-01
+exam-version: SY0-801
 ---
 
-# CompTIA Security+ (SY0-701) Fact Sheet
+# CompTIA Security+ (SY0-801) Fact Sheet
 
-> **SY0-801 (V8) launched on November 17, 2026 (maximum 90 questions, 90 minutes, passing score 750, English only at launch; CompTIA V8 page, 2026-11-22); SY0-701 retires in English on June 11, 2027.** V8 weights: General Security Concepts 16%, Threats, Vulnerabilities, and Attacks 24%, Security Architecture 19%, Security Operations 27%, Security Program Management and Oversight 14%. Changes are taught in [notes 06](notes/06-sy0-801-changes.md).
+> SY0-801 (V8) is the current exam. SY0-701 retires June 11, 2027 in English and August 13, 2027 in other languages; see [Still sitting SY0-701?](notes/06-sy0-801-changes.md)
 
 ## Quick Reference
 
-**Exam Code:** SY0-701
+**Exam Code:** SY0-801
 **Duration:** 90 minutes
 **Questions:** Up to 90 (MCQ + performance-based)
 **Passing Score:** 750/900
-**Cost:** $404 USD
+**Cost:** $439 USD
+**Languages:** English
 **Validity:** 3 years
 **Delivery:** Pearson VUE (testing center or online proctored)
 
-## Exam Domain Breakdown
+Price from CompTIA's US voucher page, read 2027-01-01. The score scale starts at 100, so 750 is not "83%", and CompTIA does not publish how answers convert to points.
 
-| Domain | Weight | Focus |
-|--------|--------|-------|
-| General Security Concepts | 12% | CIA triad, AAA, zero trust, cryptography basics |
-| Threats, Vulnerabilities, Mitigations | 22% | Malware, attacks, vulnerability types, MITRE ATT&CK |
-| Security Architecture | 18% | Network security, cryptography, PKI, cloud security |
-| Security Operations | 28% | Monitoring, IR, forensics, SIEM, vulnerability mgmt |
-| Security Program Management | 20% | Risk management, frameworks, compliance, governance |
+**[📖 CompTIA Security+ V8](https://www.comptia.org/en/certifications/security/v8/)** - exam details
+**[📖 SY0-801 exam objectives (PDF)](https://lecbyo.files.cmp.optimizely.com/download/77f3bd3223ac11f180820e495f189928)** - version 2.0
 
-## Core Security Concepts
+## Domains
 
-### CIA Triad
-| Principle | Definition | Controls |
-|-----------|-----------|----------|
-| **Confidentiality** | Prevent unauthorized disclosure | Encryption, access controls, classification |
-| **Integrity** | Prevent unauthorized modification | Hashing, digital signatures, checksums |
-| **Availability** | Ensure authorized access when needed | Redundancy, backups, DDoS protection |
+| Domain | Weight | About how many of 90 |
+|--------|-------:|---------------------:|
+| 1. General Security Concepts | 16% | 14 |
+| 2. Threats, Vulnerabilities, and Attacks | 24% | 22 |
+| 3. Security Architecture | 19% | 17 |
+| 4. Security Operations | 27% | 24 |
+| 5. Security Program Management and Oversight | 14% | 13 |
 
-### AAA Framework
-- **Authentication** - Verify identity (who are you?)
-- **Authorization** - Determine permissions (what can you do?)
-- **Accounting** - Track actions (what did you do?)
-
-**Documentation:**
-- **[📖 CompTIA Security+ Objectives](https://www.comptia.org/certifications/security#examdetails)** - Official exam objectives
-- **[📖 NIST SP 800-53](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)** - Security and privacy controls
-
-### Zero Trust Principles
-- Never trust, always verify
-- Assume breach mentality
-- Verify explicitly - authenticate and authorize every request
-- Least privilege access - minimum permissions required
-- Micro-segmentation - network divided into secure zones
-- Continuous validation - ongoing authentication and monitoring
-
-### Defense in Depth
-- Multiple layers of security controls
-- Physical, technical, and administrative controls
-- If one layer fails, others still protect
-- Layers: physical security, network security, host security, application security, data security
-
-## Threat Actors
-
-| Actor | Motivation | Sophistication | Resources |
-|-------|-----------|---------------|-----------|
-| **Nation-state** | Espionage, warfare, disruption | Very high (APT) | Extensive |
-| **Organized crime** | Financial gain | High | Significant |
-| **Hacktivists** | Political/social cause | Medium | Moderate |
-| **Insider threat** | Revenge, financial, accidental | Varies | Internal access |
-| **Script kiddies** | Notoriety, curiosity | Low | Limited |
-| **Competitors** | Competitive advantage | Medium-high | Moderate |
-
-**Documentation:**
-- **[📖 MITRE ATT&CK Framework](https://attack.mitre.org/)** - Adversary tactics and techniques
-- **[📖 NIST SP 800-30](https://csrc.nist.gov/publications/detail/sp/800-30/rev-1/final)** - Guide for conducting risk assessments
-
-## Malware Types
-
-| Type | Description | Vector |
-|------|-------------|--------|
-| **Ransomware** | Encrypts data, demands payment | Phishing, exploits |
-| **Trojan** | Disguised as legitimate software | Downloads, email |
-| **Worm** | Self-replicating across networks | Network exploitation |
-| **Rootkit** | Hides in OS kernel/firmware | Exploits, trojans |
-| **Spyware** | Collects information covertly | Bundled software, exploits |
-| **Keylogger** | Records keystrokes | Trojans, physical |
-| **RAT** | Remote Access Trojan | Phishing, downloads |
-| **Logic bomb** | Triggers on specific condition | Insider, supply chain |
-| **Fileless** | Lives in memory, no files on disk | Scripts, macros |
-| **Cryptominer** | Uses resources to mine crypto | Web exploits, trojan |
-
-## Attack Vectors and Techniques
-
-### Social Engineering
-| Attack | Description | Defense |
-|--------|-------------|---------|
-| **Phishing** | Fraudulent email to steal credentials | Training, email filtering |
-| **Spear phishing** | Targeted phishing at specific individuals | Advanced email security |
-| **Whaling** | Phishing targeting executives | Executive awareness |
-| **Vishing** | Voice phishing via phone calls | Call verification policies |
-| **Smishing** | SMS-based phishing | Mobile security awareness |
-| **Pretexting** | Fabricated scenario to gain trust | Verification procedures |
-| **Baiting** | Entice with something appealing | Physical security, policies |
-| **Tailgating** | Following authorized person through door | Badge access, awareness |
-| **Watering hole** | Compromise frequently visited website | Web filtering, patching |
-| **Business email compromise** | Impersonate executive for wire transfer | Out-of-band verification |
-
-### Network Attacks
-| Attack | Description | Defense |
-|--------|-------------|---------|
-| **Man-in-the-middle** | Intercept communication between parties | TLS, certificate pinning |
-| **DDoS** | Overwhelm service with traffic | DDoS protection, CDN |
-| **DNS poisoning** | Corrupt DNS cache entries | DNSSEC, secure DNS |
-| **ARP poisoning** | Associate attacker MAC with target IP | Static ARP, DAI |
-| **Replay attack** | Re-send captured authentication | Timestamps, nonces |
-| **Session hijacking** | Take over authenticated session | Secure cookies, re-auth |
-| **SSL stripping** | Downgrade HTTPS to HTTP | HSTS, certificate pinning |
-
-### Application Attacks
-| Attack | Description | Defense |
-|--------|-------------|---------|
-| **SQL injection** | Insert SQL commands via input | Parameterized queries, WAF |
-| **XSS** | Inject scripts into web pages | Input validation, CSP |
-| **CSRF** | Force authenticated user actions | Anti-CSRF tokens |
-| **Buffer overflow** | Write beyond allocated memory | Bounds checking, ASLR |
-| **Directory traversal** | Access files outside web root | Input validation, chroot |
-| **XML injection/XXE** | Exploit XML parser | Disable external entities |
-| **LDAP injection** | Inject LDAP queries | Input sanitization |
-
-## Cryptography
-
-### Symmetric Encryption
-- Same key for encryption and decryption
-- Fast, efficient for large data
-- Key distribution challenge
-- **AES** - 128/192/256-bit, current standard
-- **3DES** - Legacy, being deprecated
-- **ChaCha20** - Stream cipher, used in TLS
-
-### Asymmetric Encryption
-- Public key (encrypt) and private key (decrypt)
-- Slower than symmetric, used for key exchange and signatures
-- **RSA** - 2048/4096-bit, widely used
-- **ECC** - Elliptic Curve, smaller keys, same security
-- **Diffie-Hellman** - Key exchange protocol
-- **DSA** - Digital signatures
-
-### Hashing
-- One-way function producing fixed-size output
-- Verify integrity, store passwords
-- **SHA-256/SHA-3** - Current standard
-- **MD5** - Deprecated, collision vulnerabilities
-- **HMAC** - Hash-based message authentication code
-- **bcrypt/scrypt/Argon2** - Password hashing with salt
-
-### PKI (Public Key Infrastructure)
-- **Certificate Authority (CA)** - Issues and manages digital certificates
-- **Registration Authority (RA)** - Verifies identity before cert issuance
-- **Certificate** - Binds public key to identity (X.509 standard)
-- **Certificate Revocation List (CRL)** - List of revoked certificates
-- **OCSP** - Online Certificate Status Protocol (real-time revocation check)
-- **Certificate chain** - Root CA -> Intermediate CA -> End-entity cert
-
-**Documentation:**
-- **[📖 NIST SP 800-57](https://csrc.nist.gov/publications/detail/sp/800-57-part-1/rev-5/final)** - Key management recommendations
-- **[📖 NIST SP 800-175B](https://csrc.nist.gov/publications/detail/sp/800-175b/rev-1/final)** - Guideline for using cryptographic standards
-
-## Secure Protocols
-
-| Protocol | Port | Purpose | Replaces |
-|----------|------|---------|----------|
-| **HTTPS** | 443 | Secure web traffic | HTTP (80) |
-| **SSH** | 22 | Secure remote access | Telnet (23) |
-| **SFTP** | 22 | Secure file transfer | FTP (21) |
-| **FTPS** | 990 | FTP over TLS | FTP (21) |
-| **LDAPS** | 636 | Secure directory | LDAP (389) |
-| **SNMPv3** | 161/162 | Secure network management | SNMPv1/v2 |
-| **DNSSEC** | 53 | DNS integrity verification | DNS (53) |
-| **IPsec** | 500/4500 | Network layer encryption | - |
-| **TLS 1.2/1.3** | - | Transport encryption | SSL, TLS 1.0/1.1 |
-| **S/MIME** | - | Secure email | - |
-| **SRTP** | - | Secure real-time media | RTP |
-
-## Network Security Devices
-
-| Device | Function | OSI Layer |
-|--------|----------|-----------|
-| **Firewall** | Traffic filtering based on rules | Layer 3-4 (NGFW: 7) |
-| **IDS** | Detect suspicious activity (alert) | Layer 3-7 |
-| **IPS** | Detect and block suspicious activity | Layer 3-7 |
-| **WAF** | Protect web applications | Layer 7 |
-| **NAC** | Network access control and compliance | Layer 2-3 |
-| **Proxy** | Intermediary for client requests | Layer 7 |
-| **SIEM** | Security log aggregation and correlation | - |
-| **SOAR** | Security orchestration and automated response | - |
-| **UTM** | Unified threat management (all-in-one) | Layer 3-7 |
-| **DLP** | Data loss prevention | Layer 3-7 |
-
-## Incident Response
-
-### IR Lifecycle (NIST SP 800-61)
-1. **Preparation** - Policies, procedures, tools, training, communication plans
-2. **Detection and Analysis** - Identify incidents, determine scope and severity
-3. **Containment, Eradication, Recovery** - Limit damage, remove threat, restore systems
-4. **Post-Incident Activity** - Lessons learned, documentation, process improvements
-
-### Evidence Handling
-- **Order of volatility**: Registers > Cache > RAM > Swap > Disk > Logs > Archives
-- **Chain of custody**: Document who handled evidence and when
-- **Legal hold**: Preserve relevant data for legal proceedings
-- **Write blockers**: Prevent modification of original evidence
-- **Imaging**: Create forensic copy (bit-for-bit) of evidence
-
-**Documentation:**
-- **[📖 NIST SP 800-61](https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final)** - Computer security incident handling guide
-- **[📖 NIST SP 800-86](https://csrc.nist.gov/publications/detail/sp/800-86/final)** - Guide to integrating forensic techniques
-
-## Risk Management
-
-### Risk Concepts
-- **Risk = Threat x Vulnerability x Impact**
-- **Threat** - Potential danger to an asset
-- **Vulnerability** - Weakness that can be exploited
-- **Impact** - Business consequence if risk materializes
-- **Likelihood** - Probability of risk occurring
-
-### Risk Response Strategies
-| Strategy | Description | Example |
-|----------|-------------|---------|
-| **Mitigate** | Reduce likelihood or impact | Install firewall, patch systems |
-| **Accept** | Acknowledge and monitor risk | Low-impact risk within tolerance |
-| **Transfer** | Shift risk to third party | Cyber insurance, SLA |
-| **Avoid** | Eliminate the risk entirely | Stop using risky technology |
-
-### Risk Assessment Methods
-- **Qualitative** - Subjective ratings (High/Medium/Low)
-- **Quantitative** - Numerical values (ALE = SLE x ARO)
-  - **SLE** - Single Loss Expectancy
-  - **ARO** - Annual Rate of Occurrence
-  - **ALE** - Annualized Loss Expectancy
-
-## Compliance and Frameworks
-
-### Security Frameworks
-| Framework | Type | Focus |
-|-----------|------|-------|
-| **NIST CSF** | Voluntary | Identify, Protect, Detect, Respond, Recover |
-| **NIST RMF** | Required (federal) | Risk management lifecycle |
-| **ISO 27001** | Certification | Information security management system |
-| **CIS Controls** | Best practices | Prioritized security actions (18 controls) |
-| **COBIT** | Governance | IT governance and management |
-| **CSA CCM** | Cloud-specific | Cloud security controls matrix |
-
-### Regulations
-| Regulation | Scope | Key Requirements |
-|------------|-------|------------------|
-| **GDPR** | EU personal data | Consent, right to erasure, DPO, breach notification |
-| **HIPAA** | US health data | PHI protection, business associate agreements |
-| **PCI-DSS** | Payment cards | 12 requirements for cardholder data |
-| **SOX** | US public companies | Financial reporting controls and audits |
-| **FERPA** | US student records | Education records privacy |
-| **GLBA** | US financial | Financial data privacy and security |
-
-**Documentation:**
-- **[📖 NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)** - CSF 2.0 documentation
-- **[📖 CIS Controls](https://www.cisecurity.org/controls)** - Prioritized cybersecurity best practices
-- **[📖 NIST SP 800-37](https://csrc.nist.gov/publications/detail/sp/800-37/rev-2/final)** - Risk Management Framework
-
-## Vulnerability Management
-
-### Process
-1. **Discover** - Identify all assets in scope
-2. **Scan** - Run vulnerability scans against assets
-3. **Analyze** - Prioritize by CVSS score and business impact
-4. **Remediate** - Patch, configure, or mitigate findings
-5. **Verify** - Rescan to confirm remediation
-6. **Report** - Document findings and remediation status
-
-### CVSS (Common Vulnerability Scoring System)
-| Score | Severity | Response |
-|-------|----------|----------|
-| 9.0-10.0 | Critical | Immediate remediation |
-| 7.0-8.9 | High | Remediate within days |
-| 4.0-6.9 | Medium | Remediate within weeks |
-| 0.1-3.9 | Low | Remediate at next cycle |
-
-## Common Exam Scenarios
-
-1. **"Prevent unauthorized access"** - MFA, least privilege, zero trust, NAC
-2. **"Protect data in transit"** - TLS 1.2+, VPN, IPsec, SSH
-3. **"Detect malicious activity"** - SIEM, IDS/IPS, log analysis, behavioral analytics
-4. **"Respond to incident"** - Follow IR lifecycle, contain first, preserve evidence
-5. **"Comply with regulation"** - Match regulation to industry and data type
-6. **"Reduce attack surface"** - Patch management, hardening, disable unused services
-7. **"Secure remote access"** - VPN, MFA, zero trust, conditional access
-8. **"Prevent data loss"** - DLP, encryption, access controls, classification
-9. **"Assess risk"** - Identify threats and vulnerabilities, calculate impact
-10. **"Verify identity"** - Certificate-based, biometric, MFA, federation
+The last column is our arithmetic, to help you plan. It is not a CompTIA figure.
 
 ---
 
-**Good luck on your exam!** Security+ is a mile wide and an inch deep - focus on understanding concepts rather than deep technical details.
+## Domain 1
+
+**CIA:** confidentiality (no unauthorized reading), integrity (no unauthorized change), availability (there when needed).
+**AAA:** authentication (who), authorization (what allowed), accounting (what done).
+
+| Control category | Implemented by |
+|------------------|----------------|
+| Technical / logical | Technology |
+| Managerial / administrative | Management decisions and documents |
+| Physical / environmental | Locks, guards, cooling |
+| Operational | People, day to day |
+
+| Control type | Does |
+|--------------|------|
+| Preventive | Stops |
+| Deterring | Discourages |
+| Detective | Notices |
+| Corrective | Repairs |
+| Compensating | Substitutes |
+| Directive | Instructs |
+
+**Change management:** owner, stakeholders, impact analysis, test results, backout plan, CAB approval, maintenance window, documentation. *Backout* returns to the old state. *Fail forward* fixes with another change, when going back is impossible or worse.
+
+| Need | Use |
+|------|-----|
+| Keep bulk data secret | AES (symmetric) |
+| Agree a key over an open network | Ephemeral Diffie-Hellman |
+| Detect change | SHA-256 |
+| Prove sender and detect change | Digital signature (signer's *private* key) |
+| Send a secret to Sam | Sam's *public* key |
+| Store passwords | Salt plus slow hash (Argon2, bcrypt, PBKDF2) |
+| Check whether a certificate is revoked | CRL or OCSP |
+| Keys for one machine / for many systems | TPM / HSM |
+
+**Broken or banned:** MD5, SHA-1, 3DES for new data, all SSL, TLS 1.0 and 1.1.
+
+---
+
+## Domain 2
+
+**CVE** is the name, **CVSS** the score. Low 0.1-3.9, Medium 4.0-6.9, High 7.0-8.9, Critical 9.0-10.0. Prioritize by severity *plus* exploited now, reachable, and important.
+
+| Clue | Actor |
+|------|-------|
+| Patient, custom tools, secrets | State-sponsored |
+| Money, ransom | Organized crime |
+| A cause, defacement | Hacktivist |
+| Designs or price lists | Competitor |
+| Valid login, grudge | Insider |
+| Honest mistake | Accidental |
+| Borrowed tools, noisy | Unskilled |
+
+| Clue | Attack |
+|------|--------|
+| Spreads by itself | Worm |
+| Triggered by a date or event | Logic bomb |
+| No file on disk | Fileless malware |
+| Tools on the machine say clean, outside tools disagree | Rootkit |
+| Many accounts, few passwords | Password spraying |
+| One account, many passwords | Brute force |
+| Error messages reveal valid usernames | User enumeration |
+| Repeated push prompts | MFA bypass |
+| `../` in a request | Directory traversal |
+| `' OR 1=1` | Injection |
+| Right name, wrong site, DNS at fault | Cache poisoning |
+| Text / voice / QR code | Smishing / vishing / quishing |
+| Trusted website infects its visitors | Watering hole |
+| Two distant sign-ins, minutes apart | Impossible travel |
+
+| AI clue | Term |
+|---------|------|
+| Hidden instructions in content | Prompt injection |
+| Talked out of its safety rules | Jailbreaking |
+| Training data corrupted | Poisoning |
+| Input crafted to be misjudged | Evasion |
+| Confident but false | Hallucination |
+| Cannot say why | Explainability |
+| Unfair to a group | Bias |
+| Staff paste secrets into it | Data loss |
+
+---
+
+## Domain 3
+
+**Always the customer's job in the cloud:** data and access.
+
+| | Meaning |
+|---|---------|
+| **RTO** | Longest time down |
+| **RPO** | Most data lost, in time. Fix by copying more often |
+| **MTTR** | Average time to repair |
+| **MTBF** | Average time between failures |
+
+| Site | Ready | Cost |
+|------|-------|------|
+| Hot | Running, current data | High |
+| Warm | Equipment, no current data | Medium |
+| Cold | Space and power | Low |
+
+**Backups:** full; *differential* = since last full; *incremental* = since last backup of any kind. Immutable copies beat ransomware. RAID is not a backup. Test by restoring.
+**Power:** surge protector (spikes), UPS (minutes), generator (hours), redundant power supply (failed unit).
+**Roles:** owner decides, custodian implements, steward keeps quality, controller decides why, processor acts for the controller, subprocessor acts for the processor.
+**Methods:** tokenization = vault, masking = partly hidden, hashing = one way, encryption = key.
+**Failure:** fail-open favors availability, fail-closed favors security. Human safety beats both.
+**SSE:** secure web gateway + CASB + Zero Trust network access. **gMSA:** Windows manages the service password.
+
+| Insecure | Secure |
+|----------|--------|
+| HTTP 80 | HTTPS 443 |
+| Telnet 23 | SSH 22 |
+| FTP 21 | SFTP 22 |
+| LDAP 389 | LDAPS 636 |
+| SNMP v1/v2c | SNMPv3 (161, traps 162) |
+| syslog 514 UDP | syslog over TLS 6514 TCP |
+
+---
+
+## Domain 4
+
+| Need | Control |
+|------|---------|
+| Detect and isolate on a laptop | EDR |
+| Join signals across email, identity, endpoints | XDR |
+| Authenticate before the network port works | 802.1X |
+| Only healthy devices join | Posture check (NAC) |
+| Stop SQL injection at the edge | WAF |
+| Block in the traffic path / only alert | IPS / IDS |
+| Find fake access points | WIPS |
+| Alert on any use of a dummy account | Canary account |
+| Stop card numbers leaving by email | DLP |
+| Find public cloud storage | CSPM |
+| Find unknown addresses in use | IPAM |
+| Find keys in code | Secrets scanning |
+
+**Email:** SPF (allowed servers), DKIM (signature), DMARC (alignment, policy, reports), BIMI (logo, needs DMARC enforcement).
+**Cookies:** `HttpOnly` (scripts), `Secure` (sniffing), `SameSite` (cross-site requests).
+**Assets:** plan, acquire, assign, monitor, dispose. **Media:** clear, purge, destroy. Degaussing does nothing to SSDs.
+**Vulnerabilities:** identify, prioritize, remediate, *verify by rescanning*, report.
+**SIEM** notices, **SOAR** acts. **NetFlow/IPFIX** = who and how much; **packet capture** = content. Syslog 0 is the most severe.
+**Access:** role-based (job), rule-based (everyone), mandatory (labels), discretionary (owner), time-based, just-in-time.
+**SAML** = enterprise sign-in assertions, **LDAP** = directory, **OAuth** = delegated access.
+**Passwords, NIST 800-63B-4:** 15 or more characters alone, 8 or more with MFA, no forced mixtures, no routine expiry, block leaked ones.
+**Automation:** more harm or harder to undo = more human approval.
+**Incident response:** preparation, identification, investigation, containment, (negotiation), eradication and recovery, notification, post-incident.
+**Volatility:** registers and cache, RAM, temp and swap, disk, remote logs, archives.
+
+---
+
+## Domain 5
+
+| Document | Is |
+|----------|-----|
+| Policy | Mandatory intent |
+| Standard | Mandatory, measurable |
+| Procedure | Steps |
+| Guideline | Advice |
+
+**ALE = SLE x ARO.** Once in 5 years is an ARO of 0.2.
+**Treatment:** mitigate, transfer, accept, avoid. *Residual* risk is what remains. *Appetite* is what you are willing to take.
+**BIA** comes before the recovery plan and sets RTO and RPO.
+
+| Agreement | Clue |
+|-----------|------|
+| SLA / SLO | Contract / the number in it |
+| MOU / MOA | Intent / specific duties |
+| NDA | Secrecy |
+| MSA / SOW | General terms / one project |
+| RFI / RFP / RFQ / EOI | Information / solution / price / interest |
+
+**Legal hold** stops automatic deletion. **Attestation** = a formal declaration; **acknowledgement** = "I have read it".
+**Tests:** known, partially known, unknown environment. Passive reconnaissance makes no contact; active does.
+**Models:** ATT&CK (techniques), Kill Chain (seven stages), Diamond (adversary, capability, infrastructure, victim).
+**Training:** initial, ongoing, targeted (group), corrective (after a mistake). Report rate beats completion rate.
+
+---
+
+## Acronyms worth a last look
+
+CompTIA's objectives end with its own acronym list. These are the ones people most often forget.
+
+| Acronym | Meaning |
+|---------|---------|
+| AML/CTF | Anti-money laundering / counter-terrorism financing |
+| ARO, SLE, ALE | Annualized rate of occurrence, single loss expectancy, annualized loss expectancy |
+| BIMI | Brand Indicators for Message Identification |
+| CAB | Change advisory board |
+| CRL, OCSP, CSR | Certificate revocation list, Online Certificate Status Protocol, certificate signing request |
+| CSPM | Cloud security posture management |
+| CWE | Common Weakness Enumeration |
+| EOI, RFI, RFP, RFQ | Expression of interest, request for information, proposal, quote |
+| GBIC, SFP | Gigabit interface converter, small form-factor pluggable (network modules) |
+| gMSA | Group Managed Service Account |
+| IPAM | IP address management |
+| IPFIX | IP Flow Information Export |
+| LMS | Learning management system |
+| NVD | National Vulnerability Database |
+| PIR | Post-incident reporting |
+| RCS | Rich Communication Services |
+| RPS | Redundant power supply |
+| SCAP | Security Content Automation Protocol |
+| SSE | Security Service Edge |
+| TOC, TOU | Time-of-check, time-of-use |
+| UTM | Unified threat management |
+| WIPS | Wireless intrusion prevention system |
+| XDR | Extended detection and response |
